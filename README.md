@@ -3,7 +3,7 @@
 Bilingual (한국어 / English) portfolio site for **Junoh Yu (유준오)**, transdisciplinary
 visual and installation artist, educator, and creative technologist.
 
-Live: https://www.junohyu.com/ (also https://jy3266.github.io/Junoh_Yu_Artist_Portfolio/, which redirects there)
+Live: https://jy3266.github.io/Junoh_Yu_Artist_Portfolio/
 
 ## Structure
 
@@ -113,11 +113,15 @@ the archive URL, each university, its courses, and the team counts. The
 headline figures (universities / courses / teams) are computed from that
 object, so they stay correct on their own when you add a course.
 
-## Custom domain (www.junohyu.com)
+## Custom domain (www.junohyu.com) — not switched yet
 
-The `CNAME` file tells GitHub Pages to serve this site at `www.junohyu.com`; keep it
-in the repo root. The domain's DNS is managed at Squarespace (Domains → junohyu.com →
-DNS) and points here with these records:
+`junohyu.com` still points at the old Squarespace site. To move it here:
+
+1. Put a file named `CNAME` in the repo root containing one line, `www.junohyu.com`,
+   and push. (It was removed again so the github.io address keeps working until the
+   DNS is switched: with it in place, the github.io address redirects to junohyu.com.)
+2. At Squarespace (Domains → junohyu.com → DNS), delete the "Squarespace Defaults"
+   preset and add these custom records. Leave "Squarespace Domain Connect" as it is.
 
 | Host | Type  | Data |
 |------|-------|------|
