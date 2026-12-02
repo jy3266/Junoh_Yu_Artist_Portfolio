@@ -3,7 +3,7 @@
 Bilingual (한국어 / English) portfolio site for **Junoh Yu (유준오)**, transdisciplinary
 visual and installation artist, educator, and creative technologist.
 
-Live: https://jy3266.github.io/Junoh_Yu_Artist_Portfolio/
+Live: https://www.junohyu.com/ (also https://jy3266.github.io/Junoh_Yu_Artist_Portfolio/, which redirects there)
 
 ## Structure
 
@@ -112,3 +112,18 @@ new folder, so its path is new anyway.
 the archive URL, each university, its courses, and the team counts. The
 headline figures (universities / courses / teams) are computed from that
 object, so they stay correct on their own when you add a course.
+
+## Custom domain (www.junohyu.com)
+
+The `CNAME` file tells GitHub Pages to serve this site at `www.junohyu.com`; keep it
+in the repo root. The domain's DNS is managed at Squarespace (Domains → junohyu.com →
+DNS) and points here with these records:
+
+| Host | Type  | Data |
+|------|-------|------|
+| www  | CNAME | `jy3266.github.io` |
+| @    | A     | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` |
+| @    | AAAA  | `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` |
+
+`junohyu.com` without `www` lands on GitHub and is redirected to `https://www.junohyu.com/`.
+HTTPS is turned on in Settings → Pages → Enforce HTTPS once GitHub has issued the certificate.
