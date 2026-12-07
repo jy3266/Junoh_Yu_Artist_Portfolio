@@ -288,7 +288,17 @@
     host.appendChild(side);
 
     var shots = el("div", "work-images");
+    /* a work may split its photos into groups (the work, then its research),
+       each opened by a short heading where its first photo falls */
+    var groups = w.groups || [];
     for (var i = 1; i <= w.images; i++) {
+      groups.forEach(function (g) {
+        if (g.from !== i) return;
+        var head = el("div", "work-group");
+        head.appendChild(el("p", "work-group-label", f(g.label)));
+        if (g.note) head.appendChild(el("p", "work-group-note", f(g.note)));
+        shots.appendChild(head);
+      });
       (function (n) {
         var b = el("button", "work-shot");
         b.type = "button";
@@ -989,6 +999,7 @@
     var blocks = [
       ["education", "cv.education"],
       ["teaching", "cv.teaching"],
+      ["juries", "cv.juries"],
       ["awards", "cv.awards"],
       ["exhibitions", "cv.exhibitions"],
       ["publications", "cv.publications"]

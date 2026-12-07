@@ -159,6 +159,7 @@ window.SITE = (function () {
     "cv.portfolio": { ko: "포트폴리오 내려받기 (PDF)", en: "Download portfolio (PDF)" },
     "cv.education": { ko: "학력", en: "Education" },
     "cv.teaching": { ko: "교육 및 경력", en: "Teaching & Professional" },
+    "cv.juries": { ko: "모더레이터 & 자문 및 심사위원", en: "Moderation, Advisory & Juries" },
     "cv.awards": { ko: "수상 및 선정", en: "Awards & Grants" },
     "cv.exhibitions": { ko: "전시", en: "Exhibitions" },
     "cv.publications": { ko: "논문 및 특허", en: "Thesis & Patents" },
@@ -204,6 +205,50 @@ window.SITE = (function () {
   var works = [
     /* ------------------------------------------- interactive media ---- */
     {
+      slug: "a-home-beyond-reach",
+      cat: "interactive",
+      year: "2026",
+      images: 13,
+      /* photos 6–13: the senior-centre and home visits the work grew from */
+      groups: [
+        {
+          from: 6,
+          label: { ko: "작업의 출발 — 노인정 방문", en: "Where it began — visiting senior centres" },
+          note: {
+            ko: "〈닿지 않는 집〉은 우리 곁에 있지만 쉽게 닿을 수 없는 사람들의 공간에 대한 이야기입니다. 작업은 노인정과 가정을 찾아가 홀로 지내시는 어르신들과 식사를 나누고, 인터뷰를 하며, 그분들의 하루와 집에 대한 이야기를 듣는 데서 시작되었습니다.",
+            en: "A Home Beyond Reach is about the spaces of people who live close to us yet are hard to reach. The work began with visits to senior centres and to homes — sharing meals with older people who live alone, interviewing them, and listening to how they spend their days and what home is to them."
+          }
+        }
+      ],
+      title: { ko: "닿지 않는 집", en: "A Home Beyond Reach" },
+      subtitle: { ko: "A Home Beyond Reach", en: "닿지 않는 집" },
+      venue: {
+        ko: "Ape Camp 후속 지원, Space55 (한국문화예술위원회)",
+        en: "Ape Camp follow-up grant, Space55 (Arts Council Korea)"
+      },
+      dimensions: { ko: "3,000 × 3,000 × 2,400 cm (공간 전체 규격)", en: "3,000 × 3,000 × 2,400 cm (full spatial dimension)" },
+      materials: {
+        ko: "언리얼 엔진, 라즈베리파이 4, UWB-ESP32, 진동 모터, 진동 스피커",
+        en: "Unreal Engine, Raspberry Pi 4, UWB-ESP32, vibration motors, vibration speakers"
+      },
+      video: "https://youtu.be/7Qcoemy44ko"
+    },
+    {
+      slug: "interspecies-water-talk-2",
+      cat: "interactive",
+      year: "2026",
+      images: 3,
+      title: { ko: "종간수화 (種間水話) Part.2", en: "Interspecies Water Talk, Part 2" },
+      venue: { ko: "강원디자인진흥원", en: "Gangwon Design Promotion Agency" },
+      dimensions: "2,900 × 5,800 × 2,680 cm",
+      materials: {
+        ko: "언리얼 엔진 및 풀스택 개발, AWS IoT Core, 자작나무, 인조가죽, 수중 펌프, 아크릴, 물, 아두이노",
+        en: "Unreal Engine and full-stack development, AWS IoT Core, birch, synthetic leather, submersible pump, acrylic, water, Arduino"
+      },
+      link: "https://butterfly-branch-app-wldne.ondigitalocean.app/",
+      linkLabel: { ko: "체험해 보기", en: "Try the experience" }
+    },
+    {
       slug: "a-weather-within",
       cat: "interactive",
       year: "2025",
@@ -238,7 +283,7 @@ window.SITE = (function () {
       cat: "interactive",
       year: "2024",
       images: 6,
-      title: { ko: "종간수화 (種間水話)", en: "Interspecies Water Talk" },
+      title: { ko: "종간수화 (種間水話) Part.1", en: "Interspecies Water Talk, Part 1" },
       venue: { ko: "제 6의 섬 (The Sixisles), 동빈창고 1969, 포항문화재단", en: "The Sixisles, Dongbin Warehouse 1969, Pohang Cultural Foundation" },
       dimensions: "2,900 × 5,800 × 2,680 cm",
       materials: {
@@ -734,8 +779,8 @@ window.SITE = (function () {
       "그의 작업은 어린 시절과 청소년기에 장기간 겪은 집단 괴롭힘으로부터 비롯된 심리적·신체적 고통을 출발점으로 삼지만, 동시에 한국 사회와 세계 곳곳에 존재하는 폭력, 차별, 역사적 상처의 구조까지 확장된다. 그러나 그는 고통의 어두움 자체에 머무르기보다, 그 안에서 드러나는 전환, 회복, 그리고 빛의 가능성에 주목한다.",
       "작가는 또한 억압되고 소외된 존재들의 경험을 작업의 중심에 놓으며, 명상적이고 영적인 의례적인 퍼포먼스와 설치 작업을 통해 관객이 함께 목격하고 감각하며 집단적 치유와 공동체 형성의 가능성에 접근할 수 있는 장을 만든다. 그의 작업은 공유된 경험을 통해 공간을 정화하고 새롭게 사유하는 실천이며, 트라우마와 생존, 회복의 이야기를 말할 수 있는 통로를 여는 데 목적이 있다.",
       "설치, 퍼포먼스, VR, AR, 디지털 트윈, 게임 엔진, 피지컬 컴퓨팅을 넘나드는 그의 작업은 시공간의 물리적 한계를 넘어서는 몰입형 예술 경험을 구축한다. 그는 실시간 상호작용과 감각적 서사를 결합하여, 기술이 정서적 공명과 공동체적 돌봄, 감각적 전환을 위한 매개가 될 수 있는 가능성을 탐구한다.",
-      "그는 Virginia Museum of Fine Arts, The Anderson Gallery, 고색뉴지엄, 아트코리아랩, 서울디자인재단, 포항문화재단, 충주문화재단, 달성대구현대미술제 등 한국과 미국의 다양한 기관에서 작품을 발표해왔다. Vermont Studio Center 펠로우로 선정되었으며, apexart와 Vermont Studio Center의 심사위원으로 참여했고, MIT Media Lab의 HackMIT에서는 멘토 및 심사 역할을 맡았다. 또한 Whitney Museum과 Bronx Museum에서 Guadalupe Maravilla의 퍼포먼스에 비디오그래퍼이자 퍼포머로 참여하였다.",
-      "동시에 그는 ㈜리브리드와 ㈜스타그라운드의 창립자로 활동하고 있으며, ㈜프로눔에서 Chief Creative Officer를 역임했다. 또한 성균관대학교, 청주대학교, 중앙대학교, 동양대학교에서 인터랙티브 미디어, 언리얼 엔진, AI 기반 영상, 게임 관련 창작기술을 교육하고 멘토링하며 예술과 기술을 잇는 교육 실천을 이어가고 있다.",
+      "그는 Virginia Museum of Fine Arts, The Anderson Gallery, 고색뉴지엄, 아트코리아랩, 서울디자인재단, 포항문화재단, 충주문화재단, 달성대구현대미술제, 한국문화예술위원회, 강원디자인진흥원 등 한국과 미국의 다양한 기관에서 작품을 발표해왔다. Vermont Studio Center 펠로우로 선정되었으며, apexart와 Vermont Studio Center의 심사위원으로 참여했고, MIT Media Lab의 HackMIT에서는 멘토 및 심사 역할을 맡았다. 또한 Whitney Museum과 Bronx Museum에서 Guadalupe Maravilla의 퍼포먼스에 비디오그래퍼이자 퍼포머로 참여하였다.",
+      "동시에 그는 ㈜리브리드와 ㈜스타그라운드의 창립자로 활동하고 있으며, ㈜프로눔에서 Chief Creative Officer를 역임했다. 또한 성균관대학교, 한양대학교, 청주대학교, 중앙대학교, 동양대학교에서 인터랙티브 미디어, 언리얼 엔진, AI 기반 영상, 게임 관련 창작기술을 교육하고 멘토링하며 예술과 기술을 잇는 교육 실천을 이어가고 있다.",
       "Virginia Commonwealth University에서 Sculpture + Extended Media 전공으로 학사 학위를 받았고, New York University Interactive Telecommunications Program에서 전액 장학금으로 석사 학위를 취득했다."
     ],
     en: [
@@ -743,8 +788,8 @@ window.SITE = (function () {
       "Drawing from experiences of psychological and physical pain shaped by prolonged bullying in childhood and adolescence, Yu’s work also engages broader structures of violence, discrimination, and historical trauma in Korea and beyond. Rather than remaining in darkness, he searches for moments of transformation, resilience, and light that can emerge through collective witnessing and embodied experience.",
       "Centering the voices and experiences of marginalized and subjugated communities, Yu creates meditative, spiritual, and ritual-based performances and installations that invite reflection, release, and healing. His practice seeks to purify and reimagine space through shared experience, while opening pathways for others to speak about trauma, survival, and recovery.",
       "Working across sculpture, performance, VR, AR, digital twins, game engines, and physical computing, Yu expands artistic practice beyond conventional spatial and temporal limits. His interdisciplinary approach combines immersive storytelling with real-time interaction, exploring how emerging technologies can become tools for emotional resonance, communal care, and sensory transformation.",
-      "Yu has presented works in South Korea and the United States, including exhibitions at the Virginia Museum of Fine Arts, The Anderson Gallery, Gosaek Newseum, Art Korea Lab, Seoul Design Foundation, Pohang Cultural Foundation, Chungju Cultural Foundation, and the Dalseong Daegu Contemporary Art Festival. He was a fellow at the Vermont Studio Center and has served as a juror for programs including apexart and Vermont Studio Center, as well as a mentor and juror for HackMIT at the MIT Media Lab. He also participated in performances by Guadalupe Maravilla as both videographer and performer at major institutions including the Whitney Museum and the Bronx Museum.",
-      "In parallel with his artistic practice, Yu is the founder of Rebreathe Inc and StarGround Inc, and previously served as Chief Creative Officer at Pronum Inc. He is also active as an educator, currently teaching and mentoring in interactive media, Unreal Engine, AI-based moving image, and game-related creative technologies at Sungkyunkwan University, Cheongju University, Chung-Ang University, and Dongyang University.",
+      "Yu has presented works in South Korea and the United States, including exhibitions at the Virginia Museum of Fine Arts, The Anderson Gallery, Gosaek Newseum, Art Korea Lab, Seoul Design Foundation, Pohang Cultural Foundation, Chungju Cultural Foundation, the Dalseong Daegu Contemporary Art Festival, Arts Council Korea, and the Gangwon Design Promotion Agency. He was a fellow at the Vermont Studio Center and has served as a juror for programs including apexart and Vermont Studio Center, as well as a mentor and juror for HackMIT at the MIT Media Lab. He also participated in performances by Guadalupe Maravilla as both videographer and performer at major institutions including the Whitney Museum and the Bronx Museum.",
+      "In parallel with his artistic practice, Yu is the founder of Rebreathe Inc and StarGround Inc, and previously served as Chief Creative Officer at Pronum Inc. He is also active as an educator, currently teaching and mentoring in interactive media, Unreal Engine, AI-based moving image, and game-related creative technologies at Sungkyunkwan University, Hanyang University, Cheongju University, Chung-Ang University, and Dongyang University.",
       "Yu received a BFA in Sculpture and Extended Media from Virginia Commonwealth University and an MPS from the Interactive Telecommunications Program at New York University, where he studied on a full scholarship."
     ]
   };
@@ -783,20 +828,27 @@ window.SITE = (function () {
       { year: "2025.06—", what: { ko: "㈜리브리드 — 멀티모달 AI 기반 정신건강 관리 플랫폼", en: "Rebreathe Inc — multimodal AI mental-health platform" }, note: { ko: "대표이사 — VR 개발 및 경영", en: "CEO — VR development and management" }, where: { ko: "서울", en: "Seoul" } },
       { year: "2024.09—2025.11", what: { ko: "㈜프로눔 / 케이클라비스 자산운용", en: "Pronum Inc / K-Clavis Asset Management" }, note: { ko: "Chief Creative Officer (본부장) — 융합 콘텐츠 제작 총괄", en: "Chief Creative Officer — head of convergent content production" }, where: { ko: "서울", en: "Seoul" } },
       { year: "2023.03—2024.04", what: { ko: "㈜프로눔 / 케이클라비스 자산운용", en: "Pronum Inc / K-Clavis Asset Management" }, note: { ko: "Creative Director (부장) — 언리얼 개발 및 아트 디렉팅", en: "Creative Director — Unreal development and art direction" }, where: { ko: "서울", en: "Seoul" } },
-      { year: "2024.09", what: { ko: "MIT Media Lab — HackMIT", en: "MIT Media Lab — HackMIT" }, note: { ko: "기술 멘토 및 심사위원", en: "Technical mentor and juror" }, where: { ko: "미국 케임브리지", en: "Cambridge, USA" } },
       { year: "2022.06—2023.03", what: { ko: "Meta & Integer Group (TBWA)", en: "Meta & Integer Group (TBWA)" }, note: { ko: "Technical Artist (Associate Manager)", en: "Technical Artist (Associate Manager)" }, where: { ko: "미국", en: "USA" } },
-      { year: "2022.02—2022.05", what: { ko: "apexart", en: "apexart" }, note: { ko: "펠로우십 심사위원", en: "Fellowship juror" }, where: { ko: "미국 뉴욕", en: "New York, USA" } },
-      { year: "2022.01—2022.10", what: { ko: "Tien Art Company", en: "Tien Art Company" }, note: { ko: "미국 협력 운영 위원 / 소속 작가", en: "U.S. cooperative operations committee / associate artist" }, where: { ko: "미국", en: "USA" } },
-      { year: "2021.09—2021.12", what: { ko: "Vermont Studio Center", en: "Vermont Studio Center" }, note: { ko: "펠로우십 및 심사위원", en: "Fellowship and juror" }, where: { ko: "미국 버몬트", en: "Vermont, USA" } },
       { year: "2017.12—2021.10", what: { ko: "Guadalupe Maravilla (작가)", en: "Guadalupe Maravilla (artist)" }, note: { ko: "작가 보조 — Whitney Museum, Bronx Museum 퍼포먼스 비디오그래퍼 및 퍼포머", en: "Artist assistant — videographer and performer, Whitney Museum and Bronx Museum" }, where: { ko: "미국 뉴욕", en: "New York, USA" } },
       { year: "2017.12—2018.12", what: { ko: "윤보현 (작가)", en: "Bohyun Yoon (artist)" }, note: { ko: "작가 보조 (풀타임)", en: "Full-time artist assistant" }, where: { ko: "미국", en: "USA" } }
     ],
 
+    juries: [
+      { year: "2026—", what: { ko: "성균관대학교 문화예술미디어융합원 — Creative Bridge Festival (인터랙티브 미디어 전시)", en: "Sungkyunkwan University, Culture·Arts·Media Convergence Institute — Creative Bridge Festival (interactive media exhibition)" }, note: { ko: "심사위원 및 큐레이터", en: "Juror and curator" } },
+      { year: "2026—", what: { ko: "강원디자인진흥원 — 원주 문화선도산단 지역균형발전지원 (미디어아트·실감형 전시)", en: "Gangwon Design Promotion Agency — Wonju culture-led industrial complex, balanced regional development (media art & immersive exhibition)" }, note: { ko: "자문위원", en: "Advisory committee member" }, where: { ko: "원주", en: "Wonju" } },
+      { year: "2026.11", what: { ko: "한국문화예술위원회 & 성남문화재단 — Carly Whitefield (LAS Art Foundation 프로그램 총괄)", en: "Arts Council Korea & Seongnam Cultural Foundation — Carly Whitefield (Head of Programme, LAS Art Foundation)" }, note: { ko: "모더레이터", en: "Moderator" } },
+      { year: "2024.09", what: { ko: "MIT Media Lab — HackMIT", en: "MIT Media Lab — HackMIT" }, note: { ko: "기술 멘토 및 심사위원", en: "Technical mentor and juror" }, where: { ko: "미국 케임브리지", en: "Cambridge, USA" } },
+      { year: "2022.02—2022.05", what: { ko: "apexart", en: "apexart" }, note: { ko: "펠로우십 심사위원", en: "Fellowship juror" }, where: { ko: "미국 뉴욕", en: "New York, USA" } },
+      { year: "2022.01—2022.10", what: { ko: "Tien Art Company", en: "Tien Art Company" }, note: { ko: "미국 협력 운영 위원 / 소속 작가", en: "U.S. cooperative operations committee / associate artist" }, where: { ko: "미국", en: "USA" } },
+      { year: "2020.02—", what: { ko: "Vermont Studio Center", en: "Vermont Studio Center" }, note: { ko: "펠로우십 심사위원", en: "Fellowship juror" }, where: { ko: "미국 버몬트", en: "Vermont, USA" } }
+    ],
+
     awards: [
+      { year: "2026", what: { ko: "강원디자인진흥원 실감형 콘텐츠 미디어 전시 작가 선정 (₩1,500,000) / 개인", en: "Gangwon Design Promotion Agency, immersive content media exhibition (₩1,500,000) / solo" }, where: { ko: "강원디자인진흥원", en: "Gangwon Design Promotion Agency" } },
+      { year: "2026", what: { ko: "RISE 사업 선정 — 2026 Ars Electronica 국제 공동 창작 및 전시 운영, 국제 전시 참여", en: "RISE programme — international co-creation, exhibition and participation, Ars Electronica 2026" }, where: { ko: "성균관대학교 & Ars Electronica", en: "SKKU & Ars Electronica" } },
       { year: "2026", what: { ko: "Ape Camp 후속 지원 선정 (₩10,000,000) / 팀", en: "Ape Camp follow-up grant (₩10,000,000) / team" }, where: { ko: "한국문화예술위원회", en: "Arts Council Korea" } },
       { year: "2026", what: { ko: "Ape Camp 참여 선정 (기술 및 예술가)", en: "Ape Camp selection (technologist & artist)" }, where: { ko: "한국문화예술위원회", en: "Arts Council Korea" } },
       { year: "2026", what: { ko: "초기창업패키지 선정 (₩100,000,000) / 리브리드", en: "Early Startup Package (₩100,000,000) / Rebreathe" }, where: { ko: "중소벤처기업부", en: "Ministry of SMEs and Startups" } },
-      { year: "2026", what: { ko: "성균관대학교 RISE 사업 선정 — ARS ELECTRONICA 방문 및 작품 발표", en: "SKKU RISE programme — ARS ELECTRONICA visit and presentation" }, where: { ko: "성균관대학교 & ARS ELECTRONICA", en: "SKKU & ARS ELECTRONICA" } },
       { year: "2025", what: { ko: "2025 아트코리아랩 테스트베드 작가선정 — 사운드 디자인 랩 (₩7,500,000) / 개인", en: "Art Korea Lab Testbed — Sound Design Lab (₩7,500,000) / solo" }, where: { ko: "예술경영지원센터", en: "KAMS" } },
       { year: "2025", what: { ko: "예비창업패키지 선정 (₩60,000,000) / 리브리드", en: "Pre-Startup Package (₩60,000,000) / Rebreathe" }, where: { ko: "중소벤처기업부", en: "Ministry of SMEs and Startups" } },
       { year: "2025", what: { ko: "청년 창작자 양성사업 선정 작가 (₩5,000,000) / 개인", en: "Young Creator Development Programme (₩5,000,000) / solo" }, where: { ko: "서울디자인재단", en: "Seoul Design Foundation" } },
@@ -814,8 +866,9 @@ window.SITE = (function () {
     ],
 
     exhibitions: [
-      { year: "2027", what: { ko: "APE Camp 후속 지원 전시 / 그룹전 (예정)", en: "APE Camp follow-up exhibition / group (forthcoming)" }, where: { ko: "한국문화예술위원회, 서울", en: "Arts Council Korea, Seoul" } },
-      { year: "2026", what: { ko: "닿지 않는 집 (A Home Beyond Reach) / 팀 전시 (예정)", en: "A Home Beyond Reach / team exhibition (forthcoming)" }, where: { ko: "Space55 (한국문화예술위원회), 서울", en: "Space55 (Arts Council Korea), Seoul" } },
+      { year: "2027", what: { ko: "APE Camp 후속 지원 전시 / 그룹전 (예정)", en: "APE Camp follow-up exhibition / group (forthcoming)" }, where: { ko: "베슬스 VESSLS (한국문화예술위원회), 서울", en: "VESSLS (Arts Council Korea), Seoul" } },
+      { year: "2026", what: { ko: "닿지 않는 집 (A Home Beyond Reach) / 팀 전시", en: "A Home Beyond Reach / team exhibition" }, where: { ko: "Space55 (한국문화예술위원회), 서울", en: "Space55 (Arts Council Korea), Seoul" } },
+      { year: "2026", what: { ko: "종간수화 (種間水話) Part.2 / 그룹전", en: "Interspecies Water Talk, Part 2 / group" }, where: { ko: "강원디자인진흥원, 강원", en: "Gangwon Design Promotion Agency, Gangwon" } },
       { year: "2025", what: { ko: "랩들이 (Lab Coming Day) / 그룹전", en: "Lab Coming Day / group" }, where: { ko: "아트코리아랩 (예술경영지원센터), 서울", en: "Art Korea Lab (KAMS), Seoul" } },
       { year: "2025", what: { ko: "NEXT HI-LIGHT (청년 창작자 양성사업 전시) / 그룹전", en: "NEXT HI-LIGHT / group" }, where: { ko: "동대문디자인플라자 DDP (서울디자인재단), 서울", en: "DDP (Seoul Design Foundation), Seoul" } },
       { year: "2024", what: { ko: "예술과 공학의 장벽은 우리 마음속에만 존재한다 / 그룹전", en: "The Wall Between Art and Engineering Exists Only in Our Minds / group" }, where: { ko: "조선식산은행 (충주문화재단), 충주", en: "Joseon Siksan Bank (Chungju Cultural Foundation), Chungju" } },

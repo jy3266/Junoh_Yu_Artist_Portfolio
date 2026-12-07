@@ -56,13 +56,17 @@ Everything editable lives in **`assets/js/data.js`**. Nothing else needs to chan
 }
 ```
 
+A work can also split its photos into groups — the piece itself, then the research
+behind it. `groups: [{ from: 6, label: { ko, en }, note: { ko, en } }]` puts a short
+heading (and an optional paragraph) above photo 6 on the work page.
+
 Any field written as `{ ko, en }` switches with the language toggle. A field written as a
 plain string (like `dimensions`) is shown as-is in both languages.
 
 ### Edit the bio, CV, or interface text
 
 - Artist statement → the `bio` object (`ko` and `en` arrays, one string per paragraph).
-- CV → the `cv` object (`education`, `teaching`, `awards`, `exhibitions`, `publications`).
+- CV → the `cv` object (`education`, `teaching`, `juries`, `awards`, `exhibitions`, `publications`).
 - Buttons, section headings, nav labels → the `ui` object at the top of the file.
 
 ### Change the default language
