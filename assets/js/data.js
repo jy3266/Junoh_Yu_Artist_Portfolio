@@ -282,7 +282,7 @@ window.SITE = (function () {
       slug: "interspecies-water-talk",
       cat: "interactive",
       year: "2024",
-      images: 6,
+      images: 3,
       title: { ko: "종간수화 (種間水話) Part.1", en: "Interspecies Water Talk, Part 1" },
       venue: { ko: "제 6의 섬 (The Sixisles), 동빈창고 1969, 포항문화재단", en: "The Sixisles, Dongbin Warehouse 1969, Pohang Cultural Foundation" },
       dimensions: "2,900 × 5,800 × 2,680 cm",
