@@ -208,11 +208,12 @@ window.SITE = (function () {
       slug: "a-home-beyond-reach",
       cat: "interactive",
       year: "2026",
-      images: 13,
-      /* photos 6–13: the senior-centre and home visits the work grew from */
+      images: 14,
+      /* photo 6: the VR point-cloud scan of a home;
+         photos 7–14: the senior-centre and home visits the work grew from */
       groups: [
         {
-          from: 6,
+          from: 7,
           label: { ko: "작업의 출발 — 노인정 방문", en: "Where it began — visiting senior centres" },
           note: {
             ko: "〈닿지 않는 집〉은 우리 곁에 있지만 쉽게 닿을 수 없는 사람들의 공간에 대한 이야기입니다. 작업은 노인정과 가정을 찾아가 홀로 지내시는 어르신들과 식사를 나누고, 인터뷰를 하며, 그분들의 하루와 집에 대한 이야기를 듣는 데서 시작되었습니다.",
@@ -224,12 +225,12 @@ window.SITE = (function () {
       subtitle: { ko: "A Home Beyond Reach", en: "닿지 않는 집" },
       venue: {
         ko: "Ape Camp 후속 지원, Space55 (한국문화예술위원회)",
-        en: "Ape Camp follow-up grant, Space55 (Arts Council Korea)"
+        en: "APE Camp follow-up support, Space55 (Arts Council Korea)"
       },
-      dimensions: { ko: "3,000 × 3,000 × 2,400 cm (공간 전체 규격)", en: "3,000 × 3,000 × 2,400 cm (full spatial dimension)" },
+      dimensions: { ko: "300 × 300 × 240 cm (공간 전체 규격)", en: "118.1 × 118.1 × 94.5 in (entire space)" },
       materials: {
         ko: "언리얼 엔진, 라즈베리파이 4, UWB-ESP32, 진동 모터, 진동 스피커",
-        en: "Unreal Engine, Raspberry Pi 4, UWB-ESP32, vibration motors, vibration speakers"
+        en: "Unreal Engine, Raspberry Pi 4, UWB-ESP32, vibration motors, contact speakers"
       },
       video: "https://youtu.be/7Qcoemy44ko"
     },
@@ -237,13 +238,14 @@ window.SITE = (function () {
       slug: "interspecies-water-talk-2",
       cat: "interactive",
       year: "2026",
-      images: 3,
-      title: { ko: "종간수화 (種間水話) Part.2", en: "Interspecies Water Talk, Part 2" },
+      images: 5,
+      /* photos 1–3: the installation; 4–5: the web & VR experience */
+      title: { ko: "종간수화 (種間水話) Part.2", en: "Interspecies Sign Language (種間水話), Part 2" },
       venue: { ko: "강원디자인진흥원", en: "Gangwon Design Promotion Agency" },
-      dimensions: "2,900 × 5,800 × 2,680 cm",
+      dimensions: { ko: "290 × 580 × 268 cm", en: "114.2 × 228.3 × 105.5 in" },
       materials: {
         ko: "언리얼 엔진 및 풀스택 개발, AWS IoT Core, 자작나무, 인조가죽, 수중 펌프, 아크릴, 물, 아두이노",
-        en: "Unreal Engine and full-stack development, AWS IoT Core, birch, synthetic leather, submersible pump, acrylic, water, Arduino"
+        en: "Unreal Engine & full-stack development, AWS IoT Core, birch, faux leather, submersible pump, acrylic, water, Arduino"
       },
       link: "https://butterfly-branch-app-wldne.ondigitalocean.app/",
       linkLabel: { ko: "체험해 보기", en: "Try the experience" }
@@ -254,13 +256,13 @@ window.SITE = (function () {
       year: "2025",
       images: 2,
       cover: 2,
-      title: { ko: "기후층 (氣候層)", en: "A Weather Within" },
-      subtitle: { ko: "A Weather Within", en: "기후층 (氣候層)" },
+      title: { ko: "기후층 (氣候層)", en: "Climate Layer (氣候層): A Weather Within" },
+      subtitle: { ko: "A Weather Within", en: "기후층" },
       venue: { ko: "NEXT HI-LIGHT, 서울디자인재단 / DDP", en: "NEXT HI-LIGHT, Seoul Design Foundation / DDP" },
-      dimensions: "100 × 100 × 220 cm",
+      dimensions: { ko: "100 × 100 × 220 cm (설치 규격)", en: "39.4 × 39.4 × 86.6 in (as installed)" },
       materials: {
         ko: "철제, 아크릴(검정), 미니 워터펌프, PC, 아두이노, 거리감지 센서, 투명 LED 스크린, 언리얼 엔진 및 풀스택 개발",
-        en: "Steel, black acrylic, miniature water pumps, PC, Arduino, proximity sensors, transparent LED screen, Unreal Engine and full-stack development"
+        en: "Steel, black acrylic, mini water pump, PC, Arduino, distance sensor, transparent LED screen, Unreal Engine & full-stack development"
       },
       video: "https://youtu.be/ZCdgfG52UgY"
     },
@@ -271,10 +273,10 @@ window.SITE = (function () {
       images: 2,
       title: { ko: "다시, 숨", en: "Breathe Again" },
       venue: { ko: "랩들이 (Lab Coming Day), 아트코리아랩", en: "Lab Coming Day, Art Korea Lab" },
-      dimensions: { ko: "200 × 300 × 140 cm (공간 전체 규격)", en: "200 × 300 × 140 cm (full spatial dimension)" },
+      dimensions: { ko: "200 × 300 × 140 cm (공간 전체 규격)", en: "78.7 × 118.1 × 55.1 in (entire space)" },
       materials: {
-        ko: "철재, 라즈베리파이, 심박 및 EGG 센서, 키넥트, 진동 기반 악기(공, 크리스탈 악기), 65인치 모니터",
-        en: "Steel, Raspberry Pi, heart-rate and EGG sensors, Kinect, vibration-based instruments (gong, crystal bowls), 65-inch monitor"
+        ko: "철재, 라즈베리파이, 심박 및 EEG 센서, 키넥트, 진동 기반 악기(공, 크리스탈 악기), 65인치 모니터",
+        en: "Steel, Raspberry Pi, sensors (heart rate, EEG), Kinect, vibration-based instruments (gong, crystal instrument), 65-inch monitor"
       },
       video: "https://youtu.be/kjp_LeJVPIE"
     },
@@ -283,12 +285,12 @@ window.SITE = (function () {
       cat: "interactive",
       year: "2024",
       images: 3,
-      title: { ko: "종간수화 (種間水話) Part.1", en: "Interspecies Water Talk, Part 1" },
+      title: { ko: "종간수화 (種間水話) Part.1", en: "Interspecies Sign Language (種間水話), Part 1" },
       venue: { ko: "제 6의 섬 (The Sixisles), 동빈창고 1969, 포항문화재단", en: "The Sixisles, Dongbin Warehouse 1969, Pohang Cultural Foundation" },
-      dimensions: "2,900 × 5,800 × 2,680 cm",
+      dimensions: { ko: "290 × 580 × 268 cm", en: "114.2 × 228.3 × 105.5 in" },
       materials: {
         ko: "목재(죽은 양버즘나무), 레진, 아크릴, 피에조 및 무게감지 센서, 아두이노, ESP8266 모듈, 프로젝터 4대, 철제, 물, 언리얼 엔진",
-        en: "Timber (dead sycamore), resin, acrylic, piezo and load sensors, Arduino, ESP8266 modules, four projectors, steel, water, Unreal Engine"
+        en: "Wood (dead sycamore tree), resin, acrylic, sensors (piezo & weight), Arduino, ESP8266 module, 4 projectors, steel, water, Unreal Engine"
       }
     },
     {
@@ -298,10 +300,10 @@ window.SITE = (function () {
       images: 7,
       title: { ko: "해방된 기억", en: "Liberated Memory" },
       venue: { ko: "그래도, 낭만 (달성대구현대미술제), 강정보 디아크, 달성문화재단", en: "Still, Romance — Dalseong Daegu Contemporary Art Festival, The ARC, Dalseong Cultural Foundation" },
-      dimensions: "2,900 × 5,800 × 2,680 cm",
+      dimensions: { ko: "290 × 580 × 268 cm", en: "114.2 × 228.3 × 105.5 in" },
       materials: {
         ko: "디지털 트윈(가상현실), 아두이노 및 센서, 프로젝터, 소지용 종이, 유리, 나무, 철제 구조, 초",
-        en: "Digital twin (virtual reality), Arduino and sensors, projectors, burning paper, glass, wood, steel structure, candles"
+        en: "Digital twin (virtual reality), Arduino & sensors, projector, ritual burning paper, glass, wood, steel structure, candles"
       }
     },
     {
@@ -311,10 +313,10 @@ window.SITE = (function () {
       images: 4,
       cover: 2,
       title: { ko: "마지막 희망", en: "The Last Hope" },
-      dimensions: "78 × 63 × 50 cm",
+      dimensions: { ko: "78 × 63 × 50 cm", en: "30.7 × 24.8 × 19.7 in" },
       materials: {
         ko: "나무, 풍선, 레진, 철, 펠티에 모듈, 아두이노, LED",
-        en: "Wood, balloon, resin, steel, Peltier module, Arduino, LED"
+        en: "Wood, balloon, resin, iron, Peltier module, Arduino, LED"
       }
     },
     {
@@ -323,7 +325,7 @@ window.SITE = (function () {
       year: "2022",
       images: 10,
       title: { ko: "시간의 한계", en: "The Limitation of Time" },
-      dimensions: "101 × 101 × 38 cm",
+      dimensions: { ko: "101 × 101 × 38 cm", en: "39.8 × 39.8 × 15.0 in" },
       materials: {
         ko: "나무, 유리, 레진, 펌프, 잡초, 금속 기어, 기어 모터, 콘크리트, 아두이노, 휴대용 배터리",
         en: "Wood, glass, resin, pump, weeds, metal gears, gear motor, concrete, Arduino, portable battery"
@@ -335,10 +337,10 @@ window.SITE = (function () {
       year: "2021",
       images: 6,
       title: { ko: "“Holding me..”", en: "“Holding me..”" },
-      dimensions: "68 × 38 × 88 cm",
+      dimensions: { ko: "68 × 38 × 88 cm", en: "26.8 × 15.0 × 34.6 in" },
       materials: {
         ko: "나무, LED, 레진, 유리, 물, 펌프, 아두이노, p5.js, 컴퓨터 비전",
-        en: "Wood, LED, resin, glass, water, pump, Arduino, p5.js, computer vision"
+        en: "Wood, LED, resin, glass, water, pump, Arduino, p5.js, Computer Vision"
       }
     },
 
@@ -350,8 +352,8 @@ window.SITE = (function () {
       images: 3,
       cover: 2,
       title: { ko: "시간의 관찰", en: "Observation of Time" },
-      dimensions: "83 × 63 × 116 cm",
-      materials: { ko: "나무, 모래, 뼈 가루, 발열 전구", en: "Wood, sand, bone ash, heat lamp" }
+      dimensions: { ko: "83 × 63 × 116 cm", en: "32.7 × 24.8 × 45.7 in" },
+      materials: { ko: "나무, 모래, 뼈 가루, 발열 전구", en: "Wood, sand, bone powder, heat lamp" }
     },
     {
       slug: "sound-of-memory",
@@ -360,10 +362,10 @@ window.SITE = (function () {
       images: 9,
       cover: 3,
       title: { ko: "기억의 소리", en: "The Sound of Memory" },
-      dimensions: "60 × 50 × 105 cm",
+      dimensions: { ko: "60 × 50 × 105 cm", en: "23.6 × 19.7 × 41.3 in" },
       materials: {
         ko: "나무, 에폭시, 식물 램프, 플라스틱, 고목나무, 하모니카",
-        en: "Wood, epoxy, grow lamp, plastic, old timber, harmonica"
+        en: "Wood, epoxy, plant grow light, plastic, old tree, harmonica"
       }
     },
     {
@@ -371,8 +373,8 @@ window.SITE = (function () {
       cat: "installation",
       year: "2019",
       images: 4,
-      title: { ko: "넘어선 다리", en: "The Bridge Beyond" },
-      dimensions: "30 × 48 × 68 cm",
+      title: { ko: "“넘어선 다리”", en: "“The Bridge Beyond”" },
+      dimensions: { ko: "30 × 48 × 68 cm", en: "11.8 × 18.9 × 26.8 in" },
       materials: { ko: "나무, LED, 찰흙, 유리, 물, 플라스틱", en: "Wood, LED, clay, glass, water, plastic" }
     },
     {
@@ -383,8 +385,8 @@ window.SITE = (function () {
       cover: 3,
       title: { ko: "마음의 기도", en: "Prayer of the Heart" },
       venue: { ko: "InLight Exhibition, Virginia Museum of Fine Arts", en: "InLight Exhibition, Virginia Museum of Fine Arts" },
-      dimensions: "259 × 259 × 213 cm",
-      materials: { ko: "나무, LED, 물, 스티로폼, 향초", en: "Wood, LED, water, styrofoam, incense candles" }
+      dimensions: { ko: "259 × 259 × 213 cm", en: "102.0 × 102.0 × 83.9 in" },
+      materials: { ko: "나무, LED, 물, 스티로폼, 향초", en: "Wood, LED, water, styrofoam, scented candles" }
     },
     {
       slug: "forgotten-child",
@@ -393,8 +395,8 @@ window.SITE = (function () {
       images: 6,
       cover: 2,
       title: { ko: "잊혀진 아이", en: "The Forgotten Child" },
-      dimensions: "22 × 38 × 55 cm",
-      materials: { ko: "나무, 유리, 향초, 전구, 물", en: "Wood, glass, incense candle, light bulb, water" }
+      dimensions: { ko: "22 × 38 × 55 cm", en: "8.7 × 15.0 × 21.7 in" },
+      materials: { ko: "나무, 유리, 향초, 전구, 물", en: "Wood, glass, scented candle, light bulb, water" }
     },
     {
       slug: "are-you-warm",
@@ -402,10 +404,10 @@ window.SITE = (function () {
       year: "2017",
       images: 10,
       title: { ko: "“따뜻하니?”", en: "“Are You Warm?”" },
-      dimensions: "40 × 55 × 60 cm",
+      dimensions: { ko: "40 × 55 × 60 cm", en: "15.7 × 21.7 × 23.6 in" },
       materials: {
         ko: "나무, 미니 형광등, 에폭시, 유리, 물, 펌프, 타일",
-        en: "Wood, miniature fluorescent tubes, epoxy, glass, water, pump, tile"
+        en: "Wood, mini fluorescent lamp, epoxy, glass, water, pump, tile"
       }
     },
     {
@@ -415,7 +417,7 @@ window.SITE = (function () {
       images: 5,
       title: { ko: "이겨냄의 순간", en: "The Moment of Overcoming" },
       venue: { ko: "Reconnection (개인전), The Anderson Gallery", en: "Reconnection (solo), The Anderson Gallery" },
-      dimensions: "53 × 76 × 45 cm",
+      dimensions: { ko: "53 × 76 × 45 cm", en: "20.9 × 29.9 × 17.7 in" },
       materials: {
         ko: "나무, 페인트, 에폭시, LED, 전구, 물, 유리, 스티로폼",
         en: "Wood, paint, epoxy, LED, light bulbs, water, glass, styrofoam"
@@ -427,9 +429,9 @@ window.SITE = (function () {
       year: "2015",
       images: 8,
       cover: 6,
-      title: { ko: "종착역", en: "The Last Station" },
-      dimensions: "213 × 121 × 121 cm",
-      materials: { ko: "철, 전구, 솜, 연무기", en: "Steel, light bulbs, cotton, fog machine" }
+      title: { ko: "종착역", en: "The Last Stop" },
+      dimensions: { ko: "213 × 121 × 121 cm", en: "83.9 × 47.6 × 47.6 in" },
+      materials: { ko: "철, 전구, 솜, 연무기", en: "Iron, light bulbs, cotton, fog machine" }
     },
     {
       slug: "warm-loneliness",
@@ -437,16 +439,16 @@ window.SITE = (function () {
       year: "2015",
       images: 2,
       title: { ko: "따스한 외로움", en: "Warm Loneliness" },
-      dimensions: "187 × 144 × 187 cm",
-      materials: { ko: "스티로폼, 형광등, 페인트", en: "Styrofoam, fluorescent tube, paint" }
+      dimensions: { ko: "187 × 144 × 187 cm", en: "73.6 × 56.7 × 73.6 in" },
+      materials: { ko: "스티로폼, 형광등, 페인트", en: "Styrofoam, fluorescent lamps, paint" }
     },
     {
       slug: "gateway-of-chaos",
       cat: "installation",
       year: "2014",
       images: 6,
-      title: { ko: "혼돈의 출입구", en: "The Gateway of Chaos" },
-      dimensions: "175 × 22 × 228 cm",
+      title: { ko: "혼돈의 출입구", en: "Gateway of Chaos" },
+      dimensions: { ko: "175 × 22 × 228 cm", en: "68.9 × 8.7 × 89.8 in" },
       materials: { ko: "나무, 전구, 페인트", en: "Wood, light bulbs, paint" }
     },
 
@@ -457,7 +459,7 @@ window.SITE = (function () {
       year: "2017",
       images: 7,
       cover: 7,
-      title: { ko: "사이", en: "In Between" },
+      title: { ko: "사이", en: "Between" },
       materials: {
         ko: "퍼포먼스 — 금박, 검정 비닐, 로프, 드럼, 참여자 다수",
         en: "Performance — gold foil, black plastic, rope, drums, multiple participants"
@@ -495,8 +497,8 @@ window.SITE = (function () {
       cat: "performance",
       year: "2016",
       images: 8,
-      title: { ko: "어느 비오는 날", en: "A Rainy Day" },
-      dimensions: "190 × 121 × 396 cm",
+      title: { ko: "어느 비오는 날", en: "One Rainy Day" },
+      dimensions: { ko: "190 × 121 × 396 cm", en: "74.8 × 47.6 × 155.9 in" },
       materials: { ko: "나무, 오일 페인트, 레진, 물, 펌프", en: "Wood, oil paint, resin, water, pump" },
       video: "https://vimeo.com/317351171/518657842b"
     },
@@ -571,7 +573,7 @@ window.SITE = (function () {
       title: { ko: "리브리드 Ver.2 — “대화모드 / 걷기모드”", en: "REBREATHE Ver.2 — “Talk Mode / Walk Mode”" },
       venue: {
         ko: "R&D 사업 (유소년 정신건강 및 자살예방 플랫폼)",
-        en: "R&D programme (children’s mental health & suicide prevention platform)"
+        en: "R&D project (children & youth mental health & suicide prevention platform)"
       },
       materials: {
         ko: "자녀 전용 앱 — 언리얼 엔진, 멀티모달 AI, 디지털 크리처",
@@ -819,23 +821,23 @@ window.SITE = (function () {
     ],
 
     teaching: [
-      { year: "2026.09—", what: { ko: "한양대학교 소프트웨어융합대학 ICT융합학부", en: "Hanyang University, ICT Convergence" }, note: { ko: "객원교수 — 인터랙티브 멀티미디어", en: "Visiting Professor — Interactive Multimedia" }, where: { ko: "서울", en: "Seoul" } },
-      { year: "2026.03—", what: { ko: "성균관대학교 영상학부 & 게임디자인학부", en: "Sungkyunkwan University, Film & Game Design" }, note: { ko: "겸임교수 — AI 기반 인터랙티브 영상 및 아트 / 몰입형 내러티브 / 언리얼 기반 실감 콘텐츠 제작 / 캡스톤 디자인", en: "Adjunct Professor — AI-based interactive moving image, immersive narrative, Unreal-based experiential content, capstone design" }, where: { ko: "서울", en: "Seoul" } },
-      { year: "2025.08—", what: { ko: "청주대학교 예술학부 디지털미디어디자인학과", en: "Cheongju University, Digital Media Design" }, note: { ko: "객원교수 — 인터랙션 디자인 / 디지털 조형 실습 I, II", en: "Visiting Professor — Interaction design, digital form studio I & II" }, where: { ko: "청주", en: "Cheongju" } },
-      { year: "2025.08—", what: { ko: "중앙대학교 예술공학부", en: "Chung-Ang University, Art & Technology" }, note: { ko: "객원교수 (기술멘토) — 캡스톤 디자인 (언리얼 엔진 & 아두이노)", en: "Visiting Professor / technical mentor — capstone design (Unreal Engine & Arduino)" }, where: { ko: "서울", en: "Seoul" } },
-      { year: "2025.03—", what: { ko: "동양대학교 게임학부", en: "Dongyang University, Game Studies" }, note: { ko: "겸임교수 — 게임애니메이션 스튜디오 / 레벨 & 배경 디자인", en: "Adjunct Professor — game animation studio, level & environment design" }, where: { ko: "동두천", en: "Dongducheon" } },
-      { year: "2025.09—", what: { ko: "㈜스타그라운드 — 블록체인 기반 탄소배출권 관리 플랫폼", en: "StarGround Inc — blockchain-based carbon credit platform" }, note: { ko: "대표이사 — 디지털 트윈 개발 및 경영", en: "CEO — digital twin development and management" }, where: { ko: "서울", en: "Seoul" } },
-      { year: "2025.06—", what: { ko: "㈜리브리드 — 멀티모달 AI 기반 정신건강 관리 플랫폼", en: "Rebreathe Inc — multimodal AI mental-health platform" }, note: { ko: "대표이사 — VR 개발 및 경영", en: "CEO — VR development and management" }, where: { ko: "서울", en: "Seoul" } },
-      { year: "2024.09—2025.11", what: { ko: "㈜프로눔 / 케이클라비스 자산운용", en: "Pronum Inc / K-Clavis Asset Management" }, note: { ko: "Chief Creative Officer (본부장) — 융합 콘텐츠 제작 총괄", en: "Chief Creative Officer — head of convergent content production" }, where: { ko: "서울", en: "Seoul" } },
-      { year: "2023.03—2024.04", what: { ko: "㈜프로눔 / 케이클라비스 자산운용", en: "Pronum Inc / K-Clavis Asset Management" }, note: { ko: "Creative Director (부장) — 언리얼 개발 및 아트 디렉팅", en: "Creative Director — Unreal development and art direction" }, where: { ko: "서울", en: "Seoul" } },
+      { year: "2026.09—", what: { ko: "한양대학교 소프트웨어융합대학 ICT융합학부", en: "Hanyang University, School of ICT Convergence" }, note: { ko: "객원교수 — 인터랙티브 멀티미디어", en: "Visiting Professor — Interactive Multimedia" }, where: { ko: "서울", en: "Seoul" } },
+      { year: "2026.03—", what: { ko: "성균관대학교 영상학부 & 게임디자인학부", en: "Sungkyunkwan University (Film / Game Design)" }, note: { ko: "겸임교수 — AI 기반 인터랙티브 영상 및 아트 / 몰입형 내러티브 / 언리얼 기반 실감 콘텐츠 제작 / 캡스톤 디자인", en: "Adjunct Professor — AI-based interactive video & art, immersive narrative & interactive design, Unreal-based immersive content, capstone design" }, where: { ko: "서울", en: "Seoul" } },
+      { year: "2025.08—", what: { ko: "청주대학교 예술학부 디지털미디어디자인학과", en: "Cheongju University, Dept. of Digital Media Design" }, note: { ko: "객원교수 — 인터랙션 디자인 / 디지털 조형 실습 I, II", en: "Visiting Professor — Interaction design, digital form studio I & II" }, where: { ko: "청주", en: "Cheongju" } },
+      { year: "2025.08—", what: { ko: "중앙대학교 예술공학부", en: "Chung-Ang University, School of Art & Technology" }, note: { ko: "객원교수 (기술멘토) — 캡스톤 디자인 (언리얼 엔진 & 아두이노)", en: "Visiting Professor (tech mentor) — capstone design (Unreal Engine & Arduino)" }, where: { ko: "서울", en: "Seoul" } },
+      { year: "2025.03—", what: { ko: "동양대학교 게임학부", en: "Dongyang University, School of Games" }, note: { ko: "겸임교수 — 게임애니메이션 스튜디오 / 레벨 & 배경 디자인", en: "Adjunct Professor — game animation studio, level & background design" }, where: { ko: "동두천", en: "Dongducheon" } },
+      { year: "2025.09—", what: { ko: "㈜스타그라운드 — 블록체인 기반 탄소배출권 관리 플랫폼", en: "StarGround Inc. — blockchain carbon credit platform" }, note: { ko: "대표이사 — 디지털 트윈 개발 및 경영", en: "CEO — digital twin development & management" }, where: { ko: "서울", en: "Seoul" } },
+      { year: "2025.06—", what: { ko: "㈜리브리드 — 멀티모달 AI 기반 정신건강 관리 플랫폼", en: "REBREATHE Inc. — multimodal AI mental health platform" }, note: { ko: "대표이사 — VR 개발 및 경영", en: "CEO — VR development & management" }, where: { ko: "서울", en: "Seoul" } },
+      { year: "2024.09—2025.11", what: { ko: "㈜프로눔 / 케이클라비스 자산운용", en: "Pronum Inc. / K-Clavis Asset Management" }, note: { ko: "Chief Creative Officer (본부장) — 융합 콘텐츠 제작 총괄", en: "Chief Creative Officer — head of convergence content production" }, where: { ko: "서울", en: "Seoul" } },
+      { year: "2023.03—2024.04", what: { ko: "㈜프로눔 / 케이클라비스 자산운용", en: "Pronum Inc. / K-Clavis Asset Management" }, note: { ko: "Creative Director (부장) — 언리얼 개발 및 아트 디렉팅", en: "Creative Director — Unreal development & art direction" }, where: { ko: "서울", en: "Seoul" } },
       { year: "2022.06—2023.03", what: { ko: "Meta & Integer Group (TBWA)", en: "Meta & Integer Group (TBWA)" }, note: { ko: "Technical Artist (Associate Manager)", en: "Technical Artist (Associate Manager)" }, where: { ko: "미국", en: "USA" } },
       { year: "2017.12—2021.10", what: { ko: "Guadalupe Maravilla (작가)", en: "Guadalupe Maravilla (artist)" }, note: { ko: "작가 보조 — Whitney Museum, Bronx Museum 퍼포먼스 비디오그래퍼 및 퍼포머", en: "Artist assistant — videographer and performer, Whitney Museum and Bronx Museum" }, where: { ko: "미국 뉴욕", en: "New York, USA" } },
       { year: "2017.12—2018.12", what: { ko: "윤보현 (작가)", en: "Bohyun Yoon (artist)" }, note: { ko: "작가 보조 (풀타임)", en: "Full-time artist assistant" }, where: { ko: "미국", en: "USA" } }
     ],
 
     juries: [
-      { year: "2026—", what: { ko: "성균관대학교 문화예술미디어융합원 — Creative Bridge Festival (인터랙티브 미디어 전시)", en: "Sungkyunkwan University, Culture·Arts·Media Convergence Institute — Creative Bridge Festival (interactive media exhibition)" }, note: { ko: "심사위원 및 큐레이터", en: "Juror and curator" } },
-      { year: "2026—", what: { ko: "강원디자인진흥원 — 원주 문화선도산단 지역균형발전지원 (미디어아트·실감형 전시)", en: "Gangwon Design Promotion Agency — Wonju culture-led industrial complex, balanced regional development (media art & immersive exhibition)" }, note: { ko: "자문위원", en: "Advisory committee member" }, where: { ko: "원주", en: "Wonju" } },
+      { year: "2026—", what: { ko: "성균관대학교 문화예술미디어융합원 — Creative Bridge Festival (인터랙티브 미디어 전시)", en: "SKKU Convergence Institute for Culture, Arts, and Media — Creative Bridge Festival (interactive media exhibition)" }, note: { ko: "심사위원 및 큐레이터", en: "Juror & curator" } },
+      { year: "2026—", what: { ko: "강원디자인진흥원 — 원주 문화선도산단 지역균형발전지원 (미디어아트·실감형 전시)", en: "Gangwon Institute of Design Promotion (GIDP) — Wonju culture-led industrial complex, regional development (media art · immersive exhibition)" }, note: { ko: "자문위원", en: "Advisory committee member" }, where: { ko: "원주", en: "Wonju" } },
       { year: "2026.11", what: { ko: "한국문화예술위원회 & 성남문화재단 — Carly Whitefield (LAS Art Foundation 프로그램 총괄)", en: "Arts Council Korea & Seongnam Cultural Foundation — Carly Whitefield (Head of Programme, LAS Art Foundation)" }, note: { ko: "모더레이터", en: "Moderator" } },
       { year: "2024.09", what: { ko: "MIT Media Lab — HackMIT", en: "MIT Media Lab — HackMIT" }, note: { ko: "기술 멘토 및 심사위원", en: "Technical mentor and juror" }, where: { ko: "미국 케임브리지", en: "Cambridge, USA" } },
       { year: "2022.02—2022.05", what: { ko: "apexart", en: "apexart" }, note: { ko: "펠로우십 심사위원", en: "Fellowship juror" }, where: { ko: "미국 뉴욕", en: "New York, USA" } },
@@ -844,20 +846,20 @@ window.SITE = (function () {
     ],
 
     awards: [
-      { year: "2026", what: { ko: "강원디자인진흥원 실감형 콘텐츠 미디어 전시 작가 선정 (₩1,500,000) / 개인", en: "Gangwon Design Promotion Agency, immersive content media exhibition (₩1,500,000) / solo" }, where: { ko: "강원디자인진흥원", en: "Gangwon Design Promotion Agency" } },
-      { year: "2026", what: { ko: "RISE 사업 선정 — 2026 Ars Electronica 국제 공동 창작 및 전시 운영, 국제 전시 참여", en: "RISE programme — international co-creation, exhibition and participation, Ars Electronica 2026" }, where: { ko: "성균관대학교 & Ars Electronica", en: "SKKU & Ars Electronica" } },
-      { year: "2026", what: { ko: "Ape Camp 후속 지원 선정 (₩10,000,000) / 팀", en: "Ape Camp follow-up grant (₩10,000,000) / team" }, where: { ko: "한국문화예술위원회", en: "Arts Council Korea" } },
-      { year: "2026", what: { ko: "Ape Camp 참여 선정 (기술 및 예술가)", en: "Ape Camp selection (technologist & artist)" }, where: { ko: "한국문화예술위원회", en: "Arts Council Korea" } },
-      { year: "2026", what: { ko: "초기창업패키지 선정 (₩100,000,000) / 리브리드", en: "Early Startup Package (₩100,000,000) / Rebreathe" }, where: { ko: "중소벤처기업부", en: "Ministry of SMEs and Startups" } },
-      { year: "2025", what: { ko: "2025 아트코리아랩 테스트베드 작가선정 — 사운드 디자인 랩 (₩7,500,000) / 개인", en: "Art Korea Lab Testbed — Sound Design Lab (₩7,500,000) / solo" }, where: { ko: "예술경영지원센터", en: "KAMS" } },
-      { year: "2025", what: { ko: "예비창업패키지 선정 (₩60,000,000) / 리브리드", en: "Pre-Startup Package (₩60,000,000) / Rebreathe" }, where: { ko: "중소벤처기업부", en: "Ministry of SMEs and Startups" } },
-      { year: "2025", what: { ko: "청년 창작자 양성사업 선정 작가 (₩5,000,000) / 개인", en: "Young Creator Development Programme (₩5,000,000) / solo" }, where: { ko: "서울디자인재단", en: "Seoul Design Foundation" } },
-      { year: "2025", what: { ko: "Ape Camp 참여 선정 (기술 및 예술가)", en: "Ape Camp selection (technologist & artist)" }, where: { ko: "한국문화예술위원회", en: "Arts Council Korea" } },
-      { year: "2024", what: { ko: "포항 융합예술 실험실 〈DNA Art Lab〉 작가선정 (₩10,000,000) / 팀", en: "Pohang Convergent Art Lab ⟨DNA Art Lab⟩ (₩10,000,000) / team" }, where: { ko: "포항문화재단", en: "Pohang Cultural Foundation" } },
-      { year: "2024", what: { ko: "충주 융복합 문화 콘텐츠 창작 지원 〈예술과 공학의 장벽은 우리 마음속에만 존재한다〉 (₩5,000,000) / 개인", en: "Chungju Convergent Content Grant (₩5,000,000) / solo" }, where: { ko: "충주문화재단", en: "Chungju Cultural Foundation" } },
-      { year: "2024", what: { ko: "달성대구현대미술제 연계프로그램 청년작가 선정 (₩5,000,000) / 개인", en: "Dalseong Daegu Contemporary Art Festival, young artist (₩5,000,000) / solo" }, where: { ko: "달성대구문화재단", en: "Dalseong Daegu Cultural Foundation" } },
+      { year: "2026", what: { ko: "강원디자인진흥원 실감형 콘텐츠 미디어 전시 작가 선정 (₩1,500,000) / 개인", en: "Immersive Content Media Exhibition — selected artist (₩1,500,000) / individual" }, where: { ko: "강원디자인진흥원", en: "Gangwon Institute of Design Promotion (GIDP)" } },
+      { year: "2026", what: { ko: "RISE 사업 선정 — 2026 Ars Electronica 국제 공동 창작 및 전시 운영, 국제 전시 참여", en: "RISE Program (2026 Ars Electronica international co-creation & exhibition)" }, where: { ko: "성균관대학교 & Ars Electronica", en: "Sungkyunkwan University & Ars Electronica" } },
+      { year: "2026", what: { ko: "Ape Camp 후속 지원 선정 (₩10,000,000) / 팀", en: "Ape Camp follow-up support grant (₩10,000,000) / team" }, where: { ko: "한국문화예술위원회", en: "Arts Council Korea" } },
+      { year: "2026", what: { ko: "Ape Camp 참여 선정 (기술 및 예술가)", en: "Ape Camp selected participant (technologist & artist)" }, where: { ko: "한국문화예술위원회", en: "Arts Council Korea" } },
+      { year: "2026", what: { ko: "초기창업패키지 선정 (₩100,000,000) / 리브리드", en: "Early Startup Package (₩100,000,000) / REBREATHE" }, where: { ko: "중소벤처기업부", en: "Ministry of SMEs and Startups" } },
+      { year: "2025", what: { ko: "2025 아트코리아랩 테스트베드 작가선정 — 사운드 디자인 랩 (₩7,500,000) / 개인", en: "Art Korea Lab Testbed Artist — Sound Design Lab (₩7,500,000) / individual" }, where: { ko: "예술경영지원센터", en: "Korea Arts Management Service" } },
+      { year: "2025", what: { ko: "예비창업패키지 선정 (₩60,000,000) / 리브리드", en: "Pre-Startup Package (₩60,000,000) / REBREATHE" }, where: { ko: "중소벤처기업부", en: "Ministry of SMEs and Startups" } },
+      { year: "2025", what: { ko: "청년 창작자 양성사업 선정 작가 (₩5,000,000) / 개인", en: "Young Creator Development Program — selected artist (₩5,000,000) / individual" }, where: { ko: "서울디자인재단", en: "Seoul Design Foundation" } },
+      { year: "2025", what: { ko: "Ape Camp 참여 선정 (기술 및 예술가)", en: "Ape Camp selected participant (technologist & artist)" }, where: { ko: "한국문화예술위원회", en: "Arts Council Korea" } },
+      { year: "2024", what: { ko: "포항 융합예술 실험실 〈DNA Art Lab〉 작가선정 (₩10,000,000) / 팀", en: "Pohang Convergence Art Lab ⟨DNA Art Lab⟩ — selected artist (₩10,000,000) / team" }, where: { ko: "포항문화재단", en: "Pohang Cultural Foundation" } },
+      { year: "2024", what: { ko: "충주 융복합 문화 콘텐츠 창작 지원 〈예술과 공학의 장벽은 우리 마음속에만 존재한다〉 (₩5,000,000) / 개인", en: "Chungju Convergence Content Grant (₩5,000,000) / individual" }, where: { ko: "충주문화재단", en: "Chungju Cultural Foundation" } },
+      { year: "2024", what: { ko: "달성대구현대미술제 연계프로그램 청년작가 선정 (₩5,000,000) / 개인", en: "Dalseong Daegu Contemporary Art Festival — young artist (₩5,000,000) / individual" }, where: { ko: "달성대구문화재단", en: "Dalseong Cultural Foundation" } },
       { year: "2024", what: { ko: "LG 아트센터 1주년 미디어 아티스트 파이널리스트 (500명 이상 지원자 중 12인)", en: "LG Arts Center Media Artist finalist (12 of 500+ applicants)" }, where: { ko: "한국메세나협회", en: "Korea Mecenat Association" } },
-      { year: "2023", what: { ko: "2023 아트코리아랩 테스트베드 작가선정 — 인터렉티브 키네틱 랩 (₩7,500,000) / 개인", en: "Art Korea Lab Testbed — Interactive Kinetic Lab (₩7,500,000) / solo" }, where: { ko: "예술경영지원센터", en: "KAMS" } },
+      { year: "2023", what: { ko: "2023 아트코리아랩 테스트베드 작가선정 — 인터렉티브 키네틱 랩 (₩7,500,000) / 개인", en: "Art Korea Lab Testbed Artist — Interactive Kinetic Lab (₩7,500,000) / individual" }, where: { ko: "예술경영지원센터", en: "Korea Arts Management Service" } },
       { year: "2021", what: { ko: "아르코 청년 아티스트 어워드 (₩10,000,000) / 팀", en: "ARKO Young Artist Award (₩10,000,000) / team" }, where: { ko: "한국문화예술위원회", en: "Arts Council Korea" } },
       { year: "2020—2022", what: { ko: "TSOA 대학원 전액 장학금 ($120,000)", en: "TSOA graduate full scholarship ($120,000)" }, where: { ko: "New York University", en: "New York University" } },
       { year: "2019", what: { ko: "VSC June Brundage Cater 펠로우쉽 ($7,500)", en: "VSC June Brundage Cater Fellowship ($7,500)" }, where: { ko: "Vermont Studio Center", en: "Vermont Studio Center" } },
@@ -866,19 +868,19 @@ window.SITE = (function () {
     ],
 
     exhibitions: [
-      { year: "2027", what: { ko: "APE Camp 후속 지원 전시 / 그룹전 (예정)", en: "APE Camp follow-up exhibition / group (forthcoming)" }, where: { ko: "베슬스 VESSLS (한국문화예술위원회), 서울", en: "VESSLS (Arts Council Korea), Seoul" } },
+      { year: "2027", what: { ko: "APE Camp 후속 지원 전시 / 그룹전 (예정)", en: "APE Camp follow-up exhibition / group show (upcoming)" }, where: { ko: "베슬스 VESSLS (한국문화예술위원회), 서울", en: "VESSLS (Arts Council Korea), Seoul" } },
       { year: "2026", what: { ko: "닿지 않는 집 (A Home Beyond Reach) / 팀 전시", en: "A Home Beyond Reach / team exhibition" }, where: { ko: "Space55 (한국문화예술위원회), 서울", en: "Space55 (Arts Council Korea), Seoul" } },
-      { year: "2026", what: { ko: "종간수화 (種間水話) Part.2 / 그룹전", en: "Interspecies Water Talk, Part 2 / group" }, where: { ko: "강원디자인진흥원, 강원", en: "Gangwon Design Promotion Agency, Gangwon" } },
-      { year: "2025", what: { ko: "랩들이 (Lab Coming Day) / 그룹전", en: "Lab Coming Day / group" }, where: { ko: "아트코리아랩 (예술경영지원센터), 서울", en: "Art Korea Lab (KAMS), Seoul" } },
-      { year: "2025", what: { ko: "NEXT HI-LIGHT (청년 창작자 양성사업 전시) / 그룹전", en: "NEXT HI-LIGHT / group" }, where: { ko: "동대문디자인플라자 DDP (서울디자인재단), 서울", en: "DDP (Seoul Design Foundation), Seoul" } },
-      { year: "2024", what: { ko: "예술과 공학의 장벽은 우리 마음속에만 존재한다 / 그룹전", en: "The Wall Between Art and Engineering Exists Only in Our Minds / group" }, where: { ko: "조선식산은행 (충주문화재단), 충주", en: "Joseon Siksan Bank (Chungju Cultural Foundation), Chungju" } },
-      { year: "2024", what: { ko: "그래도, 낭만 (달성대구현대미술제) / 야외 그룹전", en: "Still, Romance — Dalseong Daegu Contemporary Art Festival / outdoor group" }, where: { ko: "강정보 디아크 (달성문화재단), 대구", en: "The ARC (Dalseong Cultural Foundation), Daegu" } },
-      { year: "2024", what: { ko: "The Sixisles (포항융합예술주간) / 그룹전", en: "The Sixisles — Pohang Convergent Art Week / group" }, where: { ko: "동빈창고 1969 (포항문화재단), 포항", en: "Dongbin Warehouse 1969 (Pohang Cultural Foundation), Pohang" } },
-      { year: "2023", what: { ko: "랩들이 (Lab Coming Day) / 그룹전", en: "Lab Coming Day / group" }, where: { ko: "아트코리아랩 (예술경영지원센터), 서울", en: "Art Korea Lab (KAMS), Seoul" } },
-      { year: "2023", what: { ko: "Kite Prize Awardee’s Exhibition / 온라인 그룹전", en: "Kite Prize Awardee’s Exhibition / online group" }, where: { ko: "Amie Potsic Art Advisory, 미국", en: "Amie Potsic Art Advisory, USA" } },
-      { year: "2020", what: { ko: "청년터展 II / 그룹전", en: "Cheongnyeonteo II / group" }, where: { ko: "고색 뉴지엄 (티엔 아트 컴퍼니), 수원", en: "Gosaek Newseum (Tien Art Company), Suwon" } },
-      { year: "2018", what: { ko: "InLight Exhibition / 야외 그룹전", en: "InLight Exhibition / outdoor group" }, where: { ko: "Virginia Museum of Fine Arts, 미국", en: "Virginia Museum of Fine Arts, USA" } },
-      { year: "2017", what: { ko: "Reconnection / 개인전", en: "Reconnection / solo" }, where: { ko: "The Anderson Gallery, 미국", en: "The Anderson Gallery, USA" } }
+      { year: "2026", what: { ko: "종간수화 (種間水話) Part.2 / 그룹전", en: "Interspecies Sign Language (種間水話), Part 2 / group show" }, where: { ko: "강원디자인진흥원, 강원", en: "Gangwon Design Promotion Agency, Gangwon" } },
+      { year: "2025", what: { ko: "랩들이 (Lab Coming Day) / 그룹전", en: "Lab Coming Day / group show" }, where: { ko: "아트코리아랩 (예술경영지원센터), 서울", en: "Art Korea Lab (Korea Arts Management Service), Seoul" } },
+      { year: "2025", what: { ko: "NEXT HI-LIGHT (청년 창작자 양성사업 전시) / 그룹전", en: "NEXT HI-LIGHT (2025 Young Creator Program Exhibition) / group show" }, where: { ko: "동대문디자인플라자 DDP (서울디자인재단), 서울", en: "Dongdaemun Design Plaza (Seoul Design Foundation), Seoul" } },
+      { year: "2024", what: { ko: "예술과 공학의 장벽은 우리 마음속에만 존재한다 / 그룹전", en: "The Barrier Between Art and Engineering Exists Only in Our Minds / group show" }, where: { ko: "조선식산은행 (충주문화재단), 충주", en: "Joseon Siksan Bank (Chungju Cultural Foundation), Chungju" } },
+      { year: "2024", what: { ko: "그래도, 낭만 (달성대구현대미술제) / 야외 그룹전", en: "Still, Romance (Dalseong Daegu Contemporary Art Festival) / outdoor group show" }, where: { ko: "강정보 디아크 (달성문화재단), 대구", en: "The ARC, Gangjeong Weir (Dalseong Cultural Foundation), Daegu" } },
+      { year: "2024", what: { ko: "The Sixisles (포항융합예술주간) / 그룹전", en: "The Sixisles (Pohang Convergence Art Week) / group show" }, where: { ko: "동빈창고 1969 (포항문화재단), 포항", en: "Dongbin Warehouse 1969 (Pohang Cultural Foundation), Pohang" } },
+      { year: "2023", what: { ko: "랩들이 (Lab Coming Day) / 그룹전", en: "Lab Coming Day / group show" }, where: { ko: "아트코리아랩 (예술경영지원센터), 서울", en: "Art Korea Lab (Korea Arts Management Service), Seoul" } },
+      { year: "2023", what: { ko: "Kite Prize Awardee’s Exhibition / 온라인 그룹전", en: "Kite Prize Awardee’s Exhibition / online group show" }, where: { ko: "Amie Potsic Art Advisory, 미국", en: "Amie Potsic Art Advisory, USA" } },
+      { year: "2020", what: { ko: "청년터展 II / 그룹전", en: "Youth Ground Exhibition II / group show" }, where: { ko: "고색 뉴지엄 (티엔 아트 컴퍼니), 수원", en: "Gosaek Newseum (Tien Art Company), Suwon" } },
+      { year: "2018", what: { ko: "InLight Exhibition / 야외 그룹전", en: "InLight Exhibition / outdoor group show" }, where: { ko: "Virginia Museum of Fine Arts, 미국", en: "Virginia Museum of Fine Arts, USA" } },
+      { year: "2017", what: { ko: "Reconnection / 개인전", en: "Reconnection / solo exhibition" }, where: { ko: "The Anderson Gallery, 미국", en: "The Anderson Gallery, USA" } }
     ],
 
     publications: [
