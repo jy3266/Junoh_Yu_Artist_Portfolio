@@ -24,6 +24,7 @@ window.SITE = (function () {
     "nav.school.skku": { ko: "성균관대학교", en: "Sungkyunkwan Univ." },
     "nav.school.cju": { ko: "청주대학교", en: "Cheongju Univ." },
     "nav.school.dyu": { ko: "동양대학교", en: "Dongyang Univ." },
+    "nav.school.hyu": { ko: "한양대학교", en: "Hanyang Univ." },
     "nav.about": { ko: "소개", en: "About" },
     "nav.cv": { ko: "이력", en: "CV" },
     "nav.contact": { ko: "연락처", en: "Contact" },
@@ -70,8 +71,8 @@ window.SITE = (function () {
       en: "A youth mental-health and suicide-prevention platform grown from the practice."
     },
     "cat.teaching.desc": {
-      ko: "성균관대·청주대·동양대 강의와 학생 팀 작업, 그리고 N.I.M.A 전시.",
-      en: "Courses at three universities, the student teams’ work, and the N.I.M.A exhibition."
+      ko: "성균관대·청주대·동양대·한양대 강의와 학생 작업, 그리고 N.I.M.A와 크리에이티브 브릿지 페스티벌 전시.",
+      en: "Courses at four universities, the students’ work, and exhibitions including N.I.M.A and the Creative Bridge Festival."
     },
 
     "work.back": { ko: "목록으로", en: "Back to list" },
@@ -104,34 +105,22 @@ window.SITE = (function () {
     "arttech.link": { ko: "리브리드 소개 보기", en: "View the Rebreathe proposal" },
 
     "page.teaching.intro": {
-      ko: "성균관대학교, 청주대학교, 동양대학교에서 진행한 강의 기록입니다. 학생들은 화면 안에서 끝나는 결과물 대신, 언리얼 엔진과 아두이노 센서, 프로젝션 매핑을 활용하여 실제 공간에서의 “경험”으로 만듭니다. 강의실에서 전시장까지의 과정을 팀별로 남겨두었습니다.",
-      en: "A record of courses taught at Sungkyunkwan University, Cheongju University, and Dongyang University. Rather than screen-based deliverables, students build work that is installed in real space — Unreal Engine, Arduino sensors, and projection mapping. The archive follows each team from syllabus to gallery floor."
+      ko: "성균관대학교, 청주대학교, 동양대학교, 한양대학교에서 진행한 강의 기록입니다. 학생들은 화면 안에서 끝나는 결과물 대신, 언리얼 엔진과 아두이노 센서, 프로젝션 매핑을 활용하여 실제 공간에서의 “경험”으로 만듭니다. 강의실에서 전시장까지의 과정을 팀별로 남겨두었습니다.",
+      en: "A record of courses taught at Sungkyunkwan University, Cheongju University, Dongyang University, and Hanyang University. Rather than screen-based deliverables, students build work that is installed in real space — Unreal Engine, Arduino sensors, and projection mapping. The archive follows each team from syllabus to gallery floor."
     },
     "teaching.eyebrow": { ko: "교육", en: "Teaching" },
     "teaching.stats.schools": { ko: "개 대학", en: "universities" },
     "teaching.stats.courses": { ko: "개 강좌", en: "courses" },
-    "teaching.stats.teams": { ko: "개 팀", en: "student teams" },
+    "teaching.stats.teams": { ko: "건의 팀 · 개인 작업", en: "team & individual works" },
     "teaching.courses": { ko: "강좌", en: "Courses" },
-    "teaching.teams": { ko: "팀", en: "teams" },
-    "teaching.exhibition.title": { ko: "제1회 N.I.M.A", en: "1st N.I.M.A" },
-    "teaching.exhibition.sub": {
-      ko: "New Interfaces for Moving Arts · 2026년 7월 4–5일",
-      en: "New Interfaces for Moving Arts · 4–5 July 2026"
-    },
-    "teaching.exhibition.desc": {
-      ko: "세 강좌에서 나온 인터랙티브 설치 10점을 모아 무료 공개 전시로 선보였습니다. 개막 7월 4일 19:00–21:00, 전시 7월 5일 11:00–17:00.",
-      en: "Ten interactive installations from the three courses, shown as a free public exhibition. Opening 4 July, 19:00–21:00; exhibition 5 July, 11:00–17:00."
-    },
+    "teaching.teams": { ko: "개 팀", en: "teams" },
     "teaching.ex.venue": { ko: "장소", en: "Venue" },
     "teaching.ex.curated": { ko: "기획", en: "Curated by" },
     "teaching.ex.support": { ko: "주최 · 지원", en: "Supported by" },
     "teaching.ex.scale": { ko: "규모", en: "Scale" },
-    "teaching.ex.works": { ko: "출품작 10점", en: "Ten works" },
-    "teaching.ex.source": {
-      ko: "작품 정보는 각 팀이 제출한 발표 자료에서 옮긴 것입니다.",
-      en: "Work details are drawn from each team’s own submitted presentation."
-    },
-
+    "teaching.ex.awards": { ko: "시상", en: "Awards" },
+    "teaching.ex.works": { ko: "출품작", en: "Works" },
+    "teaching.ex.open": { ko: "전시 기록 보기", en: "Open the exhibition record" },
     "teaching.photocap": {
       ko: "학생 작업 기록 · 사진을 클릭하면 다음 장으로 넘어갑니다",
       en: "Student work from the archive · click the photo for the next one"
@@ -146,8 +135,8 @@ window.SITE = (function () {
     },
     "archive.now": { ko: "진행 중", en: "Now" },
     "teaching.cvnote": {
-      ko: "한양대학교와 중앙대학교를 포함한 전체 강의 및 재직 이력은 소개 페이지의 이력 항목에 정리되어 있습니다.",
-      en: "Full teaching and professional appointments — including Hanyang and Chung-Ang University — are listed under CV on the About page."
+      ko: "중앙대학교를 포함한 전체 강의 및 재직 이력은 소개 페이지의 이력 항목에 정리되어 있습니다.",
+      en: "Full teaching and professional appointments — including Chung-Ang University — are listed under CV on the About page."
     },
 
     "about.eyebrow": { ko: "작가 소개", en: "About the artist" },
@@ -685,42 +674,118 @@ window.SITE = (function () {
                "It is about creating a space where one person’s question can become another person’s possibility."] }
       ]
     },
-    exhibitionPhotos: { slug: "nima", count: 6 },
-
-    exhibition: {
-      venue: {
-        ko: "성균갤러리 1F, 성균관대학교 경영관 (서울 종로구 성균관로 25-2)",
-        en: "Sungkyun Gallery, 1F, SKK Business School (25-2 Sungkyunkwan-ro, Jongno-gu, Seoul)"
+    exhibitions: [
+      {
+        title: { ko: "제7회 크리에이티브 브릿지 페스티벌", en: "7th Creative Bridge Festival" },
+        sub: { ko: "인터랙티브 아트 공모 선정작 전시 · 2026년 12월 21–23일", en: "Works selected from an interactive art open call · 21–23 December 2026" },
+        page: "teaching-skku.html#cbf",
+        photos: { slug: "cbf", count: 6 },
+        desc: {
+          ko: "전국 대학생·대학원생을 대상으로 한 인터랙티브 아트 공모전의 선정작 13점을 선보인 전시입니다. 이 가운데 9점은 수업에서 만들었거나 수업에서 이어진 작업입니다. 오프닝 12월 21일 17:00, 전시 12월 22–23일 10:00–18:00.",
+          en: "Thirteen works selected from an open call to undergraduate and graduate students across Korea. Nine of them were made in, or grew out of, these courses. Opening 21 December, 17:00; exhibition 22–23 December, 10:00–18:00."
+        },
+        venue: { ko: "성균갤러리, 성균관대학교 경영관 1층", en: "Sungkyun Gallery, 1F, Business School, Sungkyunkwan University" },
+        curated: { ko: "유준오 · 팽지현", en: "Junoh Yu · Paeng Jihyun" },
+        support: {
+          ko: "성균관대학교 · 문화예술미디어융합원 · 트랜스미디어학회 (협력 리브리드)",
+          en: "Sungkyunkwan University · SKKU Convergence Institute for Culture, Arts and Media · Trans Media Institute (in cooperation with REBREATHE)"
+        },
+        scale: { ko: "참여 작가 24명 · 선정작 13점", en: "24 artists · 13 selected works" },
+        awards: {
+          ko: "대상 〈인간 인증〉\n최우수상 〈찰나의 울림〉 · 〈⇄〉\n우수상 〈type: rain_forest〉 · 〈파도가 지나간 자리〉",
+          en: "Grand Prize — HUMAN VERIFICATION\nTop Excellence Award — Echo of a Moment · ⇄\nExcellence Award — type: rain_forest · Parallax"
+        },
+        works: [
+          { title: { ko: "절대 멈춰선 안돼", en: "Never Stop" },
+            credit: { ko: "황민협 · 배주영 · 오세령 · 홍준서", en: "Hwang Minhyub, Bae Jooyoung, Oh Seryung, Hong Junseo" } },
+          { title: { ko: "최선을 다해 내뱉어진 음성도, 점차 흩뿌려져 가며 공기에게 먹혀 버린다는 것", en: "Even a Voice Uttered with All Its Might Gradually Scatters and Is Swallowed by the Air" },
+            credit: { ko: "배윤재", en: "Bae Yunjae" } },
+          { title: { ko: "⇄", en: "⇄" },
+            credit: { ko: "김동희", en: "Kim Donghee" } },
+          { title: { ko: "틱앤트랙 Tick & Track", en: "Tick & Track" },
+            credit: { ko: "조성윤 · 유동건 — 팀 TCK", en: "Cho Seongyun, Yoo Donggeon (team TCK)" } },
+          { title: { ko: "Pond; 고해소", en: "Pond; The Confessional" },
+            credit: { ko: "배주영 · 황민협", en: "Bae Jooyoung, Hwang Minhyub" } },
+          { title: { ko: "나만의 집, 나만의 음악", en: "Making My Own House And Music" },
+            credit: { ko: "나시은 · 김예준 · 변우석", en: "Na Sieun, Kim Yejun, Byun Wooseok" } },
+          { title: { ko: "인간 인증", en: "HUMAN VERIFICATION" },
+            credit: { ko: "홍준서 · 정희성 · 유주영 — 팀 튜링룸", en: "Hong Junseo, Jung Heeseong, Yoo Jooyoung (team Turing Room)" } },
+          { title: { ko: "튜닝 Tuning", en: "Tuning" },
+            credit: { ko: "김가영 · 김정민 · 에제키엘 — 팀 일박이김", en: "Kim Gayoung, Kim Jungmin, Ezekiel (team Ilbak-i-Kim)" } },
+          { title: { ko: "우리가 붙드는 시간", en: "The Time We Hold" },
+            credit: { ko: "윤서영 · 에제키엘 · 왕심염 — 팀 TimeMachine", en: "Yoon Seoyoung, Ezekiel, Wang Xinyan (team TimeMachine)" } },
+          { title: { ko: "7제곱미터 미만", en: "Less than 7m²" },
+            credit: { ko: "김시은 · 김민주", en: "Kim Sieun, Kim Minju" } },
+          { title: { ko: "찰나의 울림", en: "Echo of a Moment" },
+            credit: { ko: "이윤지 · 서유정 · 김윤아 — 팀 ECHO:US", en: "Lee Yunji, Seo Yujeong, Kim Yuna (team ECHO:US)" } },
+          { title: { ko: "type: rain_forest", en: "type: rain_forest" },
+            credit: { ko: "한민택", en: "Han Mintaek" } },
+          { title: { ko: "파도가 지나간 자리", en: "Parallax" },
+            credit: { ko: "오세령 · 홍준서", en: "Oh Seryung, Hong Junseo" } }
+        ]
       },
-      curated: { ko: "유준오 · 황민협", en: "Junoh Yu · MinHyub Hwang" },
-      support: {
-        ko: "성균관대학교 영상학과",
-        en: "Sungkyunkwan University, Dept. of Film, Television and Multimedia"
+      {
+        title: { ko: "제1회 N.I.M.A", en: "1st N.I.M.A" },
+        sub: { ko: "New Interfaces for Moving Arts · 2026년 7월 4–5일", en: "New Interfaces for Moving Arts · 4–5 July 2026" },
+        page: "teaching-skku.html#nima",
+        photos: { slug: "nima", count: 6 },
+        desc: {
+          ko: "세 강좌에서 나온 인터랙티브 설치 13점을 모아 무료 공개 전시로 선보였습니다. 개막 7월 4일 19:00–21:00, 전시 7월 5일 11:00–17:00.",
+          en: "Thirteen interactive installations from the three courses, shown as a free public exhibition. Opening 4 July, 19:00–21:00; exhibition 5 July, 11:00–17:00."
+        },
+        venue: {
+          ko: "성균갤러리 1F, 성균관대학교 경영관 (서울 종로구 성균관로 25-2)",
+          en: "Sungkyun Gallery, 1F, SKK Business School (25-2 Sungkyunkwan-ro, Jongno-gu, Seoul)"
+        },
+        curated: { ko: "유준오 · 황민협", en: "Junoh Yu · MinHyub Hwang" },
+        support: {
+          ko: "성균관대학교 영상학과 · 게임디자인학과",
+          en: "Sungkyunkwan University, Dept. of Film, Television and Multimedia · Dept. of Game Design"
+        },
+        scale: { ko: "참여 작가 22명 · 출품작 13점", en: "22 artists · 13 works" },
+        works: [
+          { title: { ko: "Josh", en: "Josh" },
+            credit: { ko: "김민채", en: "Kim Min Chae" } },
+          { title: { ko: "Whorl: A Meditation", en: "Whorl: A Meditation" },
+            credit: { ko: "팽지현 · 정기찬 · 최성윤", en: "Paeng Jihyun, Chung Gichan, Choi Sungyun" } },
+          { title: { ko: "계절의 변곡점", en: "Inflection Point of Seasons" },
+            credit: { ko: "박호윤", en: "Park Hoyoon" } },
+          { title: { ko: "잔을 기울이면", en: "When You Tilt the Glass" },
+            credit: { ko: "윤이나 · 한민택", en: "Yoon Yina, Han Mintaek" } },
+          { title: { ko: "Becoming Pearl", en: "Becoming Pearl" },
+            credit: { ko: "김다영 · 이유은", en: "Kim Dayoung, Lee Yuen" } },
+          { title: { ko: "Overlap", en: "Overlap" },
+            credit: { ko: "팽지현 · 홍준서", en: "Paeng Jihyun, Hong Junseo" } },
+          { title: { ko: "등", en: "Back to Back" },
+            credit: { ko: "강윤경 · 오세령", en: "Kang Yunkyung, Oh Seryung" } },
+          { title: { ko: "Elsewhere", en: "Elsewhere" },
+            credit: { ko: "곽동주", en: "Gwak Dongju" } },
+          { title: { ko: "나도 여기 있어요", en: "I’m Here Too" },
+            credit: { ko: "김태균", en: "Kim Taekyun" } },
+          { title: { ko: "숨", en: "Breath" },
+            credit: { ko: "임예지 · 양호림 · 주이페이", en: "Lin Ruitian, Liang Haolin, Zhu Yifei" } },
+          { title: { ko: "Will you walk with ____?", en: "Will you walk with ____?" },
+            credit: { ko: "김윤서 · 조단비", en: "Kim Yunseo, Cho Danbi" } },
+          { title: { ko: "Way Back Home — 집에 가는 길", en: "Way Back Home" },
+            credit: { ko: "오세령 · 이용길", en: "Oh Seryung, Lee Yonggil" } },
+          { title: { ko: "Pond — 비밀의 못", en: "Pond" },
+            credit: { ko: "배주영 · 황민협", en: "Bae Jooyoung, Hwang Minhyub" } }
+        ]
       },
-      scale: { ko: "참여 작가 19명 · 출품작 10점", en: "19 artists · 10 works" },
-      works: [
-        { title: { ko: "숨", en: "Breath" },
-          credit: { ko: "임예지 · 양호림 · 주이페이", en: "Lin Ruitian, Liang Haolin, Zhu Yifei" } },
-        { title: { ko: "Whorl: A Meditation", en: "Whorl: A Meditation" },
-          credit: { ko: "팽지현 · 정기찬 · 최성윤", en: "Paeng Jihyun, Chung Gichan, Choi Sungyun" } },
-        { title: { ko: "비밀의 못", en: "Pond" },
-          credit: { ko: "배주영 · 황민협", en: "Bae Jooyoung, Hwang Minhyub" } },
-        { title: { ko: "집에 가는 길", en: "Way Back Home" },
-          credit: { ko: "오세령 · 이용길", en: "Oh Seryung, Lee Yonggil" } },
-        { title: { ko: "Will you walk with ____?", en: "Will you walk with ____?" },
-          credit: { ko: "김윤서 · 조단비", en: "Kim Yunseo, Cho Danbi" } },
-        { title: { ko: "Overlap", en: "Overlap" },
-          credit: { ko: "팽지현 · 홍준서", en: "Paeng Jihyun, Hong Junseo" } },
-        { title: { ko: "잔을 기울이면", en: "When You Tilt the Glass" },
-          credit: { ko: "윤이나 · 한민택", en: "Yoon Yina, Han Mintaek" } },
-        { title: { ko: "계절의 변곡점", en: "Inflection Point of Seasons" },
-          credit: { ko: "박호윤", en: "Park Hoyoon" } },
-        { title: { ko: "등", en: "Back to Back" },
-          credit: { ko: "강윤경 · 오세령", en: "Kang Yunkyung, Oh Seryung" } },
-        { title: { ko: "Josh", en: "Josh" },
-          credit: { ko: "김민채", en: "Kim Min Chae" } }
-      ]
-    },
+      {
+        title: { ko: "청주대 제5회 졸업전시 「공( )명」", en: "5th Graduation Exhibition 「공( )명 · Resonance」" },
+        sub: { ko: "청주대학교 디지털미디어디자인학과 · 2025년 12월 12–15일", en: "Cheongju University, Digital Media Design · 12–15 December 2025" },
+        page: "teaching-cju.html#cju-gx",
+        photos: { slug: "cju-gx", count: 6 },
+        desc: {
+          ko: "4학년 졸업작품을 지도한 인터랙션 디자인 수업의 20개 팀이 모두 완성작을 선보인 전시입니다. 졸업작품은 네 과목이 함께 지도했고, 유준오는 인터랙션 디자인을 맡았습니다. 전시는 학생 졸업전시위원회가 직접 운영했습니다.",
+          en: "All twenty teams from the Interaction Design course showed finished work. The graduation projects were supervised across four courses, with Junoh Yu leading Interaction Design; the students’ own graduation committee ran the exhibition."
+        },
+        venue: { ko: "동부창고 6동 (충북 청주시 덕벌로 30)", en: "Dongbu Changgo, Building 6 (30 Deokbeol-ro, Cheongju)" },
+        support: { ko: "청주대학교 디지털미디어디자인학과", en: "Cheongju University, Dept. of Digital Media Design" },
+        scale: { ko: "참여 디자이너 48명 · 이 수업 출신 20점 (45명)", en: "48 designers · 20 works from this course (45 students)" }
+      }
+    ],
     schools: [
       {
         slug: "skku",
@@ -728,7 +793,7 @@ window.SITE = (function () {
         name: { ko: "성균관대학교 영상학부 & 게임디자인학부", en: "Sungkyunkwan University — Film & Game Design" },
         role: { ko: "겸임교수", en: "Adjunct Professor" },
         since: "2026.03—",
-        photos: { slug: "skku", count: 6 },
+        photos: { slug: "skku", count: 8 },
         courses: [
           { title: { ko: "캡스톤 디자인", en: "Capstone Design" }, teams: 5, tab: "capstone",
             note: { ko: "환경 디자인, 내러티브 시퀀싱, 센서 연동을 거쳐 설치 가능한 프로토타입까지 (15주 집중)",
@@ -738,7 +803,13 @@ window.SITE = (function () {
                     en: "Moving stories into walkable space, extended with Arduino and projection mapping" } },
           { title: { ko: "AI 기반 인터랙티브 영상", en: "AI-Driven Interactive Video" }, teams: 7, tab: "ai",
             note: { ko: "학생을 ‘가상 건축가’로 두고, 가상 공간을 배경이 아닌 장소로 설계",
-                    en: "Students as “virtual architects” — designing virtual space as a place, not a backdrop" } }
+                    en: "Students as “virtual architects” — designing virtual space as a place, not a backdrop" } },
+          { title: { ko: "언리얼 기반 실감 콘텐츠 제작 워크숍", en: "Unreal Immersive Content Workshop" }, teams: 8, unit: { ko: "점", en: "works" }, tab: "workshop",
+            note: { ko: "시간을 재료로 — 중간은 아두이노 기반 Time Machine, 기말은 관객이 몸으로 들어가는 언리얼 엔진 설치 (2026년 2학기)",
+                    en: "Time as raw material — an Arduino-driven Time Machine at the midterm, an Unreal Engine installation the audience walks into at the final (fall 2026)" } },
+          { title: { ko: "AI 기반 영상 제작 워크숍", en: "AI Video Production Workshop" }, teams: 11, unit: { ko: "점", en: "works" }, tab: "aivideo",
+            note: { ko: "생성형 AI를 매일 쌓이는 제작 파이프라인으로 — 중간은 30 Days Project, 기말은 AI와 언리얼을 결합한 게임 · 설치 · 웹 작품 (2026년 2학기)",
+                    en: "Generative AI as a pipeline that accumulates daily — a 30 Days Project at the midterm, then AI × Unreal games, installations and web pieces at the final (fall 2026)" } }
         ]
       },
       {
@@ -747,11 +818,14 @@ window.SITE = (function () {
         name: { ko: "청주대학교 예술학부 디지털미디어디자인학과", en: "Cheongju University — Digital Media Design" },
         role: { ko: "객원교수", en: "Visiting Professor" },
         since: "2025.08—",
-        photos: { slug: "cju", count: 5 },
+        photos: { slug: "cju", count: 7 },
         courses: [
           { title: { ko: "인터랙션 디자인 (Q1 · Q2)", en: "Interaction Design (Q1 · Q2)" }, teams: 20, tab: "cju-q1",
             note: { ko: "감정표현불능증, 확증 편향, 제주 4·3, 그린워싱, 온라인 폭력 등 사회적 주제를 소리·촉각·움직임 기반 입력으로, 화면 밖의 인터페이스로 풀어낸 프로젝트 (Q1 9팀 · Q2 11팀)",
-                    en: "Alexithymia, confirmation bias, Jeju 4·3, greenwashing, and online cruelty — worked out through audio, touch, and motion input, in interfaces beyond the screen (Q1 9 teams · Q2 11 teams)" } }
+                    en: "Alexithymia, confirmation bias, Jeju 4·3, greenwashing, and online cruelty — worked out through audio, touch, and motion input, in interfaces beyond the screen (Q1 9 teams · Q2 11 teams)" } },
+          { title: { ko: "디지털 조형 실습", en: "Digital Form Studio" }, teams: 14, tab: "cju-studio",
+            note: { ko: "시간을 재료로, 먼저 물리 장치 Time Machine을 만들고 이어서 관객의 입력으로 움직이는 키네틱 설치 Time or HOME으로 (2026년 2학기 · 34명)",
+                    en: "Taking time as its material — first a physical Time Machine device, then Time or HOME, a kinetic installation driven by the audience’s own input (fall 2026 · 34 students)" } }
         ]
       },
       {
@@ -760,14 +834,30 @@ window.SITE = (function () {
         name: { ko: "동양대학교 웹툰애니메이션학과 & 게임학부", en: "Dongyang University — Webtoon & Animation / Game Studies" },
         role: { ko: "겸임교수", en: "Adjunct Professor" },
         since: "2025.03—",
-        photos: { slug: "dyu", count: 5 },
+        photos: { slug: "dyu", count: 7 },
         courses: [
-          { title: { ko: "애니메이션 스튜디오", en: "Animation Studio" }, teams: 8, tab: "dyu-anim",
+          { title: { ko: "애니메이션 스튜디오", en: "Animation Studio" }, teams: 8, unit: { ko: "점", en: "works" }, tab: "dyu-anim",
             note: { ko: "〈Reality Threshold〉 — 서로 독립된 두 공간을 통로가 아닌 ‘전환의 임계 공간’으로 잇는 작업. 거리 · 연결 · 서사 · 긴장감을 설계 변수로 두고 언리얼로 구축 (개인 과제 8명)",
                     en: "⟨Reality Threshold⟩ — joining two independent spaces with a threshold rather than a passage, built in Unreal around distance, connection, narrative, and tension (8 individual projects)" } },
-          { title: { ko: "레벨 디자인 2025", en: "Level Design 2025" }, teams: 18, tab: "dyu-ld",
+          { title: { ko: "레벨 디자인 2025", en: "Level Design 2025" }, teams: 18, unit: { ko: "점", en: "works" }, tab: "dyu-ld",
             note: { ko: "〈Simulated Experience〉 — 치유, 기다림, 숭고함, 향수, 어둠, 리듬, 환영, 정체성 중 하나를 골라, 설명 없이도 무엇을 해야 할지 알 수 있는 공간으로 최소 요소만 남겨 재구성 (이틀에 걸친 최종 크리틱 · 20명)",
-                    en: "⟨Simulated Experience⟩ — healing, waiting, the sublime, nostalgia, darkness, rhythm, illusion, or identity, rebuilt from the fewest possible elements into a space a user can read without being told (two-day final critique · 20 students)" } }
+                    en: "⟨Simulated Experience⟩ — healing, waiting, the sublime, nostalgia, darkness, rhythm, illusion, or identity, rebuilt from the fewest possible elements into a space a user can read without being told (two-day final critique · 20 students)" } },
+          { title: { ko: "레벨 디자인 2026", en: "Level Design 2026" }, teams: 15, unit: { ko: "점", en: "works" }, tab: "dyu-ld26",
+            note: { ko: "중간에는 기획서 한 장을 걸을 수 있는 레벨로, 기말에는 자유주제 15작품 — 138억 년의 우주부터 프라하의 마지막 등불지기까지 (27명)",
+                    en: "A page of design turned into a walkable level at the midterm, then fifteen free-topic finals — from 13.8 billion years of cosmos to Prague’s last lamplighter (27 students)" } }
+        ]
+      },
+      {
+        slug: "hyu",
+        page: "teaching-hyu.html",
+        name: { ko: "한양대학교 ERICA ICT융합학부", en: "Hanyang University ERICA — ICT Convergence" },
+        role: { ko: "객원교수", en: "Visiting Professor" },
+        since: "2026.09—",
+        photos: { slug: "hyu", count: 6 },
+        courses: [
+          { title: { ko: "인터랙티브 멀티미디어", en: "Interactive Multimedia" }, teams: 2, tab: "hyu-im",
+            note: { ko: "중간에는 힐링 · 자연을 Twinmotion · 언리얼 공간으로 짓고, 기말에는 심박 · 손짓 · 기울어지는 낚싯대에 반응하는 자유주제 작품으로 (7명)",
+                    en: "Healing and nature built as Twinmotion and Unreal spaces at the midterm, then free-topic works that answer a heartbeat, a hand gesture and a tilting fishing rod (7 students)" } }
         ]
       }
     ]

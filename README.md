@@ -15,7 +15,8 @@ installation.html     Installation (2014—)
 performance.html      Performance (2014—)
 vr.html               VR-Hotline trilogy (2021—)
 art-tech.html         Rebreathe (리브리드) — art & tech platform work
-teaching.html         Teaching (교육) — courses, student teams, N.I.M.A
+teaching.html         Teaching (교육) — courses, student work, exhibitions
+teaching-*.html       One page per university (skku, cju, dyu, hyu), from assets/js/archive-*.js
 about.html            Full artist statement
 cv.html               Curriculum vitae
 contact.html          Contact
@@ -114,7 +115,7 @@ new folder, so its path is new anyway.
 
 `teaching.html` is driven by the `teaching` object in `assets/js/data.js` —
 the archive URL, each university, its courses, and the team counts. The
-headline figures (universities / courses / teams) are computed from that
+headline figures (universities / courses / works) are computed from that
 object, so they stay correct on their own when you add a course.
 
 ## Custom domain (www.junohyu.com)

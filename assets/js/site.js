@@ -433,6 +433,68 @@
     return sec;
   }
 
+  /** One exhibition: photos, details, and the works underneath. */
+  function makeExhibition(E) {
+    var ex = el("section", "cv-block reveal");
+
+    var head = el("div", "school-head");
+    var title = el("h3", "school-name");
+    var link = el("a", "school-link");
+    link.href = E.page;
+    link.appendChild(document.createTextNode(f(E.title)));
+    link.appendChild(el("span", "arw", "↗"));
+    title.appendChild(link);
+    head.appendChild(title);
+    head.appendChild(el("p", "school-meta", f(E.sub)));
+    ex.appendChild(head);
+
+    var body = el("div", "school-body");
+    var left = el("div");
+    if (E.photos) left.appendChild(makePhotoPanel(E.photos, f(E.title)));
+    body.appendChild(left);
+
+    var right = el("div");
+    var intro = el("div", "prose");
+    intro.appendChild(el("p", null, f(E.desc)));
+    right.appendChild(intro);
+
+    var meta = el("dl", "ex-meta");
+    [["teaching.ex.venue", E.venue],
+     ["teaching.ex.curated", E.curated],
+     ["teaching.ex.support", E.support],
+     ["teaching.ex.scale", E.scale],
+     ["teaching.ex.awards", E.awards]].forEach(function (pair) {
+      if (!pair[1]) return;
+      meta.appendChild(el("dt", null, t(pair[0])));
+      meta.appendChild(richEl("dd", null, f(pair[1])));
+    });
+    right.appendChild(meta);
+
+    var open = el("a", "school-open");
+    open.href = E.page;
+    open.appendChild(document.createTextNode(t("teaching.ex.open")));
+    open.appendChild(el("span", "arw", "→"));
+    right.appendChild(open);
+    body.appendChild(right);
+    ex.appendChild(body);
+
+    /* the works, full width under the photo and the details */
+    if (E.works && E.works.length) {
+      var wrap = el("div", "ex-works-wrap");
+      wrap.appendChild(el("h4", "ex-works-title", t("teaching.ex.works") + " " + E.works.length));
+      var list = el("ol", "ex-works");
+      E.works.forEach(function (w) {
+        var li = el("li");
+        li.appendChild(el("span", "w-title", f(w.title)));
+        li.appendChild(el("span", "w-credit", f(w.credit)));
+        list.appendChild(li);
+      });
+      wrap.appendChild(list);
+      ex.appendChild(wrap);
+    }
+    return ex;
+  }
+
   function renderTeaching() {
     var host = document.querySelector("[data-teaching]");
     if (!host) return;
@@ -442,7 +504,7 @@
 
     if (T.statement) host.appendChild(makeStatement(T.statement));
 
-    /* headline counts: 3 universities · 6 courses · 67 teams */
+    /* headline counts are summed from the schools below */
     var courseCount = 0;
     var teamCount = 0;
     T.schools.forEach(function (s) {
@@ -493,7 +555,7 @@
       school.courses.forEach(function (c) {
         var row = el(school.page ? "a" : "div", "cv-row" + (school.page ? " cv-row-link" : ""));
         if (school.page) row.href = school.page + (c.tab ? "#" + c.tab : "");
-        row.appendChild(el("span", "cv-year", c.teams + " " + t("teaching.teams")));
+        row.appendChild(el("span", "cv-year", c.teams + (lang === "ko" ? "" : " ") + (c.unit ? f(c.unit) : t("teaching.teams"))));
 
         var what = el("div", "cv-what");
         what.appendChild(document.createTextNode(f(c.title)));
@@ -517,68 +579,7 @@
       host.appendChild(block);
     });
 
-    /* N.I.M.A exhibition */
-    var ex = el("section", "cv-block reveal");
-
-    var exHead = el("div", "school-head");
-    var exTitle = el("h3", "school-name");
-    var exLink = el("a", "school-link");
-    exLink.href = "teaching-skku.html#nima";
-    exLink.appendChild(document.createTextNode(t("teaching.exhibition.title")));
-    exLink.appendChild(el("span", "arw", "↗"));
-    exTitle.appendChild(exLink);
-    exHead.appendChild(exTitle);
-    exHead.appendChild(el("p", "school-meta", t("teaching.exhibition.sub")));
-    ex.appendChild(exHead);
-
-    var exBody = el("div", "school-body");
-
-    var exLeft = el("div");
-    if (T.exhibitionPhotos) {
-      exLeft.appendChild(makePhotoPanel(T.exhibitionPhotos, t("teaching.exhibition.title")));
-    }
-    exBody.appendChild(exLeft);
-
-    var exText = el("div");
-    var intro = el("div", "prose");
-    intro.appendChild(el("p", null, t("teaching.exhibition.desc")));
-    exText.appendChild(intro);
-
-    var E = T.exhibition;
-    if (E) {
-      var meta = el("dl", "ex-meta");
-      [["teaching.ex.venue", E.venue],
-       ["teaching.ex.curated", E.curated],
-       ["teaching.ex.support", E.support],
-       ["teaching.ex.scale", E.scale]].forEach(function (pair) {
-        if (!pair[1]) return;
-        meta.appendChild(el("dt", null, t(pair[0])));
-        meta.appendChild(el("dd", null, f(pair[1])));
-      });
-      exText.appendChild(meta);
-    }
-    exBody.appendChild(exText);
-
-    ex.appendChild(exBody);
-
-    /* the ten works, full width under the photo and the details */
-    if (E && E.works && E.works.length) {
-      var worksWrap = el("div", "ex-works-wrap");
-      worksWrap.appendChild(el("h4", "ex-works-title", t("teaching.ex.works")));
-
-      var list = el("ol", "ex-works");
-      E.works.forEach(function (w) {
-        var li = el("li");
-        li.appendChild(el("span", "w-title", f(w.title)));
-        li.appendChild(el("span", "w-credit", f(w.credit)));
-        list.appendChild(li);
-      });
-      worksWrap.appendChild(list);
-      worksWrap.appendChild(el("p", "note", t("teaching.ex.source")));
-      ex.appendChild(worksWrap);
-    }
-
-    host.appendChild(ex);
+    (T.exhibitions || []).forEach(function (E) { host.appendChild(makeExhibition(E)); });
 
     /* link out to the full archive */
     var row = el("div", "btn-row reveal");
@@ -598,19 +599,28 @@
   /* ---------------------------------------------------------- archive */
 
   /* The per-university pages are carried over from the teaching archive.
-     Emphasis the source held mid-sentence survives as a \u0001…\u0002 pair. */
+     Emphasis the source held mid-sentence survives as a \u0001…\u0002 pair,
+     and a link as \u0003href\u0004…\u0005. */
 
-  /** Appends text to `node`, turning the emphasis marks into <b>. */
+  /** Appends text to `node`, turning the marks into <b> and <a>. */
   function rich(node, value) {
-    var parts = String(value == null ? "" : value).split(/[\u0001\u0002]/);
-    parts.forEach(function (part, i) {
+    var stack = [node];
+    String(value == null ? "" : value).split(/([\u0001\u0002\u0005\n]|\u0003[^\u0004]*\u0004)/).forEach(function (part) {
+      var top = stack[stack.length - 1];
       if (part === "") return;
-      /* odd slices sat between the marks */
-      var target = i % 2 ? node.appendChild(el("b")) : node;
-      part.split("\n").forEach(function (line, n) {
-        if (n) target.appendChild(el("br"));
-        target.appendChild(document.createTextNode(line));
-      });
+      if (part === "\u0001") {
+        stack.push(top.appendChild(el("b")));
+      } else if (part.charAt(0) === "\u0003") {
+        var a = top.appendChild(el("a", "a-inline-link"));
+        a.href = part.slice(1, -1);
+        stack.push(a);
+      } else if (part === "\u0002" || part === "\u0005") {
+        if (stack.length > 1) stack.pop();
+      } else if (part === "\n") {
+        top.appendChild(el("br"));
+      } else {
+        top.appendChild(document.createTextNode(part));
+      }
     });
     return node;
   }
@@ -653,7 +663,10 @@
 
       var meta = el("span", "a-card-meta");
       if (m.label) rich(meta.appendChild(el("b")), f(m.label));
+      if (m.people) meta.appendChild(el("span", "a-card-people", m.people));
+      if (m.desc) rich(meta.appendChild(el("span", "a-card-desc")), f(m.desc));
       if (m.type) meta.appendChild(el("em", null, m.type));
+      if (m.from) meta.appendChild(el("span", "a-card-from", m.from));
       a.appendChild(meta);
 
       row.appendChild(a);
@@ -815,7 +828,8 @@
         if (it.label) col.appendChild(richEl("h4", null, f(it.label)));
         var ul = el("ul");
         (it.lines || []).forEach(function (line) { ul.appendChild(richEl("li", null, f(line))); });
-        col.appendChild(ul);
+        if (it.lines) col.appendChild(ul);
+        (it.text || []).forEach(function (para) { col.appendChild(richEl("p", null, f(para))); });
         cols.appendChild(col);
       });
       listSec.appendChild(cols);
@@ -826,6 +840,7 @@
       var textSec = el("section", "a-sec reveal");
       if (b.heading) textSec.appendChild(blockHead(b.heading));
       (b.text || []).forEach(function (para) { textSec.appendChild(richEl("p", "a-p", f(para))); });
+      if (b.shots) textSec.appendChild(shotRow(b.shots, 0, b.shots.length, "a-shots a-shots-rest"));
       if (b.media) textSec.appendChild(mediaRow(b.media));
       if (b.files) textSec.appendChild(chipRow(b.files));
       return textSec;
@@ -834,6 +849,7 @@
     if (b.k === "works") {
       var worksSec = el("section", "a-sec reveal");
       if (b.heading) worksSec.appendChild(blockHead(b.heading));
+      (b.note || []).forEach(function (para) { worksSec.appendChild(richEl("p", "a-p", f(para))); });
       var wrap = el("div", "a-works");
       b.items.forEach(function (w) { wrap.appendChild(renderWork(w)); });
       worksSec.appendChild(wrap);
@@ -976,6 +992,12 @@
     host.appendChild(el("p", "note reveal", t("teaching.source")));
 
     show(archiveCourse, false);
+
+    /* links between courses on the same page only change the hash */
+    window.onhashchange = function () {
+      var id = location.hash.replace(/^#/, "");
+      if (courses.some(function (c) { return c.id === id; })) show(id, true);
+    };
   }
 
   function renderBio() {

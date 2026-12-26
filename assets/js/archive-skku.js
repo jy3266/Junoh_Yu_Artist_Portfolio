@@ -1,7 +1,8 @@
 /* ==========================================================================
    Junoh Yu — teaching archive, Sungkyunkwan University
    Ported from https://jy3266.github.io/Teaching_Portfolio/ ; \u0001…\u0002
-   marks the emphasis the source carried inside a sentence.
+   marks the emphasis the source carried inside a sentence, and
+   \u0003href\u0004…\u0005 a link.
    Generated file — edit the archive, not this.
    ========================================================================== */
 
@@ -26,9 +27,13 @@
     {
      "ko": "수업은 특정 소프트웨어의 기능을 익히는 데 머무르지 않고, \u0001개념 설정 → 사용자 경험 설계 → 기술적 문제 해결 → 관객 앞에서의 안정적 운영\u0002까지 전 과정을 직접 통과하도록 설계했습니다. 예술적 의도와 기술적 구현, 공간 연출과 관객 상호작용을 분리된 항목이 아니라 하나의 통합된 창작 과정으로 이해하게 하는 데 중점을 두었습니다.",
      "en": "The courses do not stop at learning what a piece of software can do. Each student passes through the whole arc — \u0001setting a concept, designing the audience experience, solving the technical problems, and running the work reliably in front of a live audience\u0002 — so that artistic intent, technical implementation, spatial staging and interaction are understood as one continuous act of making rather than four separate subjects."
+    },
+    {
+     "ko": "2026년 2학기에는 \u0001언리얼 기반 실감 콘텐츠 제작 워크숍\u0002과 \u0001AI 기반 영상 제작 워크숍\u0002이 이어졌습니다. 두 워크숍은 4주차 미니 프로젝트에서 중간발표 · 11월 기말 사전 발표를 거쳐 12월 7일 · 14일 기말발표까지 기록했고, 기말 작품은 각각 8건과 11건입니다. 많은 팀이 11월 \u0001크리에이티브 브릿지 페스티벌\u0002 공모에 지원했고, 선정작은 12월 21–23일 성균갤러리의 \u0003teaching-skku.html#cbf\u0004제7회 크리에이티브 브릿지 페스티벌\u0005에서 전시되었습니다.",
+     "en": "In fall 2026 two workshops followed: the \u0001Unreal Immersive Content Workshop\u0002 and the \u0001AI Video Production Workshop\u0002. Both are recorded from the week-4 mini projects through the midterm and the November pre-final review to the final reviews on 7 and 14 December — eight final works in one, eleven in the other. Many teams applied to the \u0001Creative Bridge Festival\u0002 open call in November, and the selected works were shown at Sungkyun Gallery on 21–23 December in the \u0003teaching-skku.html#cbf\u00047th Creative Bridge Festival\u0005."
     }
    ],
-   "byline": "\u00012026.03 – 07 · 3 COURSES · 21 TEAMS · 41 STUDENTS · 1 EXHIBITION\u0002",
+   "byline": "\u00012026.03 – 12 · 5 COURSES · 2 EXHIBITIONS · SPRING 21 TEAMS · FALL 19 FINAL WORKS\u0002",
    "foot": {
     "heading": {
      "ko": "교육 성과 및 교육적 의의",
@@ -641,6 +646,12 @@
           "ko": "에제키엘 · 김정민 · 김가영 — 팀 일박이김",
           "en": "에제키엘 · 김정민 · 김가영 — Ezekiel, Kim Jungmin, Kim Gayoung"
          },
+         "notes": [
+          {
+           "ko": "→ \u0003teaching-skku.html#cbf\u0004\u0001제7회 크리에이티브 브릿지 페스티벌\u0002 선정 · 전시\u0005",
+           "en": "→ selected for and shown at the \u0003teaching-skku.html#cbf\u0004\u00017th Creative Bridge Festival\u0002\u0005"
+          }
+         ],
          "shots": [
           {
            "src": "assets/img/teaching/archive/030-tuning-still-1.jpg",
@@ -2860,6 +2871,12 @@
           "ko": "2026 · 몰입형 사운드 설치 · 합판 사운드 배스 구조물, 스피커, 진동 장치, LED 조명",
           "en": "2026 · Immersive sound installation · plywood sound-bath structure, speakers, transducers, LED lighting"
          },
+         "notes": [
+          {
+           "ko": "→ \u0003teaching-skku.html#cbf\u0004\u0001제7회 크리에이티브 브릿지 페스티벌\u0002 선정 · 전시\u0005 (「Pond; 고해소」)",
+           "en": "→ selected for and shown at the \u0003teaching-skku.html#cbf\u0004\u00017th Creative Bridge Festival\u0002\u0005 as “Pond; The Confessional”"
+          }
+         ],
          "shots": [
           {
            "src": "assets/img/teaching/archive/069-pond-installation-view.jpg",
@@ -2903,10 +2920,6 @@
       },
       {
        "k": "text",
-       "heading": {
-        "ko": "작품 종합 설명",
-        "en": "The works, taken together"
-       },
        "text": [
         {
          "ko": "출품작들은 \u0001앉기, 기대기, 걷기, 누르기, 잔을 기울이기, 오브제에 접근하기, 목소리를 남기기\u0002와 같은 일상적인 신체 행위를 작품의 핵심 인터페이스로 전환했습니다. 학생들은 관객의 행동을 센서 데이터로 수집하는 데 그치지 않고, 이를 빛과 소리, 영상, 진동, 가상환경의 변화로 되돌려주며 관객이 작품의 의미 형성에 직접 참여하도록 설계했습니다.",
@@ -2920,7 +2933,11 @@
          "ko": "이러한 결과물은 예술적 개념 설정에서 출발해 관객 경험 설계, 센서와 소프트웨어의 연동, 공간 설치, 현장 운영과 관객 피드백에 이르는 전 과정을 학생이 직접 수행한 프로젝트 기반 교육의 성과입니다. 〈N.I.M.A. 2026〉은 완성된 결과물을 진열하는 자리가 아니라, 학생들이 서로 다른 기술과 매체를 자신의 문제의식에 맞게 선택하고 통합해 \u0001실제로 작동하는 관객 중심의 경험\u0002으로 발전시킨 교육적 실험의 장이었습니다.",
          "en": "These outcomes are the result of project-based teaching in which students themselves ran the whole arc: setting an artistic concept, designing the audience experience, integrating sensors with software, installing in a space, operating it live and taking feedback from real visitors. 〈N.I.M.A. 2026〉 was less a display of finished objects than a teaching experiment in which students chose and combined different technologies and media to suit their own questions, and developed them into \u0001an audience-centred experience that actually runs\u0002."
         }
-       ]
+       ],
+       "heading": {
+        "ko": "작품 종합 설명",
+        "en": "The works, taken together"
+       }
       },
       {
        "k": "text",
@@ -2931,7 +2948,7 @@
        "media": [
         {
          "href": "https://drive.google.com/file/d/1YndXshOUvRH7iHPcqJdfeyKgz8WHas1z/view",
-         "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/126-gallery-drone-footage-1.jpg",
+         "img": "assets/img/teaching/archive/126-gallery-drone-footage-1.jpg",
          "alt": "Gallery drone footage 1",
          "label": {
           "ko": "전시장 전경 1",
@@ -2941,7 +2958,7 @@
         },
         {
          "href": "https://drive.google.com/file/d/1w_9u5_Uab2j5mY7uUfEsODtHjCqM4sXA/view",
-         "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/127-gallery-drone-footage-2.jpg",
+         "img": "assets/img/teaching/archive/127-gallery-drone-footage-2.jpg",
          "alt": "Gallery drone footage 2",
          "label": {
           "ko": "전시장 전경 2",
@@ -2951,7 +2968,7 @@
         },
         {
          "href": "https://drive.google.com/file/d/19_564T25mP2oSa6T2rmEmDXrAr8TR1cX/view",
-         "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/128-gallery-drone-footage-3.jpg",
+         "img": "assets/img/teaching/archive/128-gallery-drone-footage-3.jpg",
          "alt": "Gallery drone footage 3",
          "label": {
           "ko": "전시장 전경 3",
@@ -2979,15 +2996,8 @@
       "ko": "언리얼 기반 실감 콘텐츠 제작 워크숍",
       "en": "Unreal Immersive Content Workshop"
      },
-     "count": "NOW",
+     "count": "8",
      "blocks": [
-      {
-       "k": "live",
-       "text": {
-        "ko": "진행 중인 수업",
-        "en": "Course in progress"
-       }
-      },
       {
        "k": "title",
        "text": {
@@ -3012,8 +3022,15 @@
       {
        "k": "p",
        "text": {
-        "ko": "\u0001현재 진행 중인 수업으로, 8주차 중간발표(10.19)까지의 기록을 올렸습니다.\u0002 4주차 미니 프로젝트는 각자의 시간 개념을 채팅창만으로(Ver.1), 그리고 API · 서브에이전트 · MCP · 스킬을 서로 연결해(Ver.2) 두 번 구현하는 개인 습작이고, 중간 과제 Time Machine은 팀이 그중 하나의 개념을 관객 입력에 반응하는 물리 장치로 옮긴 결과입니다. 16주 일정 · 과제 · 레퍼런스는 아래 수업 사이트에서 볼 수 있습니다.",
-        "en": "\u0001The course is still running; this archive now covers it up to the week-8 midterm review (19 Oct).\u0002 The week-4 mini project is an individual study that builds one’s own idea of time twice — once from a chat window alone (Ver.1), once with the API, subagents, MCP and skills wired together (Ver.2). The midterm, Time Machine, is what each team made when it carried one of those ideas into a physical device that answers the audience. The schedule, briefs and references are on the course site below."
+        "ko": "\u00012026년 12월 7일과 14일, 두 차례의 기말발표로 마친 수업입니다.\u0002 기말 과제 Immersive Time에서는 팀 5건 · 개인 3건, 모두 8건이 발표되었습니다. 네 팀은 중간의 Time Machine을 이어 센서 입력이 언리얼 엔진이나 웹 화면을 바꾸는 설치로 키웠고, 「Your Type」의 2인 팀은 두 개의 개인 작업으로, 「서행」 팀은 언리얼 레이싱 게임이라는 새 주제로 옮겨 갔습니다. 4주차 미니 프로젝트는 각자의 시간 개념을 채팅창만으로(Ver.1), 그리고 API · 서브에이전트 · MCP · 스킬을 서로 연결해(Ver.2) 두 번 구현하는 개인 습작이고, 중간 과제 Time Machine은 팀이 그중 하나의 개념을 관객 입력에 반응하는 물리 장치로 옮긴 결과입니다. 16주 일정 · 과제 · 레퍼런스는 아래 수업 사이트에서 볼 수 있습니다.",
+        "en": "\u0001The course closed with two rounds of final reviews, on 7 and 14 December 2026.\u0002 Eight works were presented for the final, Immersive Time — five by teams, three by individuals. Four teams carried their midterm Time Machine forward into installations where sensor input changes an Unreal Engine or web scene; the “Your Type” pair split into two solo pieces, and the “Seohaeng” team moved to a new subject, an Unreal racing game. The week-4 mini project is an individual study that builds one’s own idea of time twice — once from a chat window alone (Ver.1), once with the API, subagents, MCP and skills wired together (Ver.2) — and the midterm, Time Machine, is what each team made when it carried one of those ideas into a physical device that answers the audience. The schedule, briefs and references are on the course site below."
+       }
+      },
+      {
+       "k": "p",
+       "text": {
+        "ko": "기말 작업 중 다섯 건(The Time We Hold · 자아의 정원 · Living Leaving Things · type: rain_forest · CITYSCAPE)은 선정작에 3 × 3 m 전시 공간과 전시지원금을 주는 \u0001Creative Bridge Festival\u0002(크리에이티브 브릿지 페스티벌) 공모(2026.11.23 마감)에도 지원서를 냈습니다. 이 가운데 \u0001The Time We Hold\u0002와 \u0001type: rain_forest\u0002가 선정되어 \u0003teaching-skku.html#cbf\u000412월 전시\u0005에 출품되었고, 김동희는 별도 작품 「⇄」로 참여했습니다. type: rain_forest는 \u0001우수상\u0002, 「⇄」는 \u0001최우수상\u0002을 받았습니다.",
+        "en": "Five of the final works (The Time We Hold, The Garden of Selves, Living Leaving Things, type: rain_forest, CITYSCAPE) were also entered in the open call of the \u0001Creative Bridge Festival\u0002, which gives selected works a 3 × 3 m exhibition space and exhibition funding (applications closed 23 Nov 2026). \u0001The Time We Hold\u0002 and \u0001type: rain_forest\u0002 were selected and \u0003teaching-skku.html#cbf\u0004shown in December\u0005; Kim Donghee took part with a separate work, “⇄”. type: rain_forest received an \u0001Excellence Award\u0002 and “⇄” a \u0001Top Excellence Award\u0002."
        }
       },
       {
@@ -3062,13 +3079,650 @@
         },
         {
          "label": {
-          "ko": "기록",
-          "en": "Recorded so far"
+          "ko": "발표",
+          "en": "Reviews"
          },
          "value": {
-          "ko": "4주차 미니 프로젝트 7건 · 중간발표 7팀 (2026.10.19)",
-          "en": "7 week-4 mini projects · 7 midterm teams (19 Oct 2026)"
+          "ko": "중간 10.19 · 기말 사전 11.16 · 기말 12.7 & 12.14",
+          "en": "Midterm 19 Oct · Pre-final 16 Nov · Final 7 & 14 Dec"
          }
+        },
+        {
+         "label": {
+          "ko": "기록",
+          "en": "Recorded"
+         },
+         "value": {
+          "ko": "기말 8건 · 중간발표 7팀 · 4주차 미니 프로젝트 7건 · 18명",
+          "en": "8 final works · 7 midterm teams · 7 week-4 mini projects · 18 students"
+         }
+        }
+       ]
+      },
+      {
+       "k": "works",
+       "heading": {
+        "ko": "기말발표 · Immersive Time · 2026.12.07 · 12.14",
+        "en": "Final — Immersive Time · 7 & 14 Dec 2026"
+       },
+       "items": [
+        {
+         "tag": "Final · 01",
+         "title": {
+          "ko": "One Wheel Circuit",
+          "en": "One Wheel Circuit"
+         },
+         "people": {
+          "ko": "김영서 · 최준원 · 박성주 — 팀 준원조",
+          "en": "김영서 · 최준원 · 박성주 — Kim Youngseo, Choi Junwon, Park Seongju"
+         },
+         "notes": [
+          {
+           "ko": "← 중간발표 「서행」과 같은 팀(이번에는 ‘준원조’) · 새 주제",
+           "en": "← the same team as the midterm “Seohaeng” (now Junwon-jo), on a new subject"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://drive.google.com/file/d/1pgEiYGL6nmo9BiXX6CAdtIld3IIGNGRI/view",
+           "img": "assets/img/teaching/archive/skku-uw-fin-01-1.jpg",
+           "alt": "Presentation video",
+           "label": {
+            "ko": "발표 영상",
+            "en": "Presentation video"
+           },
+           "type": "Video"
+          },
+          {
+           "href": "https://drive.google.com/file/d/15Yzvw6JVPTgB5dYQD0krUJahQlVLdlkX/view",
+           "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/skku-uw-fin-01-2.jpg",
+           "alt": "Final deck",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말발표 자료",
+            "en": "Final deck"
+           },
+           "type": "PDF"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://drive.google.com/drive/folders/11DwGUBOkmbrVC0Oc00riGrslIzjVFruh",
+           "kind": "dir",
+           "label": {
+            "ko": "게임 빌드 (Windows · 12.07 버전)",
+            "en": "Game build (Windows, 7 Dec version)"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1WWUb9yOmU63gMgbvFvEUbjsXaoZVyXmW/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말 사전 발표",
+            "en": "Pre-final deck"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "실제 핸들을 기울여 조종하는 1인칭 언리얼 레이싱 게임 — 다리 대신 큰 바퀴를 단 안드로이드가 사이버펑크 도시의 서킷에서 AI 라이더들과 경주한다",
+           "en": "A first-person Unreal racer steered by tilting a real wheel: an android that rides one big wheel instead of legs races AI riders around a cyberpunk city circuit"
+          }
+         ]
+        },
+        {
+         "tag": "Final · 02",
+         "title": {
+          "ko": "Living Leaving Things",
+          "en": "Living Leaving Things"
+         },
+         "people": {
+          "ko": "박호윤 · 김재권",
+          "en": "박호윤 · 김재권 — Park Hoyoon, Kim Jaekwon"
+         },
+         "notes": [
+          {
+           "ko": "← 중간발표 「기억이 머무는 자리」에서 발전",
+           "en": "← developed from the midterm “Where Memory Stays”"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://youtube.com/shorts/uYUURG4DSf4",
+           "img": "assets/img/teaching/archive/skku-uw-fin-02-1.jpg",
+           "alt": "Demo video",
+           "label": {
+            "ko": "시연 영상",
+            "en": "Demo video"
+           },
+           "type": "YouTube"
+          },
+          {
+           "href": "https://drive.google.com/file/d/1gpkvGF2LzYCg19Yu_jY2OVF2iRhLm0zF/view",
+           "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/skku-uw-fin-02-2.jpg",
+           "alt": "Final deck",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말발표 자료",
+            "en": "Final deck"
+           },
+           "type": "PDF"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://youtu.be/Izrn-iTYRUg",
+           "kind": "yt",
+           "label": {
+            "ko": "발표 영상",
+            "en": "Presentation video"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/10gGlkxJkAxrdL60yE5gkI0ImgWK0ZJAC/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말 사전 발표",
+            "en": "Pre-final deck"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/100xoDGLgylPEuNOXebX1zorsbHxqtiHd/view",
+           "kind": "file",
+           "label": {
+            "ko": "크리에이티브 브릿지 페스티벌 지원서 (HWP)",
+            "en": "Creative Bridge Festival application (HWP)"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "실제 빈집의 방을 재구성해 투사한 어두운 공간 — 관객이 들어서면 회전 조명이 느려지고, 장롱에 손을 뻗을 때마다 다른 시절의 옷과 살림이 나타난다",
+           "en": "A room from a real empty house, rebuilt and projected in the dark: when a visitor steps in the spinning light slows, and every reach toward the wardrobe opens it on clothes and belongings from another time"
+          }
+         ]
+        },
+        {
+         "tag": "Final · 03",
+         "title": {
+          "ko": "The Time We Hold",
+          "en": "The Time We Hold"
+         },
+         "people": {
+          "ko": "윤서영 · 박민준 · 왕심염 — 팀 TimeMachine",
+          "en": "윤서영 · 박민준 · 왕심염 — Yoon Seoyoung, Park Minjun, Wang Xinyan"
+         },
+         "notes": [
+          {
+           "ko": "← 중간발표 「The Time We Hold」의 원판 장치를 언리얼 엔진 속 촛불과 연결해 발전",
+           "en": "← developed from the midterm “The Time We Hold”, its discs now driving candles rendered in Unreal Engine"
+          },
+          {
+           "ko": "→ \u0003teaching-skku.html#cbf\u0004\u0001제7회 크리에이티브 브릿지 페스티벌\u0002 선정 · 전시\u0005 (전시 참여: 윤서영 · 에제키엘 · 왕심염)",
+           "en": "→ selected for and shown at the \u0003teaching-skku.html#cbf\u0004\u00017th Creative Bridge Festival\u0002\u0005 (exhibited by Yoon Seoyoung, Ezekiel and Wang Xinyan)"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://youtu.be/kT00rwhAep8",
+           "img": "assets/img/teaching/archive/skku-uw-fin-03-1.jpg",
+           "alt": "Demo video",
+           "label": {
+            "ko": "시연 영상",
+            "en": "Demo video"
+           },
+           "type": "YouTube"
+          },
+          {
+           "href": "https://drive.google.com/file/d/1xXs6VvMMjYSdL-Fcf0k_loy6T07OB4LN/view",
+           "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/skku-uw-fin-03-2.jpg",
+           "alt": "Final deck",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말발표 자료",
+            "en": "Final deck"
+           },
+           "type": "PPTX"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://youtu.be/jDt1srsrVJI",
+           "kind": "yt",
+           "label": {
+            "ko": "발표 영상",
+            "en": "Presentation video"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1QOB_BBbaP2jkycLwlGJZrj0y_Jd-JuqX/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말 사전 발표",
+            "en": "Pre-final deck"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1TLbGAXep94SEhNRXHYnOBCkIMTsmjWQp/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "크리에이티브 브릿지 페스티벌 지원서",
+            "en": "Creative Bridge Festival application"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "돌아가는 세 원판과 화면 속 세 촛불이 하나씩 이어져, 손을 댄 원판의 초만 타들어 가기를 멈춘다 — 두 손으로는 셋을 다 지킬 수 없다",
+           "en": "Three turning discs are paired with three candles on screen; only the candle whose disc you touch stops burning down — and two hands can never hold all three"
+          }
+         ]
+        },
+        {
+         "tag": "Final · 04",
+         "title": {
+          "ko": "자아의 정원",
+          "en": "The Garden of Selves"
+         },
+         "people": {
+          "ko": "전유진 · 장화경 · 윤이나 — 팀 사인(SIGN)",
+          "en": "전유진 · 장화경 · 윤이나 — Jeon Yujin, Jang Hwakyung, Yoon Ina"
+         },
+         "notes": [
+          {
+           "ko": "← 중간발표 「Sand of Time」에서 발전",
+           "en": "← developed from the midterm “Sand of Time”"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://youtu.be/KYmBK1YkTBs",
+           "img": "assets/img/teaching/archive/skku-uw-fin-04-1.jpg",
+           "alt": "Demo video",
+           "label": {
+            "ko": "시연 영상",
+            "en": "Demo video"
+           },
+           "type": "YouTube"
+          },
+          {
+           "href": "https://drive.google.com/file/d/1SADWU3d00Yzk4f9cL5kBNgBGspApcFDT/view",
+           "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/skku-uw-fin-04-2.jpg",
+           "alt": "Final deck",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말발표 자료",
+            "en": "Final deck"
+           },
+           "type": "PPTX"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://youtu.be/jxcq9BnqQtw",
+           "kind": "yt",
+           "label": {
+            "ko": "설명 클립",
+            "en": "Explainer clip"
+           }
+          },
+          {
+           "href": "https://arang2709.github.io/sand-of-time/self-garden/",
+           "kind": "web",
+           "label": {
+            "ko": "전시 화면 (웹)",
+            "en": "Exhibition screen (web)"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1z4rDZlYNHyWMUf6FnJfbuG5LhT-95Qbx/view",
+           "kind": "file",
+           "label": {
+            "ko": "전시용 파일 (ZIP)",
+            "en": "Exhibition files (ZIP)"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1RKtPtt3uiWSCsMfZHbWg1phy3Fc9s7pb/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말 사전 발표 「시간의 정원」",
+            "en": "Pre-final deck — “The Garden of Time”"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1vwTSJPxgra8Phxa-6kc3znMG49MZTuda/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "크리에이티브 브릿지 페스티벌 지원서",
+            "en": "Creative Bridge Festival application"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "다이얼로 탄생월을 고르고 오늘 마주한 자아의 수만큼 모래를 부으면, 무게는 꽃의 빛깔이 되고 그 탄생화는 모두의 정원에 심어진다",
+           "en": "Turn a dial to your birth month and pour one scoop of sand for each self you were today; the weight sets the colour of your birth flower, which is planted in everyone’s garden"
+          }
+         ]
+        },
+        {
+         "tag": "Final · 05",
+         "title": {
+          "ko": "시간의 단면",
+          "en": "A Cross-section of Time"
+         },
+         "people": {
+          "ko": "이영범 · 주커이 · 김다영",
+          "en": "이영범 · 주커이 · 김다영 — Lee Youngbeom, Zhu Keyi, Kim Dayoung"
+         },
+         "notes": [
+          {
+           "ko": "← 중간발표 「시간의 단면」에서 발전",
+           "en": "← developed from the midterm “A Cross-section of Time”"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://youtu.be/IqAwmr4NEW8",
+           "img": "assets/img/teaching/archive/skku-uw-fin-05-1.jpg",
+           "alt": "Demo video",
+           "label": {
+            "ko": "시연 영상",
+            "en": "Demo video"
+           },
+           "type": "YouTube"
+          },
+          {
+           "href": "https://drive.google.com/file/d/1hETKBlqIi642VZKdwfHRxJf_WBAFfjlr/view",
+           "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/skku-uw-fin-05-2.jpg",
+           "alt": "Final deck",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말발표 자료",
+            "en": "Final deck"
+           },
+           "type": "PDF"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://youtu.be/ny4jSKsrmnI",
+           "kind": "yt",
+           "label": {
+            "ko": "발표 영상",
+            "en": "Presentation video"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1bbZ9fxguCY6ajYgpsKbZaR8mNptjsbT-/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말 사전 발표",
+            "en": "Pre-final deck"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "불 · 물 · 흙 · 새싹, 동시에 흐르는 네 영상 가운데 관객이 다가가 지켜본 프레임만 한 줄씩 쌓여, 마지막에 한 장의 압착 이미지가 된다",
+           "en": "Fire, water, earth and a sprout change in four films running at once; only the frames a visitor steps up to watch are stacked, line by line, into one final compressed image"
+          }
+         ]
+        },
+        {
+         "tag": "Final · 06",
+         "title": {
+          "ko": "<type: rain_forest>",
+          "en": "<type: rain_forest>"
+         },
+         "people": {
+          "ko": "한민택",
+          "en": "한민택 — Han Mintaek"
+         },
+         "notes": [
+          {
+           "ko": "← 중간발표 「Your Type」(한민택 · 홍준서)에서 발전한 개인 작업 · 홍준서는 초기 웹 프로토타입 공동 기획으로 크레딧",
+           "en": "← a solo piece grown from the midterm “Your Type” (Han Mintaek, Hong Junseo); Hong Junseo is credited for co-planning the early web prototype"
+          },
+          {
+           "ko": "→ \u0003teaching-skku.html#cbf\u0004\u0001제7회 크리에이티브 브릿지 페스티벌\u0002 선정 · 전시\u0005 · \u0001우수상\u0002",
+           "en": "→ selected for and shown at the \u0003teaching-skku.html#cbf\u0004\u00017th Creative Bridge Festival\u0002\u0005, \u0001Excellence Award\u0002"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://youtu.be/gtJAukdIv9s",
+           "img": "assets/img/teaching/archive/skku-uw-fin-06-1.jpg",
+           "alt": "Demo video",
+           "label": {
+            "ko": "시연 영상",
+            "en": "Demo video"
+           },
+           "type": "YouTube"
+          },
+          {
+           "href": "https://drive.google.com/file/d/1fArj0lsRSTO2lh7-PHu_-2IztVQNXqiT/view",
+           "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/skku-uw-fin-06-2.jpg",
+           "alt": "Final deck",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말발표 자료",
+            "en": "Final deck"
+           },
+           "type": "PPTX"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://youtu.be/2qvjh3tCVXI",
+           "kind": "yt",
+           "label": {
+            "ko": "발표 영상",
+            "en": "Presentation video"
+           }
+          },
+          {
+           "href": "https://your-type-greetings.hanminteak.chatgpt.site/rain.html",
+           "kind": "web",
+           "label": {
+            "ko": "웹 프로토타입 · 빗소리 테스트",
+            "en": "Web prototype — rain-sound test"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1pOB2M4PUtuRM-z_SWzxBTTb6cp8jsIaq/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말 사전 발표",
+            "en": "Pre-final deck"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1QPj7WCdlkHinm_bzA4-ZY1NAJBSNOcuS/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "크리에이티브 브릿지 페스티벌 지원서 (초안)",
+            "en": "Creative Bridge Festival application (draft)"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "문장은 저장하지 않고 타건 사이의 간격만 남겨, 관객의 타이핑 리듬을 언리얼 대나무 숲에 내리는 비로 바꾼다 — 한 명은 가랑비, 쉰 명은 소나기",
+           "en": "Only the gaps between keystrokes are kept, never the text: each visitor’s typing rhythm falls as rain in an Unreal bamboo forest — one typist a drizzle, fifty a downpour"
+          }
+         ]
+        },
+        {
+         "tag": "Final · 07",
+         "title": {
+          "ko": "숨",
+          "en": "Breath"
+         },
+         "people": {
+          "ko": "홍준서",
+          "en": "홍준서 — Hong Junseo"
+         },
+         "notes": [
+          {
+           "ko": "← 중간발표 「Your Type」의 2인 팀이 나뉜 뒤의 개인 작업",
+           "en": "← a solo piece made after the “Your Type” pair split"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://youtu.be/FrDJG-LruIk",
+           "img": "assets/img/teaching/archive/skku-uw-fin-07-1.jpg",
+           "alt": "Demo video",
+           "label": {
+            "ko": "시연 영상",
+            "en": "Demo video"
+           },
+           "type": "YouTube"
+          },
+          {
+           "href": "https://drive.google.com/file/d/10dKrTsUBlBjs1iCcOC48ylRErFVPNkg-/view",
+           "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/skku-uw-fin-07-2.jpg",
+           "alt": "Final deck",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말발표 자료",
+            "en": "Final deck"
+           },
+           "type": "PDF"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://youtu.be/lpm79remaBo",
+           "kind": "yt",
+           "label": {
+            "ko": "발표 영상",
+            "en": "Presentation video"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1BGCvNp2cUILdGnw17L5a1_FC7_BZ6dJ_/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말 사전 발표",
+            "en": "Pre-final deck"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1opmzsCJxEE8khNQOmMHo7FGE1sEsGozb/view",
+           "kind": "file",
+           "label": {
+            "ko": "프로젝션 시연 페이지 (HTML)",
+            "en": "Projection demo page (HTML)"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "알토 색소폰 라이브 퍼포먼스 — 연주가 루프로 겹겹이 쌓이는 동안, 소리를 낼수록 점으로 된 인체에서 숨이 빠져나가 공간으로 퍼진다",
+           "en": "A live alto-saxophone performance: as the playing is looped and layered, every sound draws breath out of a figure made of dots and spreads it through the room"
+          }
+         ]
+        },
+        {
+         "tag": "Final · 08",
+         "title": {
+          "ko": "CITYSCAPE — 원뿔형 날들",
+          "en": "CITYSCAPE — Conical Days"
+         },
+         "people": {
+          "ko": "김동희",
+          "en": "김동희 — Kim Donghee"
+         },
+         "notes": [
+          {
+           "ko": "← 4주차 미니 프로젝트 「시간을 인식하는 방법」의 원뿔형 달력에서 발전",
+           "en": "← grown from the Conical Calendar in the week-4 mini project “Ways of Perceiving Time”"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://youtu.be/vmc1J1NQW9M",
+           "img": "assets/img/teaching/archive/skku-uw-fin-08-1.jpg",
+           "alt": "Demo video 1 — cone model",
+           "label": {
+            "ko": "시연 영상 1 · 고깔 모형",
+            "en": "Demo 1 — cone model"
+           },
+           "type": "YouTube"
+          },
+          {
+           "href": "https://youtu.be/_dBq5wMiEQo",
+           "img": "assets/img/teaching/archive/skku-uw-fin-08-2.jpg",
+           "alt": "Demo video 2 — PCB field guide",
+           "label": {
+            "ko": "시연 영상 2 · 전자 도감",
+            "en": "Demo 2 — PCB field guide"
+           },
+           "type": "YouTube"
+          },
+          {
+           "href": "https://drive.google.com/file/d/1vnLLFLH63SrtUfgtO7eRJqm1FOtBJvwt/view",
+           "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/skku-uw-fin-08-3.jpg",
+           "alt": "Final deck",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말발표 자료",
+            "en": "Final deck"
+           },
+           "type": "PDF"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://youtube.com/shorts/GEgHY-1FNao",
+           "kind": "yt",
+           "label": {
+            "ko": "시연 영상 3 · 원뿔형 달력",
+            "en": "Demo 3 — conical calendar"
+           }
+          },
+          {
+           "href": "https://youtu.be/-0ev1ixSXS4",
+           "kind": "yt",
+           "label": {
+            "ko": "발표 영상",
+            "en": "Presentation video"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1tACG6GPSuxYznSZNa_FxRBrll76cKg5b/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말 사전 발표",
+            "en": "Pre-final deck"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/12zhf2CWj-htKCmCtmZha_tvlYSnpN-PH/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "크리에이티브 브릿지 페스티벌 지원서 · 원뿔형 날들",
+            "en": "Creative Bridge Festival application — Conical Days"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1wzQgSOYDp-GCNk8nSJsukI7Drqeiy5cn/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "크리에이티브 브릿지 페스티벌 지원서 · ⇄ (별도 작품)",
+            "en": "Creative Bridge Festival application — ⇄ (a separate work)"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "4년간 찍은 라바콘 사진 약 2,000장의 아카이브 — 흰 모형 고깔을 카메라에 비추면 화면 속 고깔이 따라 움직이고, PCB 도감에 대면 표본으로 수집된다",
+           "en": "An archive of some 2,000 traffic-cone photos from four years: tilt a blank white cone before the camera and an archived cone follows it; touch it to a custom-PCB field guide and it is collected"
+          }
+         ]
         }
        ]
       },
@@ -3089,10 +3743,10 @@
           "ko": "김영서 · 최준원 · 박성주",
           "en": "김영서 · 최준원 · 박성주 — Kim Youngseo, Choi Junwon, Park Seongju"
          },
-         "body": [
+         "notes": [
           {
-           "ko": "속도를 줄여야만 보이는 시간 — 관객의 움직임이 느려질 때 반응하는 장치",
-           "en": "Time that only shows when you slow down — a device that answers when the visitor’s movement slows"
+           "ko": "→ 기말에는 같은 팀이 ‘준원조’로 「One Wheel Circuit」을 제작",
+           "en": "→ at the final the same team, as Junwon-jo, made “One Wheel Circuit”"
           }
          ],
          "media": [
@@ -3117,6 +3771,12 @@
            },
            "type": "PDF"
           }
+         ],
+         "body": [
+          {
+           "ko": "속도를 줄여야만 보이는 시간 — 관객의 움직임이 느려질 때 반응하는 장치",
+           "en": "Time that only shows when you slow down — a device that answers when the visitor’s movement slows"
+          }
          ]
         },
         {
@@ -3129,10 +3789,10 @@
           "ko": "김재권 · 박호윤",
           "en": "김재권 · 박호윤 — Kim Jaekwon, Park Hoyoon"
          },
-         "body": [
+         "notes": [
           {
-           "ko": "빈집에 쌓인 시간과 생활의 흔적을 관람객의 움직임으로 되살리는 인터랙티브 공간",
-           "en": "An interactive space in which the visitor’s movement brings back the time and traces of life left in an empty house"
+           "ko": "→ 기말 「Living Leaving Things」로 발전",
+           "en": "→ developed into the final “Living Leaving Things”"
           }
          ],
          "media": [
@@ -3147,6 +3807,12 @@
            },
            "type": "PDF"
           }
+         ],
+         "body": [
+          {
+           "ko": "빈집에 쌓인 시간과 생활의 흔적을 관람객의 움직임으로 되살리는 인터랙티브 공간",
+           "en": "An interactive space in which the visitor’s movement brings back the time and traces of life left in an empty house"
+          }
          ]
         },
         {
@@ -3159,10 +3825,10 @@
           "ko": "윤서영 · 박민준 · 왕심염",
           "en": "윤서영 · 박민준 · 왕심염 — Yoon Seoyoung, Park Minjun, Wang Xinyan"
          },
-         "body": [
+         "notes": [
           {
-           "ko": "설계 변수 ‘멈춤’. 세 원판이 저마다의 빠르기로 돌고, 금속판에 손을 올린 관객이 그중 하나의 시간을 대신 받아낸다 — 손은 둘, 원판은 셋",
-           "en": "Design variable: interruption. Three discs turn at their own speeds; a hand on the metal plate takes one disc’s time on itself — two hands, three discs"
+           "ko": "→ 기말에서 원판 장치를 언리얼 엔진 속 촛불과 연결해 완성",
+           "en": "→ completed at the final, the discs now driving candles rendered in Unreal Engine"
           }
          ],
          "media": [
@@ -3205,6 +3871,12 @@
             "en": "Test log"
            }
           }
+         ],
+         "body": [
+          {
+           "ko": "설계 변수 ‘멈춤’. 세 원판이 저마다의 빠르기로 돌고, 금속판에 손을 올린 관객이 그중 하나의 시간을 대신 받아낸다 — 손은 둘, 원판은 셋",
+           "en": "Design variable: interruption. Three discs turn at their own speeds; a hand on the metal plate takes one disc’s time on itself — two hands, three discs"
+          }
          ]
         },
         {
@@ -3217,10 +3889,10 @@
           "ko": "윤이나 · 전유진 · 장화경",
           "en": "윤이나 · 전유진 · 장화경 — Yoon Ina, Jeon Yujin, Jang Hwakyung"
          },
-         "body": [
+         "notes": [
           {
-           "ko": "“같은 시간을 살아도 같은 무게로 살지 않는다.” 스쿱으로 떠서 흘린 모래의 양이 화면 속 존재의 크기와 수명이 된다",
-           "en": "“We live the same time, but not with the same weight.” The sand a visitor scoops and pours becomes the size and lifespan of a creature on screen"
+           "ko": "→ 기말 「자아의 정원」으로 발전",
+           "en": "→ developed into the final “The Garden of Selves”"
           }
          ],
          "media": [
@@ -3235,6 +3907,12 @@
            },
            "type": "PDF"
           }
+         ],
+         "body": [
+          {
+           "ko": "“같은 시간을 살아도 같은 무게로 살지 않는다.” 스쿱으로 떠서 흘린 모래의 양이 화면 속 존재의 크기와 수명이 된다",
+           "en": "“We live the same time, but not with the same weight.” The sand a visitor scoops and pours becomes the size and lifespan of a creature on screen"
+          }
          ]
         },
         {
@@ -3247,10 +3925,10 @@
           "ko": "이영범 · 주커이 · 김다영",
           "en": "이영범 · 주커이 · 김다영 — Lee Youngbeom, Zhu Keyi, Kim Dayoung"
          },
-         "body": [
+         "notes": [
           {
-           "ko": "3분 영상 · 초당 24프레임. 관객이 중요하다고 고른 순간마다 프레임이 쌓여 하나의 단면이 된다 — 프레임의 퇴적과 기억의 압축",
-           "en": "A three-minute film at 24 fps; each moment the visitor marks as important is stacked into a cross-section — frames sedimented, memory compressed"
+           "ko": "→ 기말발표에서 같은 제목으로 완성",
+           "en": "→ carried through to the final under the same title"
           }
          ],
          "media": [
@@ -3285,6 +3963,12 @@
             "en": "TouchDesigner & Arduino source"
            }
           }
+         ],
+         "body": [
+          {
+           "ko": "3분 영상 · 초당 24프레임. 관객이 중요하다고 고른 순간마다 프레임이 쌓여 하나의 단면이 된다 — 프레임의 퇴적과 기억의 압축",
+           "en": "A three-minute film at 24 fps; each moment the visitor marks as important is stacked into a cross-section — frames sedimented, memory compressed"
+          }
          ]
         },
         {
@@ -3297,10 +3981,10 @@
           "ko": "한민택 · 홍준서",
           "en": "한민택 · 홍준서 — Han Mintaek, Hong Junseo"
          },
-         "body": [
+         "notes": [
           {
-           "ko": "QR로 접속해 참여하는 인터랙티브 인사 장치",
-           "en": "An interactive greeting device the audience joins through a QR code"
+           "ko": "→ 기말에는 둘이 나뉘어 한민택 「type: rain_forest」(이 작업에서 발전) · 홍준서 「숨」을 각각 발표",
+           "en": "→ at the final the pair split: Han Mintaek’s “type: rain_forest” (grown from this piece) and Hong Junseo’s “Breath”"
           }
          ],
          "media": [
@@ -3324,6 +4008,12 @@
            },
            "type": "Web"
           }
+         ],
+         "body": [
+          {
+           "ko": "QR로 접속해 참여하는 인터랙티브 인사 장치",
+           "en": "An interactive greeting device the audience joins through a QR code"
+          }
          ]
         },
         {
@@ -3336,12 +4026,6 @@
           "ko": "황민협",
           "en": "황민협 — Hwang Minhyub"
          },
-         "body": [
-          {
-           "ko": "4면 투사 공간. 빈백에 머무는 시간이 길어질수록 작은 변화가 공간 전체로 번지는, 흘러가는 순간을 바라보는 휴식의 시간",
-           "en": "A four-wall projection room: the longer you stay in the beanbag, the further a small change spreads through the space — a rest spent watching time pass"
-          }
-         ],
          "media": [
           {
            "href": "https://drive.google.com/file/d/1iiasE8xE5KXwK0YS4Uq1_hw7qz22v74-/view",
@@ -3351,6 +4035,12 @@
             "en": "Mid-term deck"
            },
            "type": "PPTX"
+          }
+         ],
+         "body": [
+          {
+           "ko": "4면 투사 공간. 빈백에 머무는 시간이 길어질수록 작은 변화가 공간 전체로 번지는, 흘러가는 순간을 바라보는 휴식의 시간",
+           "en": "A four-wall projection room: the longer you stay in the beanbag, the further a small change spreads through the space — a rest spent watching time pass"
           }
          ]
         }
@@ -3373,12 +4063,6 @@
           "ko": "김영서",
           "en": "김영서 — Kim Youngseo"
          },
-         "body": [
-          {
-           "ko": "날씨와 그날의 옷차림을 잇는 시간 개념 프로토타입",
-           "en": "A time-concept prototype linking the day’s weather to what to wear"
-          }
-         ],
          "media": [
           {
            "href": "https://drive.google.com/file/d/1hwluJEs8W85paf1uIuKDiRXX2g-YhC4X/view",
@@ -3409,6 +4093,12 @@
             "en": "All files"
            }
           }
+         ],
+         "body": [
+          {
+           "ko": "날씨와 그날의 옷차림을 잇는 시간 개념 프로토타입",
+           "en": "A time-concept prototype linking the day’s weather to what to wear"
+          }
          ]
         },
         {
@@ -3421,12 +4111,6 @@
           "ko": "김재권 · 박호윤",
           "en": "김재권 · 박호윤 — Kim Jaekwon, Park Hoyoon"
          },
-         "body": [
-          {
-           "ko": "리빙 디자인 CMF 개발 초기의 이미지 리서치를 텍스트 검색 대신 색 · 소재 · 마감 기준으로 정리하는 도구",
-           "en": "A tool that sorts early-stage living-design CMF research by colour, material and finish instead of by text search"
-          }
-         ],
          "media": [
           {
            "href": "https://drive.google.com/file/d/1GwKx5ifjDG6LrksyqzrHu5EkIgZ0oMf0/view",
@@ -3457,6 +4141,12 @@
             "en": "Project — Park Hoyoon"
            }
           }
+         ],
+         "body": [
+          {
+           "ko": "리빙 디자인 CMF 개발 초기의 이미지 리서치를 텍스트 검색 대신 색 · 소재 · 마감 기준으로 정리하는 도구",
+           "en": "A tool that sorts early-stage living-design CMF research by colour, material and finish instead of by text search"
+          }
          ]
         },
         {
@@ -3469,12 +4159,6 @@
           "ko": "윤서영 · 박민준 · 왕심염",
           "en": "윤서영 · 박민준 · 왕심염 — Yoon Seoyoung, Park Minjun, Wang Xinyan"
          },
-         "body": [
-          {
-           "ko": "남은 시간 · 남은 하루 · 남은 한 해를 한눈에 보여 주는 개인용 카운트다운",
-           "en": "A personal countdown that shows the time left in the hour, the day and the year at a glance"
-          }
-         ],
          "media": [
           {
            "href": "https://drive.google.com/file/d/14OdhHtgVXlCgvL5ZhT4ZI8As2Zo7kaP4/view",
@@ -3486,6 +4170,12 @@
             "en": "Mini-project deck"
            },
            "type": "PDF"
+          }
+         ],
+         "body": [
+          {
+           "ko": "남은 시간 · 남은 하루 · 남은 한 해를 한눈에 보여 주는 개인용 카운트다운",
+           "en": "A personal countdown that shows the time left in the hour, the day and the year at a glance"
           }
          ]
         },
@@ -3499,12 +4189,6 @@
           "ko": "윤이나 · 전유진 · 장화경",
           "en": "윤이나 · 전유진 · 장화경 — Yoon Ina, Jeon Yujin, Jang Hwakyung"
          },
-         "body": [
-          {
-           "ko": "하루를 웹툰 컷으로 남기는 DayToon에서 출발해, 중간 과제의 모래 장치로 이어진 습작",
-           "en": "Studies that began with DayToon — a day kept as webtoon panels — and led into the midterm’s sand device"
-          }
-         ],
          "media": [
           {
            "href": "https://drive.google.com/file/d/1iRYOoZlqxtVdQwjppjGWI8DY90VXVmo9/view",
@@ -3535,6 +4219,12 @@
             "en": "All files"
            }
           }
+         ],
+         "body": [
+          {
+           "ko": "하루를 웹툰 컷으로 남기는 DayToon에서 출발해, 중간 과제의 모래 장치로 이어진 습작",
+           "en": "Studies that began with DayToon — a day kept as webtoon panels — and led into the midterm’s sand device"
+          }
          ]
         },
         {
@@ -3547,10 +4237,10 @@
           "ko": "주커이 · 김동희",
           "en": "주커이 · 김동희 — Zhu Keyi, Kim Donghee"
          },
-         "body": [
+         "notes": [
           {
-           "ko": "Perceived Time Lab과 Conical Calendar — 체감 시간과 달력을 다시 그리는 두 개의 웹 프로토타입",
-           "en": "Perceived Time Lab and Conical Calendar — two web prototypes that redraw felt time and the calendar"
+           "ko": "→ 김동희의 원뿔형 달력은 기말 「CITYSCAPE — 원뿔형 날들」로 발전",
+           "en": "→ Kim Donghee’s Conical Calendar grew into the final “CITYSCAPE — Conical Days”"
           }
          ],
          "media": [
@@ -3583,6 +4273,12 @@
             "en": "All files"
            }
           }
+         ],
+         "body": [
+          {
+           "ko": "Perceived Time Lab과 Conical Calendar — 체감 시간과 달력을 다시 그리는 두 개의 웹 프로토타입",
+           "en": "Perceived Time Lab and Conical Calendar — two web prototypes that redraw felt time and the calendar"
+          }
          ]
         },
         {
@@ -3595,12 +4291,6 @@
           "ko": "최준원",
           "en": "최준원 — Choi Junwon"
          },
-         "body": [
-          {
-           "ko": "“시간”을 주제로 한 개인 발표와 GitHub 웹사이트",
-           "en": "A solo presentation on time, published as a GitHub website"
-          }
-         ],
          "media": [
           {
            "href": "https://drive.google.com/file/d/1V6wNz6P4WZnPxuaJuyECcRqa6TREou8w/view",
@@ -3623,6 +4313,12 @@
             "en": "Website link"
            }
           }
+         ],
+         "body": [
+          {
+           "ko": "“시간”을 주제로 한 개인 발표와 GitHub 웹사이트",
+           "en": "A solo presentation on time, published as a GitHub website"
+          }
          ]
         },
         {
@@ -3635,12 +4331,6 @@
           "ko": "한민택 · 홍준서",
           "en": "한민택 · 홍준서 — Han Mintaek, Hong Junseo"
          },
-         "body": [
-          {
-           "ko": "사람마다 다른 ‘1초’를 버튼 박자로 기록하고, 서로의 리듬을 들으며 공동의 박자를 만드는 참여형 작품",
-           "en": "Each visitor taps out what one second feels like; listening to each other’s rhythm, they arrive at a shared beat"
-          }
-         ],
          "media": [
           {
            "href": "https://drive.google.com/file/d/1avQmihCy8QigVMrKZ0SnZlUp8vAoEjOo/view",
@@ -3663,6 +4353,12 @@
             "en": "Source deck"
            }
           }
+         ],
+         "body": [
+          {
+           "ko": "사람마다 다른 ‘1초’를 버튼 박자로 기록하고, 서로의 리듬을 들으며 공동의 박자를 만드는 참여형 작품",
+           "en": "Each visitor taps out what one second feels like; listening to each other’s rhythm, they arrive at a shared beat"
+          }
          ]
         }
        ]
@@ -3675,15 +4371,8 @@
       "ko": "AI 기반 영상 제작 워크숍",
       "en": "AI Video Production Workshop"
      },
-     "count": "NOW",
+     "count": "11",
      "blocks": [
-      {
-       "k": "live",
-       "text": {
-        "ko": "진행 중인 수업",
-        "en": "Course in progress"
-       }
-      },
       {
        "k": "title",
        "text": {
@@ -3708,8 +4397,8 @@
       {
        "k": "p",
        "text": {
-        "ko": "\u0001현재 진행 중인 수업으로, 중간발표(10.19)까지의 기록입니다.\u0002",
-        "en": "\u0001The course is still running; this is the record up to the midterm review (19 Oct).\u0002"
+        "ko": "학기 후반부에는 Unreal Engine의 공간 · 조명 · Sequencer를 익혀, AI 생성 영상과 실시간 엔진을 한 작품으로 묶는 \u0001AI × Unreal 결합 작품\u0002을 기말 과제로 했습니다. 11월 16일 기말 사전 발표를 거쳐 12월 7일과 14일 기말발표에서 9개 팀과 개인 2명이 11점을 선보였고, 버려진 장난감을 조립하는 유아용 음악 게임, 2036년의 ‘인간 인증’ 검사소, 관객의 얼굴을 학습해 평균이 되어 가는 거인, 홀로그램 박스 속 손 곁에서 잠드는 화면 속 고양이처럼 \u0001관객이 직접 조작하고 참여하는 게임 · 설치 · 웹 작품\u0002이 중심이 되었습니다. 11월에는 대부분의 팀이 작품을 3×3m 전시 부스 설치안으로 다시 써서 \u0001크리에이티브 브릿지 페스티벌(Creative Bridge Festival)\u0002 공모(마감 11.23)에 지원했고, 19명이 Twinmotion 개인 과제를 제출했습니다.",
+        "en": "In the second half students learned Unreal Engine space, lighting and Sequencer, and the final brief was \u0001an AI × Unreal combined work\u0002 that binds generated video and a real-time engine into one piece. After a pre-final review on 16 November, nine teams and two solo students showed eleven works at the final reviews on 7 and 14 December — a touch-screen music game built from thrown-away toys, a 2036 examination centre that certifies you as human, a giant that learns visitors’ faces until it wears their average, a screen-dwelling cat that falls asleep beside your hand in a hologram box — and the weight shifted to \u0001games, installations and web pieces the audience operates and steps into\u0002. In November most teams also rewrote their work as a 3 × 3 m exhibition booth for the \u0001Creative Bridge Festival\u0002 open call (deadline 23 Nov), and nineteen students handed in an individual Twinmotion exercise."
        }
       },
       {
@@ -3747,13 +4436,1141 @@
         },
         {
          "label": {
+          "ko": "기말 사전 발표",
+          "en": "Pre-final review"
+         },
+         "value": {
+          "ko": "2026.11.16",
+          "en": "16 Nov 2026"
+         }
+        },
+        {
+         "label": {
+          "ko": "기말발표",
+          "en": "Final review"
+         },
+         "value": {
+          "ko": "2026.12.7 · 12.14 · 9개 팀 + 개인 2명 · 11점",
+          "en": "7 & 14 Dec 2026 · 9 teams + 2 solo · 11 works"
+         }
+        },
+        {
+         "label": {
+          "ko": "페스티벌 지원",
+          "en": "Festival applications"
+         },
+         "value": {
+          "ko": "크리에이티브 브릿지 페스티벌 · 10건",
+          "en": "Creative Bridge Festival · 10"
+         }
+        },
+        {
+         "label": {
+          "ko": "개인 과제",
+          "en": "Individual exercise"
+         },
+         "value": {
+          "ko": "Twinmotion · 19명",
+          "en": "Twinmotion · 19 students"
+         }
+        },
+        {
+         "label": {
           "ko": "주요 도구",
           "en": "Tools seen"
          },
          "value": {
-          "ko": "Claude · Higgsfield · GitHub Pages · Unreal Engine · MadMapper",
-          "en": "Claude · Higgsfield · GitHub Pages · Unreal Engine · MadMapper"
+          "ko": "Claude · Higgsfield · Unreal Engine · Twinmotion · GitHub Pages · Arduino · MadMapper",
+          "en": "Claude · Higgsfield · Unreal Engine · Twinmotion · GitHub Pages · Arduino · MadMapper"
          }
+        }
+       ]
+      },
+      {
+       "k": "works",
+       "heading": {
+        "ko": "기말발표 · AI × Unreal 결합 작품 · 2026.12.07 · 12.14",
+        "en": "Final — AI × Unreal Virtual Production · 7 & 14 Dec 2026"
+       },
+       "note": [
+        {
+         "ko": "카드마다 11월 16일 기말 사전 발표 자료와, 작품을 3×3m 전시 부스 설치안으로 다시 쓴 크리에이티브 브릿지 페스티벌 지원서를 함께 붙였습니다.",
+         "en": "Each card also carries the pre-final deck from 16 November and, where there is one, the Creative Bridge Festival application in which the work was rewritten as a 3 × 3 m exhibition booth."
+        }
+       ],
+       "items": [
+        {
+         "tag": "Final · 01",
+         "title": {
+          "ko": "인간인증시스템",
+          "en": "Human Verification System"
+         },
+         "people": {
+          "ko": "홍준서 · 정희성 · 유주영",
+          "en": "홍준서 · 정희성 · 유주영 — Hong Junseo, Jung Heeseong, Yoo Jooyoung"
+         },
+         "notes": [
+          {
+           "ko": "← 중간발표 「Generated World」 팀 · 기말 사전 발표에서는 실제 인터뷰와 AI로 얼굴 · 목소리를 바꾼 인터뷰를 교차시키는 설치 「Human Interview」였다",
+           "en": "← the midterm “Generated World” team; at the pre-final it was “Human Interview”, an installation cutting between real interviews and versions with AI-swapped faces and voices"
+          },
+          {
+           "ko": "→ \u0003teaching-skku.html#cbf\u0004\u0001제7회 크리에이티브 브릿지 페스티벌\u0002 선정 · 전시\u0005 · \u0001대상\u0002 (「인간 인증」)",
+           "en": "→ selected for and shown at the \u0003teaching-skku.html#cbf\u0004\u00017th Creative Bridge Festival\u0002\u0005, \u0001Grand Prize\u0002 as “Human Verification”"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://drive.google.com/file/d/1xFypDl2zZWv63Ycnp8Sp9fRPbPvrLvbW/view",
+           "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/skku-av-fin-01-1.jpg",
+           "alt": "Final deck",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말발표 자료",
+            "en": "Final deck"
+           },
+           "type": "PDF"
+          },
+          {
+           "href": "https://youtu.be/PeTWapef6mg",
+           "kind": "blank",
+           "label": {
+            "ko": "발표 영상",
+            "en": "Presentation video"
+           },
+           "type": "YouTube"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://drive.google.com/file/d/1ls-ws-vlZT92m-U6nIO_zErP2ja3mG0Q/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말 사전 발표 — Human Interview",
+            "en": "Pre-final deck — Human Interview"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1nSWyp0Y6zEbQuIzfvrv8eB7-xbmh5iZO/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "크리에이티브 브릿지 페스티벌 지원서",
+            "en": "Creative Bridge Festival application"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "기업 채용에 ‘인간 인증서’가 필요해진 2036년의 특별검사소. 관객은 안대를 쓰고 검사실로 옮겨져 행동 검사, 화면 속 진짜 인간 가려내기, 심사관 면접을 거쳐 판정을 받는다",
+           "en": "It is 2036 and employers demand a certificate of being human. At this special examination centre visitors are led blindfolded to a test room, take behaviour tests, pick out the real person among on-screen samples and sit an examiner’s interview before the verdict"
+          }
+         ]
+        },
+        {
+         "tag": "Final · 03",
+         "title": {
+          "ko": "Toy-Box Band",
+          "en": "Toy-Box Band"
+         },
+         "people": {
+          "ko": "이조안 · 서은진 · 김예림 · 박진혁",
+          "en": "이조안 · 서은진 · 김예림 · 박진혁 — Lee Joan, Seo Eunjin, Kim Yerim, Park Jinhyuk"
+         },
+         "notes": [
+          {
+           "ko": "← 중간발표 「동심의 세계」 팀에 11조의 박진혁이 합류",
+           "en": "← the midterm “The World of Childhood” team, joined by Park Jinhyuk from Team 11"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://youtu.be/95b8NXoE3mg",
+           "img": "assets/img/teaching/archive/skku-av-fin-03-1.jpg",
+           "alt": "Demo video",
+           "label": {
+            "ko": "시연 영상",
+            "en": "Demo video"
+           },
+           "type": "YouTube"
+          },
+          {
+           "href": "https://drive.google.com/file/d/13FxV-1pyq7ZqqQ0yb94Ab2rhw4al4m1h/view",
+           "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/skku-av-fin-03-2.jpg",
+           "alt": "Final deck",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말발표 자료",
+            "en": "Final deck"
+           },
+           "type": "PDF"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://youtu.be/YAd_jF19jnY",
+           "kind": "yt",
+           "label": {
+            "ko": "발표 영상",
+            "en": "Presentation video"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1tVe8lkAJqQBHp6SpUXAkz0WwaeQ4CWvI/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말 사전 발표",
+            "en": "Pre-final deck"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1UX2XM3nzCA-UT3GWxf4u69zMcQadxTc5/view",
+           "kind": "img",
+           "label": {
+            "ko": "기말 사전 발표 영상",
+            "en": "Pre-final video"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/17-nXUv--loEo1def3R0i38k0FacflgCv/view",
+           "kind": "doc",
+           "label": {
+            "ko": "크리에이티브 브릿지 페스티벌 지원서",
+            "en": "Creative Bridge Festival application"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "버려진 장난감들의 브레멘 음악대. 아이가 몸통(악기) · 팔(장르) · 다리(박자)로 64가지 연주자 중 하나를 조립해 무대 다섯 칸에 올리면, 어떤 조합이든 화음이 맞는 합주가 된다 — 유아용 터치 음악 게임",
+           "en": "A Bremen Town Musicians of thrown-away toys: a child builds one of 64 players from a body (instrument), arms (genre) and legs (beat), sets them on five stage slots, and whatever the mix the band plays in harmony — a touch-screen music game for young children"
+          }
+         ]
+        },
+        {
+         "tag": "Final · 04",
+         "title": {
+          "ko": "Take the Wheel",
+          "en": "Take the Wheel"
+         },
+         "people": {
+          "ko": "여율하 · 이서중 · 김현우",
+          "en": "여율하 · 이서중 · 김현우 — Yeo Yulha, Lee Seojung, Kim Hyunwoo"
+         },
+         "notes": [
+          {
+           "ko": "← 중간발표 「Take the Wheel」에서 발전 · 사전 발표에서는 3×3m 암막 부스의 VR 설치로 구상했다",
+           "en": "← developed from the midterm “Take the Wheel”; the pre-final pictured it as a VR piece in a 3 × 3 m blackout booth"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://drive.google.com/file/d/18wyxybyIoLdfMtDduG8u7SRH5fL5IYT_/view",
+           "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/skku-av-fin-04-1.jpg",
+           "alt": "Final deck",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말발표 자료",
+            "en": "Final deck"
+           },
+           "type": "PDF"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://drive.google.com/file/d/1x3mq7_1e6p_SGa5gQypUkYlH6lBDkbGf/view",
+           "kind": "file",
+           "label": {
+            "ko": "시연 파일 (ZIP)",
+            "en": "Demo build (ZIP)"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1GmEH3Vl2rXRyMoxphdLHzLYuVxPMn51e/view",
+           "kind": "ppt",
+           "label": {
+            "ko": "기말 사전 발표",
+            "en": "Pre-final deck"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1BC-Gf-eFgEXSV2FyZagjLJx7_MChsEh3/view",
+           "kind": "img",
+           "label": {
+            "ko": "사전 발표 공간 시연 영상",
+            "en": "Pre-final booth walkthrough"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1mz3J_RXzwA6-cjY1BgKjEtaIsBt4RPKo/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "크리에이티브 브릿지 페스티벌 지원서",
+            "en": "Creative Bridge Festival application"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "조수석에서 익명의 운전자에게 위로받은 주인공이 운전대를 잡고 다른 이를 위로하는 3막 여정. 2D 픽셀 게임을 1인칭 3D 택시 안으로 옮겨, 휴대폰을 돌려 시선을 옮기고 목소리로 AI 운전자와 대화한다",
+           "en": "A three-act journey: comforted in the passenger seat by an anonymous driver, the hero takes the wheel to comfort someone else. The 2D pixel game moved into a first-person 3D taxi — you look around by turning your phone and talk to the AI driver out loud"
+          }
+         ]
+        },
+        {
+         "tag": "Final · 05",
+         "title": {
+          "ko": "5min more — 5분만 더",
+          "en": "5min more"
+         },
+         "people": {
+          "ko": "정지원 · 서지오 · 최아원",
+          "en": "정지원 · 서지오 · 최아원 — Jung Jiwon, Seo Jio, Choi Ahwon"
+         },
+         "notes": [
+          {
+           "ko": "← 중간발표 「비가 그치기 전까지」 팀 · 사전 발표의 설치안 「HOME SWEET HOME」(지하철을 지나 아늑한 집에 들어가 머문 시간을 돌려받는 방)을 게임으로 옮겼다",
+           "en": "← the midterm “Until the Rain Stops” team; the pre-final installation “Home Sweet Home” — pass through a subway into a cosy room and see how long you stayed — became a game"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://youtu.be/cCrcDXkhR6A",
+           "img": "assets/img/teaching/archive/skku-av-fin-05-1.jpg",
+           "alt": "Demo video",
+           "label": {
+            "ko": "시연 영상",
+            "en": "Demo video"
+           },
+           "type": "YouTube"
+          },
+          {
+           "href": "https://drive.google.com/file/d/1ITKQAu_jG7t7zw82kFB5FpmxSknRIInZ/view",
+           "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/skku-av-fin-05-2.jpg",
+           "alt": "Final deck",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말발표 자료",
+            "en": "Final deck"
+           },
+           "type": "PDF"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://youtu.be/mkBrWjZ-Bpg",
+           "kind": "yt",
+           "label": {
+            "ko": "발표 영상",
+            "en": "Presentation video"
+           }
+          },
+          {
+           "href": "https://aiclaudehiggsfield3-dot.github.io/5min-more/",
+           "kind": "web",
+           "label": {
+            "ko": "게임 플레이",
+            "en": "Play the game"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1nD4QC5DdjeGM1w9EeNMMPt7x1qP_k-JV/view",
+           "kind": "ppt",
+           "label": {
+            "ko": "기말 사전 발표 — HOME SWEET HOME",
+            "en": "Pre-final deck — Home Sweet Home"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1GwjCQQ29fPaBHyHyY3xATEiOkHZXfmV0/view",
+           "kind": "doc",
+           "label": {
+            "ko": "크리에이티브 브릿지 페스티벌 지원서",
+            "en": "Creative Bridge Festival application"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "집에 머물까, 밖에 나갈까? 스무 살 고시원에서 시작해 하루에 두 살씩 먹으며 쉼과 일의 비율을 정하고, 여든 살에 ‘인생 결산’을 받는 픽셀아트 인생 시뮬레이션. 미니게임 9종, 브라우저에서 바로 플레이",
+           "en": "Stay in or go out? A pixel-art life sim that starts at twenty in a tiny goshiwon room, ages you two years a day as you balance rest and work, and settles your life at eighty — nine mini-games, playable in the browser"
+          }
+         ]
+        },
+        {
+         "tag": "Final · 06",
+         "title": {
+          "ko": "LOVE ME OR LEAVE ME",
+          "en": "LOVE ME OR LEAVE ME"
+         },
+         "people": {
+          "ko": "김태희 · 박성준 · 유현지 · 유혜인",
+          "en": "김태희 · 박성준 · 유현지 · 유혜인 — Kim Taehee, Park Seongjun, Yoo Hyunji, Yoo Hyein"
+         },
+         "notes": [
+          {
+           "ko": "← 중간발표 「여러분을 초대합니다」 팀 · 같은 세계관이 AI 영상 → 관객을 의자에 느슨하게 묶는 언리얼 전시안(사전 발표) → 채팅 앱으로 옮겨 갔다",
+           "en": "← the midterm “You Are Invited” team; the same world moved from AI film to an Unreal installation that loosely ties the visitor to a chair (pre-final) to a chat app"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://drive.google.com/file/d/18KJXXMZy9Cj-5SFuflTC8so-1DHQWmsJ/view",
+           "img": "assets/img/teaching/archive/skku-av-fin-06-1.jpg",
+           "alt": "Demo video",
+           "label": {
+            "ko": "시연 영상",
+            "en": "Demo video"
+           },
+           "type": "Video"
+          },
+          {
+           "href": "https://drive.google.com/file/d/16A_TAyJO8uzqhzpieQggRuEN7FaxeEgY/view",
+           "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/skku-av-fin-06-2.jpg",
+           "alt": "Final deck",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말발표 자료",
+            "en": "Final deck"
+           },
+           "type": "PDF"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://drive.google.com/file/d/1KjcAejseSfGfa7WAz_qhCU1QuV27Qhdh/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말 사전 발표",
+            "en": "Pre-final deck"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1BFWhiqS8K6-47v5AmqpuqDsKlttdqmdy/view",
+           "kind": "img",
+           "label": {
+            "ko": "사전 발표 전시 예시 영상",
+            "en": "Pre-final exhibition mock-up"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/15NFIa5oCmZebntoqj_Wf0-81nF9lPMUD/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "크리에이티브 브릿지 페스티벌 지원서",
+            "en": "Creative Bridge Festival application"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "사랑받을 수 없다고 믿는 인형 소녀와 채팅창으로만 대화하는 앱. Claude가 말뜻을 먼저 읽고 답하며 집착은 4단계로 깊어지고, 12–15턴 뒤 “사랑해줄 거야? 아니면 떠날 거야?”에 따라 두 엔딩이 갈린다",
+           "en": "A chat app in which you talk, by text alone, with a doll-girl who cannot believe she is lovable. Claude reads what you mean before she answers, her obsession deepens in four stages, and after 12–15 turns one question — “Will you love me, or will you leave?” — splits two endings"
+          }
+         ]
+        },
+        {
+         "tag": "Final · 07",
+         "title": {
+          "ko": "잔상",
+          "en": "Afterimage"
+         },
+         "people": {
+          "ko": "조단비 · 우민선 · 팜뚜안끼엣",
+          "en": "조단비 · 우민선 · 팜뚜안끼엣 — Cho Danbi, Woo Minseon, Pham Tuan Kiet"
+         },
+         "notes": [
+          {
+           "ko": "← 중간발표 「Lost and (Found)」 팀 · 기말은 네 명 중 세 명이 함께했다",
+           "en": "← the midterm “Lost and (Found)” team; three of its four members made the final"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://youtu.be/IHn0mOSYV18",
+           "img": "assets/img/teaching/archive/skku-av-fin-07-1.jpg",
+           "alt": "Demo video",
+           "label": {
+            "ko": "시연 영상",
+            "en": "Demo video"
+           },
+           "type": "YouTube"
+          },
+          {
+           "href": "https://drive.google.com/file/d/1JpFn1wkZ6HY1HTS3gik7BhwWSDdZFYj-/view",
+           "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/skku-av-fin-07-2.jpg",
+           "alt": "Final deck",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말발표 자료",
+            "en": "Final deck"
+           },
+           "type": "PDF"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://youtu.be/AS16llaciyk",
+           "kind": "yt",
+           "label": {
+            "ko": "발표 영상",
+            "en": "Presentation video"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1e9tTO4KtBu5KQfVNvtzY3nXBRsz4KnP1/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말 사전 발표",
+            "en": "Pre-final deck"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1hQFCmZmFRkflmHHoBeoZSear-_PeqbOK/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "크리에이티브 브릿지 페스티벌 지원서",
+            "en": "Creative Bridge Festival application"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "5초 동안 본 얼굴을 기억나는 대로 글로 적으면 Claude가 부위별 점수로 읽어 105장의 부위 이미지로 몽타주를 합성하고, 그 얼굴을 다음 관객에게 넘긴다 — 기억과 말을 거치며 얼굴이 변해 가는 연쇄",
+           "en": "Look at a face for five seconds and describe it from memory; Claude scores the words feature by feature, composites a montage from 105 part images and hands that face to the next visitor — a chain in which a face drifts through memory and language"
+          }
+         ]
+        },
+        {
+         "tag": "Final · 08",
+         "title": {
+          "ko": "드림 딜리버리",
+          "en": "Dream Delivery"
+         },
+         "people": {
+          "ko": "강민주 · 변지민 · 이혜령 · 황정걸",
+          "en": "강민주 · 변지민 · 이혜령 · 황정걸 — Kang Minju, Byun Jimin, Lee Hyeryung, Hwang Jeonggeol"
+         },
+         "notes": [
+          {
+           "ko": "← 중간발표 「드림 딜리버리」를 Unreal 게임으로 확장 · 사전 발표 제목은 「Dreams Come True」, 페스티벌 지원 제목은 「DEAR DREAMER」",
+           "en": "← the midterm “Dream Delivery” grown into an Unreal game; titled “Dreams Come True” at the pre-final and “DEAR DREAMER” in the festival application"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://youtu.be/1PwnPDmtXhg",
+           "img": "assets/img/teaching/archive/skku-av-fin-08-1.jpg",
+           "alt": "Demo video",
+           "label": {
+            "ko": "시연 영상",
+            "en": "Demo video"
+           },
+           "type": "YouTube"
+          },
+          {
+           "href": "https://drive.google.com/file/d/118i7PElszDF5tf1USRZZY10Rg1lVjUy7/view",
+           "kind": "blank",
+           "label": {
+            "ko": "기말발표 자료",
+            "en": "Final deck"
+           },
+           "type": "File"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://youtu.be/tcUbDrCAJBk",
+           "kind": "yt",
+           "label": {
+            "ko": "발표 영상",
+            "en": "Presentation video"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1GqFmVF99Ijb_Xif4BAk0j_7eTeSSlQf9/view",
+           "kind": "file",
+           "label": {
+            "ko": "기말 사전 발표 — Dreams Come True",
+            "en": "Pre-final deck — Dreams Come True"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1AxQoZGVMjHob-zGLAkA8_KRVxzE4ht7j/view",
+           "kind": "img",
+           "label": {
+            "ko": "사전 발표 티저 영상",
+            "en": "Pre-final teaser"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1iigOD4d7kIXhOG0HKJyZwCnWT3cZAAor/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "크리에이티브 브릿지 페스티벌 지원서 — DEAR DREAMER",
+            "en": "Creative Bridge Festival application — DEAR DREAMER"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "관객이 배달부가 되어 드림코어 풍 마을에서 기묘한 집의 입구를 찾아 들어가고, 잠든 사람의 머리맡에 선물 상자를 놓으면 그 사람의 꿈이 영상으로 펼쳐지는 Unreal 게임 — 꿈 장면은 Higgsfield로 생성",
+           "en": "An Unreal game in which you play a courier in a dreamcore town: find the hidden way into strange houses, set a gift box by a sleeper’s pillow, and it opens into that person’s dream on video — the dreams generated with Higgsfield"
+          }
+         ]
+        },
+        {
+         "tag": "Final · 09",
+         "title": {
+          "ko": "귤이 — 그림자가 없는 고양이",
+          "en": "Gyuri — The Cat Without a Shadow"
+         },
+         "people": {
+          "ko": "김이진 · 오현수 · 이화잉 · 장건",
+          "en": "김이진 · 오현수 · 이화잉 · 장건 — Kim Yijin, Oh Hyunsu, Li Huaying, Zhang Jian"
+         },
+         "notes": [
+          {
+           "ko": "← 중간발표 「귤이 — 화면 위에서, 늘 곁에」에서 발전",
+           "en": "← developed from the midterm “Gyuri — On Screen, Always Near”"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://drive.google.com/file/d/1SHnF4BclZVRi1I7rU6civvpoTd2Lwmr5/view",
+           "img": "assets/img/teaching/archive/skku-av-fin-09-1.jpg",
+           "alt": "Gameplay recording",
+           "label": {
+            "ko": "게임 플레이 녹화",
+            "en": "Gameplay recording"
+           },
+           "type": "Video"
+          },
+          {
+           "href": "https://drive.google.com/file/d/1CKpilnFxr6IC6cgr583EbRFeqLpEWRR5/view",
+           "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/skku-av-fin-09-2.jpg",
+           "alt": "Final deck",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말발표 자료",
+            "en": "Final deck"
+           },
+           "type": "PPTX"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://drive.google.com/file/d/1NWCPxq2HFX4CForviZmOe-gbhopbtsME/view",
+           "kind": "img",
+           "label": {
+            "ko": "발표 녹화",
+            "en": "Presentation recording"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1rW9ZDOiDxwou8jo0adqvewoDa0q_lc8w/view",
+           "kind": "img",
+           "label": {
+            "ko": "예시 영상",
+            "en": "Sample film"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/13JYfJPpdFKNYHB8pNxYLUrjC8Gr5JOHu/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말 사전 발표",
+            "en": "Pre-final deck"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1FFTNGBtn7C07TO_TRRK87G-xeLdiizcM/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "크리에이티브 브릿지 페스티벌 지원서",
+            "en": "Creative Bridge Festival application"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "재개발로 사라져 가는 동네, 화면 속 고양이 귤이가 외로운 그녀 곁에 남을 진짜 고양이를 찾아 나선다. 그녀의 세계는 AI 영상, 귤이의 세 밤은 관객이 조작하는 Unreal 게임, 끝은 홀로그램 박스 속 관객의 손 곁에서 잠드는 귤이",
+           "en": "In a neighbourhood vanishing to redevelopment, Gyuri — a cat who lives on a computer screen — sets out to find a real cat to stay with a lonely woman. Her world is AI video, Gyuri’s three nights are an Unreal game you play, and it ends with Gyuri asleep beside your hand inside a hologram box"
+          }
+         ]
+        },
+        {
+         "tag": "Final · 10",
+         "title": {
+          "ko": "SMILE, YOU ARE THE DATASET",
+          "en": "SMILE, YOU ARE THE DATASET"
+         },
+         "people": {
+          "ko": "이유민 · 이청하 · 최도준",
+          "en": "이유민 · 이청하 · 최도준 — Lee Yumin, Lee Chungha, Choi Dojun"
+         },
+         "notes": [
+          {
+           "ko": "← 중간발표 「A Dozen Heady Distractions」 팀 · 사전 발표 「우리를 입은 사람들」에서 발전",
+           "en": "← the midterm “A Dozen Heady Distractions” team; grew out of the pre-final “People Wearing Us”"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://youtu.be/EU5InTNiOc4",
+           "img": "assets/img/teaching/archive/skku-av-fin-10-2.jpg",
+           "alt": "Demo video — the point-cloud giant above the crowd",
+           "label": {
+            "ko": "시연 영상",
+            "en": "Demo video"
+           },
+           "type": "YouTube"
+          },
+          {
+           "href": "https://drive.google.com/file/d/1oZT5IRXh_bX31bEt2n1wxZdU_IAPRt-3/view",
+           "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/skku-av-fin-10-1.jpg",
+           "alt": "Final deck",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말발표 자료",
+            "en": "Final deck"
+           },
+           "type": "PDF"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://youtu.be/gKsAd0ELSig",
+           "kind": "yt",
+           "label": {
+            "ko": "발표 영상",
+            "en": "Presentation video"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1_oVu_WhVp46d_KiHbfpuCg-rV8O_lhjL/view",
+           "kind": "file",
+           "label": {
+            "ko": "작품 웹 파일 「BIG BROTHER IS LEARNING YOU」 (HTML)",
+            "en": "Web piece “BIG BROTHER IS LEARNING YOU” (HTML)"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1Bw16ck0riRzbiNQqHcwzuXQ4kN8ja3Ln/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말 사전 발표 — 우리를 입은 사람들",
+            "en": "Pre-final deck — People Wearing Us"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "카메라 앞에 선 관객을 반투명한 거인(생성형 AI)이 따라 하다 얼굴을 쓸어 지우고, 관객의 옷을 입힌 캐릭터를 발밑 군중에 뿌린다. 참여자가 늘수록 거인의 얼굴은 모두의 평균이 된다",
+           "en": "A translucent giant — the generative model — mimics whoever stands before the camera, wipes their face away and drops figures wearing their clothes into the crowd circling its feet; the more people take part, the more its face becomes everyone’s average."
+          }
+         ]
+        },
+        {
+         "tag": "Final · Solo",
+         "title": {
+          "ko": "실제(실재)",
+          "en": "The Actual (The Real)"
+         },
+         "people": {
+          "ko": "김나연",
+          "en": "김나연 — Kim Nayeon"
+         },
+         "notes": [
+          {
+           "ko": "← 중간발표 「토닥이 프로젝트」(11조)에서 개인 작업으로 · 사전 발표 「2-3」(가제)의 화면-막대 장치에 공연의 기억을 더했다",
+           "en": "← went solo after the midterm “Todak” (Team 11); added the memory of a performance to the screen-and-bars device of the pre-final “2-3”"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://youtu.be/c8oApoordKE",
+           "img": "assets/img/teaching/archive/skku-av-fin-11-1.jpg",
+           "alt": "Presentation video",
+           "label": {
+            "ko": "발표 영상",
+            "en": "Presentation video"
+           },
+           "type": "YouTube"
+          },
+          {
+           "href": "https://drive.google.com/file/d/1T4CC2UI1VRsrfDu9-y4RNuouJO3ZNqy_/view",
+           "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/skku-av-fin-11-2.jpg",
+           "alt": "Final deck",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말발표 자료",
+            "en": "Final deck"
+           },
+           "type": "PDF"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://youtu.be/RaiyB7bgIU4",
+           "kind": "yt",
+           "label": {
+            "ko": "시연 영상",
+            "en": "Demo video"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1uecErdKq6KqYZEe4eqhrxLAJjNnfmHRr/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말 사전 발표 — 2-3(가제)",
+            "en": "Pre-final deck — “2-3” (working title)"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1_ZtZcsCZAwKlrHiocYJRnAOobLCCYf4w/view",
+           "kind": "doc",
+           "label": {
+            "ko": "크리에이티브 브릿지 페스티벌 지원서",
+            "en": "Creative Bridge Festival application"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "다른 회차의 공연 영상이 노트북에서 흐르는 동안, 바퀴 로봇이 든 흰 막대 두 개가 작가가 기억하는 배우의 동선대로 움직인다. 영상과 기억 사이의 어긋남을 고치지 않고 남겨 ‘어느 쪽이 진짜인가’를 묻는다",
+           "en": "While a recording of a different night’s performance plays on a laptop, two white bars with wheeled robots inside move along the actors’ paths as the artist remembers them — the drift between video and memory is left in place, to ask which one is real"
+          }
+         ]
+        },
+        {
+         "tag": "Final · Solo",
+         "title": {
+          "ko": "아직 도착하지 않은 빛",
+          "en": "The Light That Has Not Yet Arrived"
+         },
+         "people": {
+          "ko": "박채민",
+          "en": "박채민 — Park Chaemin"
+         },
+         "notes": [
+          {
+           "ko": "← 중간발표 「토닥이 프로젝트」(11조)에서 개인 작업으로",
+           "en": "← went solo after the midterm “Todak” (Team 11)"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://youtu.be/TAk8Manre34",
+           "img": "assets/img/teaching/archive/skku-av-fin-12-1.jpg",
+           "alt": "Demo video",
+           "label": {
+            "ko": "시연 영상",
+            "en": "Demo video"
+           },
+           "type": "YouTube"
+          },
+          {
+           "href": "https://drive.google.com/file/d/1oHCWn725zM6_x3QxdQWKIbErymP4rMNw/view",
+           "img": "https://jy3266.github.io/Teaching_Portfolio/assets/img/skku-av-fin-12-2.jpg",
+           "alt": "Final deck",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말발표 자료",
+            "en": "Final deck"
+           },
+           "type": "PDF"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://youtu.be/pnVK2F1RuMo",
+           "kind": "yt",
+           "label": {
+            "ko": "발표 영상",
+            "en": "Presentation video"
+           }
+          },
+          {
+           "href": "https://chaec0.github.io/light/",
+           "kind": "web",
+           "label": {
+            "ko": "작품 사이트",
+            "en": "Project site"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1CAoa_lv0KbhAGFJDcXqbz9PggXLCI5Sd/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말 사전 발표",
+            "en": "Pre-final deck"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1GG-TK4uHOLlLpCAfbc-n2Ktyk_eYobrF/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "크리에이티브 브릿지 페스티벌 지원서",
+            "en": "Creative Bridge Festival application"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "2분 12초 프롤로그를 함께 본 뒤, 각자 휴대폰에서 지난 성장통을 골라 별로 만들고 1년 · 5년 뒤의 나에게 편지를 부치며, 그 별자리를 큰 화면의 공동 우주에 남기는 참여형 미디어아트",
+           "en": "A participatory piece: after a 2-minute-12-second prologue watched together, each visitor turns a past growing pain into a star on their phone, posts a letter to themselves one or five years ahead, and leaves the constellation in a shared universe on the big screen"
+          }
+         ]
+        },
+        {
+         "tag": "Pre-final · Solo",
+         "title": {
+          "ko": "숨을 고르는 시간",
+          "en": "A Moment to Catch Your Breath"
+         },
+         "people": {
+          "ko": "정윤근",
+          "en": "정윤근 — Jung Yungeun"
+         },
+         "notes": [
+          {
+           "ko": "기말 사전 발표(11.16)의 기록 · ← 중간발표 「토닥이 프로젝트」(11조)에서 개인 작업으로",
+           "en": "The record of the pre-final review (16 Nov) · ← went solo after the midterm “Todak” (Team 11)"
+          }
+         ],
+         "media": [
+          {
+           "href": "https://drive.google.com/file/d/1xIH-mc6xh3-xGb38HRSKgBQGJZeGYV0L/view",
+           "img": "assets/img/teaching/archive/skku-av-fin-13-1.jpg",
+           "alt": "Unity demo",
+           "label": {
+            "ko": "Unity 시연 영상",
+            "en": "Unity demo"
+           },
+           "type": "Video"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://drive.google.com/file/d/139tASMKhOEurw9X1MBeBhdvUMUkB63S8/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "기말 사전 발표",
+            "en": "Pre-final deck"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "지친 하루 끝, 찻잔 위로 숨을 내쉬면 CO2 센서 값이 쌓여 흑백의 숲이 화면 가운데부터 수채화처럼 물들고, 계절마다 다른 동물이 나타나는 인터랙티브 미디어아트 (Arduino · Unity)",
+           "en": "Breathe out over a teacup at the end of a tiring day and a CO2 sensor builds up, washing a monochrome forest with watercolour from the centre outward, with different animals in each season (Arduino, Unity)"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "k": "text",
+       "heading": {
+        "ko": "Twinmotion 과제 · 개인 · 19명",
+        "en": "Twinmotion exercise — 19 individuals"
+       },
+       "text": [
+        {
+         "ko": "11월 중순에 제출한 Twinmotion 개인 과제입니다. 상당수가 같은 주택 · 수영장 장면을 바탕으로 시간대 · 날씨 · 인물을 바꿔 연출했습니다.",
+         "en": "Individual Twinmotion exercises handed in mid-November. Many start from the same house-and-pool scene and change the time of day, the weather and the figures."
+        }
+       ],
+       "media": [
+        {
+         "href": "https://drive.google.com/file/d/1Um79T5uEV5BelA3GS4JMP7fADlClY4ad/view",
+         "img": "assets/img/teaching/archive/skku-av-tm-01.jpg",
+         "alt": "Twinmotion video",
+         "label": {
+          "ko": "강민주",
+          "en": "강민주 — Kang Minju"
+         },
+         "type": "TM · 01 · Video"
+        },
+        {
+         "href": "https://drive.google.com/file/d/1yeUdFY8hOK7ct2aP4irYtO8qTsRvNHNm/view",
+         "img": "assets/img/teaching/archive/skku-av-tm-02.jpg",
+         "alt": "Twinmotion render",
+         "label": {
+          "ko": "김나연",
+          "en": "김나연 — Kim Nayeon"
+         },
+         "type": "TM · 02 · Image"
+        },
+        {
+         "href": "https://drive.google.com/file/d/1bvpfJ0pfcg30wOAOzmzGm4M5dOyGKdNl/view",
+         "img": "assets/img/teaching/archive/skku-av-tm-03.jpg",
+         "alt": "Twinmotion render",
+         "label": {
+          "ko": "김예림",
+          "en": "김예림 — Kim Yerim"
+         },
+         "type": "TM · 03 · Image"
+        },
+        {
+         "href": "https://drive.google.com/file/d/1LBWGoLiv_iBJ2PNoU70zyhvWtTOgZSno/view",
+         "img": "assets/img/teaching/archive/skku-av-tm-04.jpg",
+         "alt": "Twinmotion video",
+         "label": {
+          "ko": "김이진",
+          "en": "김이진 — Kim Yijin"
+         },
+         "type": "TM · 04 · Video"
+        },
+        {
+         "href": "https://drive.google.com/file/d/1I11xPcfiyPWdAC1mAsTgbDCv5NpmrkLz/view",
+         "img": "assets/img/teaching/archive/skku-av-tm-05.jpg",
+         "alt": "Twinmotion video",
+         "label": {
+          "ko": "박성준",
+          "en": "박성준 — Park Seongjun"
+         },
+         "type": "TM · 05 · Video"
+        },
+        {
+         "href": "https://drive.google.com/file/d/1ZGDU2OdhX_Kc_Af0_uyHrVccEAsD4vIy/view",
+         "img": "assets/img/teaching/archive/skku-av-tm-06.jpg",
+         "alt": "Twinmotion render",
+         "label": {
+          "ko": "박진혁",
+          "en": "박진혁 — Park Jinhyuk"
+         },
+         "type": "TM · 06 · Image"
+        },
+        {
+         "href": "https://drive.google.com/file/d/1bTlYxiZisainXUSlI58vC6oNf8iAVUqi/view",
+         "img": "assets/img/teaching/archive/skku-av-tm-07.jpg",
+         "alt": "Twinmotion render",
+         "label": {
+          "ko": "박채민",
+          "en": "박채민 — Park Chaemin"
+         },
+         "type": "TM · 07 · Image"
+        },
+        {
+         "href": "https://drive.google.com/file/d/1R--3kaf7hsRuFg2azBOXBxw9x5aeoS4_/view",
+         "img": "assets/img/teaching/archive/skku-av-tm-08.jpg",
+         "alt": "Twinmotion video",
+         "label": {
+          "ko": "오현수",
+          "en": "오현수 — Oh Hyunsu"
+         },
+         "type": "TM · 08 · Video"
+        },
+        {
+         "href": "https://drive.google.com/file/d/1mWB8jEiJ_Hq3PVW_ij14PK3r_9b5rMlU/view",
+         "img": "assets/img/teaching/archive/skku-av-tm-09.jpg",
+         "alt": "Twinmotion video",
+         "label": {
+          "ko": "유주영",
+          "en": "유주영 — Yoo Jooyoung"
+         },
+         "type": "TM · 09 · Video"
+        },
+        {
+         "href": "https://drive.google.com/file/d/13eLAUrLGs0Gu-q-Id8HKcEG7EJw45U-8/view",
+         "img": "assets/img/teaching/archive/skku-av-tm-10.jpg",
+         "alt": "Twinmotion video",
+         "label": {
+          "ko": "이유민",
+          "en": "이유민 — Lee Yumin"
+         },
+         "type": "TM · 10 · Video"
+        },
+        {
+         "href": "https://drive.google.com/file/d/1skTKDorAEuqgFpcNTYY9NkF0tBEwNb7U/view",
+         "img": "assets/img/teaching/archive/skku-av-tm-11.jpg",
+         "alt": "Twinmotion video",
+         "label": {
+          "ko": "이혜령",
+          "en": "이혜령 — Lee Hyeryung"
+         },
+         "type": "TM · 11 · Video"
+        },
+        {
+         "href": "https://drive.google.com/file/d/1Vh-GjiJuLFQNWem4H4n7oNZVlzdN6jj6/view",
+         "img": "assets/img/teaching/archive/skku-av-tm-12.jpg",
+         "alt": "Twinmotion video",
+         "label": {
+          "ko": "이화잉",
+          "en": "이화잉 — Li Huaying"
+         },
+         "type": "TM · 12 · Video"
+        },
+        {
+         "href": "https://drive.google.com/file/d/1sC3NWoX_TapvOvjyu5E3gGyXimB0GNNY/view",
+         "img": "assets/img/teaching/archive/skku-av-tm-13.jpg",
+         "alt": "Twinmotion video",
+         "label": {
+          "ko": "정윤근",
+          "en": "정윤근 — Jung Yungeun"
+         },
+         "type": "TM · 13 · Video"
+        },
+        {
+         "href": "https://drive.google.com/file/d/1zwOErpx_VHFS7wJhHgRPpreIougcYWLz/view",
+         "img": "assets/img/teaching/archive/skku-av-tm-14.jpg",
+         "alt": "Twinmotion video",
+         "label": {
+          "ko": "정지원",
+          "en": "정지원 — Jung Jiwon"
+         },
+         "type": "TM · 14 · Video"
+        },
+        {
+         "href": "https://drive.google.com/file/d/1RcMUNMu_O42bYHwhmQVXxNjkrlhRycbN/view",
+         "img": "assets/img/teaching/archive/skku-av-tm-15.jpg",
+         "alt": "Twinmotion render",
+         "label": {
+          "ko": "조단비",
+          "en": "조단비 — Cho Danbi"
+         },
+         "type": "TM · 15 · Image"
+        },
+        {
+         "href": "https://drive.google.com/file/d/1eXrWiRcKxPFV0EuNrAPsp9nYs68ixslq/view",
+         "img": "assets/img/teaching/archive/skku-av-tm-16.jpg",
+         "alt": "Twinmotion video",
+         "label": {
+          "ko": "최도준",
+          "en": "최도준 — Choi Dojun"
+         },
+         "type": "TM · 16 · Video"
+        },
+        {
+         "href": "https://drive.google.com/file/d/199mRJVzZnAJwS1oG-dE3fj-jmpQ6uJQz/view",
+         "img": "assets/img/teaching/archive/skku-av-tm-17.jpg",
+         "alt": "Twinmotion video",
+         "label": {
+          "ko": "최아원",
+          "en": "최아원 — Choi Ahwon"
+         },
+         "type": "TM · 17 · Video"
+        },
+        {
+         "href": "https://drive.google.com/file/d/1SU6Tqf2_H6ktOqBQXvilJrBMzdTsseJu/view",
+         "img": "assets/img/teaching/archive/skku-av-tm-18.jpg",
+         "alt": "Twinmotion render",
+         "label": {
+          "ko": "팜뚜안끼엣",
+          "en": "팜뚜안끼엣 — Pham Tuan Kiet"
+         },
+         "type": "TM · 18 · Image"
+        },
+        {
+         "href": "https://drive.google.com/file/d/1UbprqAWxYH6it4v9plkyIgstYPkcn8WS/view",
+         "img": "assets/img/teaching/archive/skku-av-tm-19.jpg",
+         "alt": "Twinmotion render",
+         "label": {
+          "ko": "홍준서",
+          "en": "홍준서 — Hong Junseo"
+         },
+         "type": "TM · 19 · Image"
         }
        ]
       },
@@ -3774,10 +5591,10 @@
           "ko": "홍준서 · 정희성 · 유주영",
           "en": "홍준서 · 정희성 · 유주영 — Hong Junseo, Jung Heeseong, Yoo Jooyoung"
          },
-         "body": [
+         "notes": [
           {
-           "ko": "30일 동안 생성한 세계를 하나의 웹 아카이브로 엮은 중간 프로젝트",
-           "en": "A midterm that strings thirty days of generated worlds into one web archive"
+           "ko": "→ 기말 \u0001「인간인증시스템」\u0002으로",
+           "en": "→ final: \u0001“Human Verification System”\u0002"
           }
          ],
          "media": [
@@ -3811,6 +5628,12 @@
             "en": "Week-4 mini project"
            }
           }
+         ],
+         "body": [
+          {
+           "ko": "30일 동안 생성한 세계를 하나의 웹 아카이브로 엮은 중간 프로젝트",
+           "en": "A midterm that strings thirty days of generated worlds into one web archive"
+          }
          ]
         },
         {
@@ -3823,10 +5646,10 @@
           "ko": "이조안 · 서은진 · 김예림",
           "en": "이조안 · 서은진 · 김예림 — Lee Joan, Seo Eunjin, Kim Yerim"
          },
-         "body": [
+         "notes": [
           {
-           "ko": "“어린 시절은 왜 행복했을까?” 지친 청춘이 죽어버린 동심의 섬을 되살리는 1인칭 인터랙티브 월드와 게임플레이 트레일러. 매일 다른 그림체로 쌓은 30일의 도시 조각이 출발점",
-           "en": "“Why was childhood happy?” A first-person world in which a worn-out young adult revives an island of childhood, with a gameplay trailer — grown from thirty days of city fragments, each in a different style"
+           "ko": "→ 기말 \u0001「Toy-Box Band」\u0002 (11조의 박진혁 합류)",
+           "en": "→ final: \u0001“Toy-Box Band”\u0002 (joined by Park Jinhyuk from Team 11)"
           }
          ],
          "media": [
@@ -3869,6 +5692,12 @@
             "en": "30 Days archive"
            }
           }
+         ],
+         "body": [
+          {
+           "ko": "“어린 시절은 왜 행복했을까?” 지친 청춘이 죽어버린 동심의 섬을 되살리는 1인칭 인터랙티브 월드와 게임플레이 트레일러. 매일 다른 그림체로 쌓은 30일의 도시 조각이 출발점",
+           "en": "“Why was childhood happy?” A first-person world in which a worn-out young adult revives an island of childhood, with a gameplay trailer — grown from thirty days of city fragments, each in a different style"
+          }
          ]
         },
         {
@@ -3881,10 +5710,10 @@
           "ko": "여율하 · 이서중 · 김현우",
           "en": "여율하 · 이서중 · 김현우 — Yeo Yulha, Lee Seojung, Kim Hyunwoo"
          },
-         "body": [
+         "notes": [
           {
-           "ko": "인터랙티브 힐링 여정. Glitchhikers와 「드라이브 마이 카」를 레퍼런스로 한 3막 구조의 인터랙티브 영상. 게임 개발 · 영상 기획 · 시나리오/에셋으로 역할을 나눴다",
-           "en": "An interactive healing journey: a three-act piece referencing Glitchhikers and Drive My Car, split into game development, film direction, and script and assets"
+           "ko": "→ 기말 \u0001「Take the Wheel」\u0002 — 1인칭 3D로 다시 만듦",
+           "en": "→ final: \u0001“Take the Wheel”\u0002, rebuilt in first-person 3D"
           }
          ],
          "media": [
@@ -3916,6 +5745,20 @@
             "ko": "30 Days 아카이브",
             "en": "30 Days archive"
            }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1yBqGiURpPaCLAYvRAGDaXDL-_Tx4Ayla/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "중간발표 수정본 (11.1)",
+            "en": "Revised midterm deck (1 Nov)"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "인터랙티브 힐링 여정. Glitchhikers와 「드라이브 마이 카」를 레퍼런스로 한 3막 구조의 인터랙티브 영상. 게임 개발 · 영상 기획 · 시나리오/에셋으로 역할을 나눴다",
+           "en": "An interactive healing journey: a three-act piece referencing Glitchhikers and Drive My Car, split into game development, film direction, and script and assets"
           }
          ]
         },
@@ -3929,10 +5772,10 @@
           "ko": "정지원 · 서지오 · 최아원",
           "en": "정지원 · 서지오 · 최아원 — Jung Jiwon, Seo Jio, Choi Ahwon"
          },
-         "body": [
+         "notes": [
           {
-           "ko": "보고서 실수로 혼난 신입 사원이 낯선 할머니의 작은 우산 아래에서 다시 고개를 드는 2분 단편. 회상 구조에서 AI의 약점이 드러나자, 회상을 빼고 하루를 순서대로 따라가도록 고쳤다",
-           "en": "A two-minute short: a new hire scolded over a report looks up again under a stranger’s small umbrella. When flashbacks exposed the AI’s weak spots, the team cut them and told the day in order"
+           "ko": "→ 기말 \u0001「5min more」\u0002로",
+           "en": "→ final: \u0001“5min more”\u0002"
           }
          ],
          "media": [
@@ -3974,6 +5817,12 @@
             "en": "Keyframes"
            }
           }
+         ],
+         "body": [
+          {
+           "ko": "보고서 실수로 혼난 신입 사원이 낯선 할머니의 작은 우산 아래에서 다시 고개를 드는 2분 단편. 회상 구조에서 AI의 약점이 드러나자, 회상을 빼고 하루를 순서대로 따라가도록 고쳤다",
+           "en": "A two-minute short: a new hire scolded over a report looks up again under a stranger’s small umbrella. When flashbacks exposed the AI’s weak spots, the team cut them and told the day in order"
+          }
          ]
         },
         {
@@ -3986,10 +5835,10 @@
           "ko": "김태희 · 박성준 · 유현지 · 유혜인",
           "en": "김태희 · 박성준 · 유현지 · 유혜인 — Kim Taehee, Park Seongjun, Yoo Hyunji, Yoo Hyein"
          },
-         "body": [
+         "notes": [
           {
-           "ko": "AI 영상 특유의 어색함에서 비롯되는 기괴함을 소재로 삼은 단편",
-           "en": "A short that takes the uncanny awkwardness peculiar to AI video as its material"
+           "ko": "→ 기말 \u0001「LOVE ME OR LEAVE ME」\u0002로",
+           "en": "→ final: \u0001“LOVE ME OR LEAVE ME”\u0002"
           }
          ],
          "media": [
@@ -4023,6 +5872,28 @@
             "ko": "4주차 미니 프로젝트",
             "en": "Week-4 mini project"
            }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1WXFXq14jysHgrQN4kasRSMdYoPqbMotW/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "중간발표 수정본 (11.1)",
+            "en": "Revised midterm deck (1 Nov)"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1lQxg3lcT2Kk8EcxvY4IXkwf2IXcUPENX/view",
+           "kind": "img",
+           "label": {
+            "ko": "중간 영상 최종본 (11.1)",
+            "en": "Midterm film, final cut (1 Nov)"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "AI 영상 특유의 어색함에서 비롯되는 기괴함을 소재로 삼은 단편",
+           "en": "A short that takes the uncanny awkwardness peculiar to AI video as its material"
           }
          ]
         },
@@ -4036,10 +5907,10 @@
           "ko": "오세령 · 우민선 · 조단비 · 팜뚜안끼엣",
           "en": "오세령 · 우민선 · 조단비 · 팜뚜안끼엣 — Oh Seryung, Woo Minseon, Cho Danbi, Pham Tuan Kiet"
          },
-         "body": [
+         "notes": [
           {
-           "ko": "잃어버린 수집품을 따라 잊고 지낸 꿈을 찾아가는 인터랙티브 AI 영상",
-           "en": "An interactive AI film that follows lost keepsakes back to a dream long forgotten"
+           "ko": "→ 기말 \u0001「잔상」\u0002 (조단비 · 우민선 · 팜뚜안끼엣)",
+           "en": "→ final: \u0001“Afterimage”\u0002 (Cho Danbi, Woo Minseon, Pham Tuan Kiet)"
           }
          ],
          "media": [
@@ -4072,6 +5943,12 @@
             "en": "Portfolios"
            }
           }
+         ],
+         "body": [
+          {
+           "ko": "잃어버린 수집품을 따라 잊고 지낸 꿈을 찾아가는 인터랙티브 AI 영상",
+           "en": "An interactive AI film that follows lost keepsakes back to a dream long forgotten"
+          }
          ]
         },
         {
@@ -4084,10 +5961,10 @@
           "ko": "강민주 · 변지민 · 이혜령 · 황정걸",
           "en": "강민주 · 변지민 · 이혜령 · 황정걸 — Kang Minju, Byun Jimin, Lee Hyeryung, Hwang Jeonggeol"
          },
-         "body": [
+         "notes": [
           {
-           "ko": "꿈을 배달하는 이야기의 AI 단편",
-           "en": "An AI short about delivering dreams"
+           "ko": "→ 기말 \u0001「드림 딜리버리」\u0002 Unreal 게임으로 확장",
+           "en": "→ final: \u0001“Dream Delivery”\u0002, grown into an Unreal game"
           }
          ],
          "media": [
@@ -4119,6 +5996,20 @@
             "ko": "4주차 미니 · 개인 포트폴리오",
             "en": "Week-4 mini & portfolios"
            }
+          },
+          {
+           "href": "https://drive.google.com/file/d/13UuI9cqJVWRiif6uvv2FiZRJ_M5Afq41/view",
+           "kind": "img",
+           "label": {
+            "ko": "중간 영상 수정본 (11.1)",
+            "en": "Revised midterm film (1 Nov)"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "꿈을 배달하는 이야기의 AI 단편",
+           "en": "An AI short about delivering dreams"
           }
          ]
         },
@@ -4132,10 +6023,10 @@
           "ko": "김이진 · 오현수 · 이화잉 · 장건",
           "en": "김이진 · 오현수 · 이화잉 · 장건 — Kim Yijin, Oh Hyunsu, Li Huaying, Zhang Jian"
          },
-         "body": [
+         "notes": [
           {
-           "ko": "밤샘 과제하는 주인을 쉬게 하려고 화면 속 주황색 아기 고양이가 장난을 키운다. 대사 없이 빗소리 · 타자 소리 · 골골송으로 — 다섯 장면 30컷 120초. Claude · Higgsfield · MadMapper",
-           "en": "To make its owner rest from an all-nighter, an orange kitten on the screen escalates its mischief. No dialogue — rain, typing, purring. Five scenes, 30 cuts, 120 s, made with Claude, Higgsfield and MadMapper"
+           "ko": "→ 기말 \u0001「귤이 — 그림자가 없는 고양이」\u0002로",
+           "en": "→ final: \u0001“Gyuri — The Cat Without a Shadow”\u0002"
           }
          ],
          "media": [
@@ -4178,6 +6069,12 @@
             "en": "Mini — AI desktop cat"
            }
           }
+         ],
+         "body": [
+          {
+           "ko": "밤샘 과제하는 주인을 쉬게 하려고 화면 속 주황색 아기 고양이가 장난을 키운다. 대사 없이 빗소리 · 타자 소리 · 골골송으로 — 다섯 장면 30컷 120초. Claude · Higgsfield · MadMapper",
+           "en": "To make its owner rest from an all-nighter, an orange kitten on the screen escalates its mischief. No dialogue — rain, typing, purring. Five scenes, 30 cuts, 120 s, made with Claude, Higgsfield and MadMapper"
+          }
          ]
         },
         {
@@ -4190,10 +6087,10 @@
           "ko": "이유민 · 이청하 · 최도준",
           "en": "이유민 · 이청하 · 최도준 — Lee Yumin, Lee Chungha, Choi Dojun"
          },
-         "body": [
+         "notes": [
           {
-           "ko": "잡생각과 초조함으로 하루를 망친 주인공이 자책하던 밤, ADHD의 산만함 속에 숨은 잠재력을 발견한다",
-           "en": "After a day wrecked by stray thoughts and nerves, the protagonist finds, that night, the potential hidden inside ADHD distraction"
+           "ko": "→ 기말 \u0001「SMILE, YOU ARE THE DATASET」\u0002으로",
+           "en": "→ final: \u0001“SMILE, YOU ARE THE DATASET”\u0002"
           }
          ],
          "media": [
@@ -4218,6 +6115,12 @@
            },
            "type": "PDF"
           }
+         ],
+         "body": [
+          {
+           "ko": "잡생각과 초조함으로 하루를 망친 주인공이 자책하던 밤, ADHD의 산만함 속에 숨은 잠재력을 발견한다",
+           "en": "After a day wrecked by stray thoughts and nerves, the protagonist finds, that night, the potential hidden inside ADHD distraction"
+          }
          ]
         },
         {
@@ -4230,10 +6133,10 @@
           "ko": "김나연 · 박진혁 · 박채민 · 정윤근",
           "en": "김나연 · 박진혁 · 박채민 · 정윤근 — Kim Nayeon, Park Jinhyuk, Park Chaemin, Jung Yungeun"
          },
-         "body": [
+         "notes": [
           {
-           "ko": "대학생 토끼 ‘토닥이’의 일상 속 작은 사건으로 공감과 치유를 전하는 프로젝트 — 프롬프트 제작 도구와 인터랙티브 웹 게임",
-           "en": "Small everyday incidents in the life of Todak, a rabbit at university, carrying empathy and comfort — a prompt-building tool and an interactive web game"
+           "ko": "→ 기말에서는 흩어져: 김나연 \u0001「실제(실재)」\u0002 · 박채민 \u0001「아직 도착하지 않은 빛」\u0002은 개인 작업, 박진혁은 3조 「Toy-Box Band」에 합류, 정윤근은 사전 발표 「숨을 고르는 시간」까지",
+           "en": "→ split up for the final: Kim Nayeon \u0001“The Actual (The Real)”\u0002 and Park Chaemin \u0001“The Light That Has Not Yet Arrived”\u0002 as solo works; Park Jinhyuk joined Team 3’s “Toy-Box Band”; Jung Yungeun up to the pre-final “A Moment to Catch Your Breath”"
           }
          ],
          "media": [
@@ -4265,6 +6168,20 @@
             "ko": "작업물 링크",
             "en": "Work links"
            }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1zrgYXLOiysSgPVCtSy07-NIWNtBfmIh3/view",
+           "kind": "pdf",
+           "label": {
+            "ko": "중간발표 수정본 (11.1)",
+            "en": "Revised midterm deck (1 Nov)"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "대학생 토끼 ‘토닥이’의 일상 속 작은 사건으로 공감과 치유를 전하는 프로젝트 — 프롬프트 제작 도구와 인터랙티브 웹 게임",
+           "en": "Small everyday incidents in the life of Todak, a rabbit at university, carrying empathy and comfort — a prompt-building tool and an interactive web game"
           }
          ]
         }
@@ -4287,12 +6204,6 @@
           "ko": "김나연",
           "en": "김나연 — Kim Nayeon"
          },
-         "body": [
-          {
-           "ko": "마감일을 적으면 일주일 전 → 3일 전 → 하루 전 → n시간 전에 독촉 팝업을 띄우는 앱. Claude로 PRD를 쓰고 세 단계로 나눠 실행",
-           "en": "An app that nags with pop-ups a week, three days, a day and n hours before a deadline — PRD written with Claude, built in three stages"
-          }
-         ],
          "media": [
           {
            "href": "https://drive.google.com/file/d/1O-oG5wSVCqEmiHGXlPRf9rZWlGrqpmdg/view",
@@ -4304,6 +6215,12 @@
             "en": "Mini-project deck"
            },
            "type": "PDF"
+          }
+         ],
+         "body": [
+          {
+           "ko": "마감일을 적으면 일주일 전 → 3일 전 → 하루 전 → n시간 전에 독촉 팝업을 띄우는 앱. Claude로 PRD를 쓰고 세 단계로 나눠 실행",
+           "en": "An app that nags with pop-ups a week, three days, a day and n hours before a deadline — PRD written with Claude, built in three stages"
           }
          ]
         },
@@ -4317,12 +6234,6 @@
           "ko": "이청하 · 최도준",
           "en": "이청하 · 최도준 — Lee Chungha, Choi Dojun"
          },
-         "body": [
-          {
-           "ko": "AI 영상 생성 프롬프트를 샷 단위로 정리하는 도구 — PRD 작성부터 디자인 · 기능 점검까지",
-           "en": "A tool that organises AI-video prompts shot by shot — from PRD to design and function checks"
-          }
-         ],
          "media": [
           {
            "href": "https://drive.google.com/file/d/1-cdun0yXh8dXD4jS0JJeTmR2FKewTKBx/view",
@@ -4345,7 +6256,898 @@
            },
            "type": "PDF"
           }
+         ],
+         "body": [
+          {
+           "ko": "AI 영상 생성 프롬프트를 샷 단위로 정리하는 도구 — PRD 작성부터 디자인 · 기능 점검까지",
+           "en": "A tool that organises AI-video prompts shot by shot — from PRD to design and function checks"
+          }
          ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cbf",
+     "short": {
+      "ko": "제7회 크리에이티브 브릿지 페스티벌",
+      "en": "7th Creative Bridge Festival"
+     },
+     "count": "13",
+     "blocks": [
+      {
+       "k": "poster",
+       "src": "assets/img/teaching/archive/cbf-poster.jpg",
+       "alt": "7th Creative Bridge Festival poster"
+      },
+      {
+       "k": "title",
+       "text": {
+        "ko": "제7회 크리에이티브 브릿지 페스티벌",
+        "en": "7th Creative Bridge Festival"
+       }
+      },
+      {
+       "k": "p",
+       "text": {
+        "ko": "\u0001기술과 예술을 잇고, 감각과 경험을 연결하다.\u0002",
+        "en": "\u0001Bridging technology and art, connecting sense and experience.\u0002"
+       }
+      },
+      {
+       "k": "p",
+       "text": {
+        "ko": "2026년 제7회 크리에이티브 브릿지 페스티벌(Creative Bridge Festival)은 전국 대학의 대학생과 대학원생을 대상으로 진행된 인터랙티브 아트 공모전의 선정작 전시로, 예술적 상상력과 기술적 실험을 바탕으로 새로운 창작과 소통의 가능성을 탐색한다.",
+        "en": "The 7th Creative Bridge Festival (2026) presents the works selected from an interactive art open call for undergraduate and graduate students at universities across Korea. Drawing on artistic imagination and technical experiment, it explores new possibilities for making and communicating."
+       }
+      },
+      {
+       "k": "p",
+       "text": {
+        "ko": "이번 전시에서는 다양한 학과와 전공의 학생들이 각자의 전문성과 창의적 시각을 바탕으로 제작한 \u000113개의 선정작\u0002을 선보인다. 인터랙티브 미디어, 사운드, 프로젝션 맵핑, 키네틱 아트, 퍼포먼스 등 다양한 매체를 활용한 작품들은 시간과 기억, 공간과 관계, 인간과 기술, 그리고 일상 속에서 마주하는 사회적 질문을 저마다의 방식으로 풀어낸다.",
+        "en": "The exhibition shows \u0001thirteen selected works\u0002 by students from different departments and majors, each made from their own expertise and creative viewpoint. Across interactive media, sound, projection mapping, kinetic art and performance, they take up time and memory, space and relationships, humans and technology, and the social questions met in daily life."
+       }
+      },
+      {
+       "k": "p",
+       "text": {
+        "ko": "관객의 움직임과 목소리, 선택과 신체적 감각은 작품을 변화시키는 요소가 된다. 관객은 작품을 바라보는 감상자를 넘어 창작 과정에 참여하는 주체가 되며, 자신의 경험과 해석을 통해 작품에 새로운 의미를 더한다.",
+        "en": "The audience’s movement, voice, choices and bodily senses change the works. Visitors are more than viewers: they take part in the making, and add new meaning through their own experience and interpretation."
+       }
+      },
+      {
+       "k": "p",
+       "text": {
+        "ko": "본 전시에서 서로 다른 학문적 배경과 창의적 시각을 지닌 학생들이 예술과 기술의 경계를 넘어 교류하고, 새로운 창작 가능성을 모색하는 융합의 장을 마련하고자 한다. 미래 창작자들의 실험적 시도와 도전이 관객의 경험으로 확장되며, 예술과 기술을 통해 우리가 살아가는 세계를 새로운 시각으로 바라보는 계기가 되기를 기대한다.",
+        "en": "The exhibition aims to be a meeting ground where students of different academic backgrounds cross the boundary between art and technology and look for new ways to create. We hope the experiments of these future makers extend into the audience’s experience, and offer a fresh way of seeing the world we live in."
+       }
+      },
+      {
+       "k": "p",
+       "text": {
+        "ko": "선정작 13점 가운데 9점은 이 아카이브에 실린 수업 작품이거나 거기서 이어진 작업입니다. 각 작품의 ← 표시를 누르면 해당 수업으로 이동합니다.",
+        "en": "Nine of the thirteen works were made in, or continue from, courses in this archive. The ← line on a work leads to its course."
+       }
+      },
+      {
+       "k": "facts",
+       "items": [
+        {
+         "label": {
+          "ko": "오프닝",
+          "en": "Opening"
+         },
+         "value": {
+          "ko": "2026.12.21 (월) 17:00\n퍼포먼스 — 배윤재 (인터랙티브 사운드 아티스트)",
+          "en": "Mon 21 December 2026, 17:00\nPerformance by Bae Yunjae, interactive sound artist"
+         }
+        },
+        {
+         "label": {
+          "ko": "전시",
+          "en": "Exhibition"
+         },
+         "value": {
+          "ko": "2026.12.22 (화) – 12.23 (수) 10:00 – 18:00 · 무료 관람",
+          "en": "Tue 22 – Wed 23 December 2026, 10:00 – 18:00 · free admission"
+         }
+        },
+        {
+         "label": {
+          "ko": "장소",
+          "en": "Venue"
+         },
+         "value": {
+          "ko": "성균갤러리\n성균관대학교 인문사회과학캠퍼스 경영관 1층",
+          "en": "Sungkyun Gallery, 1F, Business School\nHumanities & Social Sciences Campus, Sungkyunkwan University"
+         }
+        },
+        {
+         "label": {
+          "ko": "주최 · 주관",
+          "en": "Hosted & organised by"
+         },
+         "value": {
+          "ko": "성균관대학교 · 문화예술미디어융합원 · 트랜스미디어학회",
+          "en": "Sungkyunkwan University · SKKU Convergence Institute for Culture, Arts and Media · Trans Media Institute"
+         }
+        },
+        {
+         "label": {
+          "ko": "협력",
+          "en": "In cooperation with"
+         },
+         "value": {
+          "ko": "리브리드",
+          "en": "REBREATHE"
+         }
+        },
+        {
+         "label": {
+          "ko": "큐레이팅",
+          "en": "Curated by"
+         },
+         "value": {
+          "ko": "유준오 교수 · 팽지현",
+          "en": "Prof. Junoh Yu · Paeng Jihyun"
+         }
+        },
+        {
+         "label": {
+          "ko": "규모",
+          "en": "Scale"
+         },
+         "value": {
+          "ko": "참여 작가 24명 · 선정작 13점",
+          "en": "24 artists · 13 selected works"
+         }
+        },
+        {
+         "label": {
+          "ko": "시상",
+          "en": "Awards"
+         },
+         "value": {
+          "ko": "\u0001대상\u0002 인간 인증\n\u0001최우수상\u0002 찰나의 울림 · ⇄\n\u0001우수상\u0002 type: rain_forest · 파도가 지나간 자리",
+          "en": "\u0001Grand Prize\u0002 HUMAN VERIFICATION\n\u0001Top Excellence Award\u0002 Echo of a Moment · ⇄\n\u0001Excellence Award\u0002 type: rain_forest · Parallax"
+         }
+        },
+        {
+         "label": {
+          "ko": "참여 작가",
+          "en": "Artists"
+         },
+         "value": {
+          "ko": "황민협, 배주영, 오세령, 홍준서, 한민택, 윤서영, 에제키엘, 왕심염, 김동희, 김가영, 김정민, 정희성, 유주영, 배윤재, 이윤지, 서유정, 김윤아, 김시은, 김민주, 조성윤, 유동건, 나시은, 김예준, 변우석",
+          "en": "Hwang Minhyub, Bae Jooyoung, Oh Seryung, Hong Junseo, Han Mintaek, Yoon Seoyoung, Ezekiel, Wang Xinyan, Kim Donghee, Kim Gayoung, Kim Jungmin, Jung Heeseong, Yoo Jooyoung, Bae Yunjae, Lee Yunji, Seo Yujeong, Kim Yuna, Kim Sieun, Kim Minju, Cho Seongyun, Yoo Donggeon, Na Sieun, Kim Yejun, Byun Wooseok"
+         }
+        }
+       ]
+      },
+      {
+       "k": "files",
+       "items": [
+        {
+         "href": "https://archivist.kr/exi?i=1797780347",
+         "kind": "web",
+         "label": {
+          "ko": "전시 웹페이지 — archivist",
+          "en": "Exhibition page on archivist"
+         }
+        },
+        {
+         "href": "https://drive.google.com/drive/folders/1eTAHIqRjv7gig2KpJx8-71uDDe2QDS6g",
+         "kind": "dir",
+         "label": {
+          "ko": "전시 기록 전체 (사진 · 영상)",
+          "en": "All documentation (photos and video)"
+         }
+        }
+       ]
+      },
+      {
+       "k": "text",
+       "heading": {
+        "ko": "전시 현장",
+        "en": "At the exhibition"
+       },
+       "shots": [
+        {
+         "src": "assets/img/teaching/archive/cbf-group.jpg",
+         "alt": "Artists and organisers in front of the exhibition title wall"
+        },
+        {
+         "src": "assets/img/teaching/archive/cbf-entrance.jpg",
+         "alt": "Festival banner and posters at the gallery entrance"
+        },
+        {
+         "src": "assets/img/teaching/archive/cbf-wall.jpg",
+         "alt": "Title wall with the exhibition text"
+        },
+        {
+         "src": "assets/img/teaching/archive/cbf-review.jpg",
+         "alt": "Artists presenting their works on site"
+        },
+        {
+         "src": "assets/img/teaching/archive/cbf-awards.jpg",
+         "alt": "Award ceremony of the 7th Creative Bridge Festival"
+        }
+       ]
+      },
+      {
+       "k": "works",
+       "heading": {
+        "ko": "선정작 13점",
+        "en": "Thirteen selected works"
+       },
+       "items": [
+        {
+         "title": {
+          "ko": "절대 멈춰선 안돼",
+          "en": "Never Stop"
+         },
+         "people": {
+          "ko": "황민협 · 배주영 · 오세령 · 홍준서",
+          "en": "황민협 · 배주영 · 오세령 · 홍준서 — Hwang Minhyub, Bae Jooyoung, Oh Seryung, Hong Junseo"
+         },
+         "credit": {
+          "ko": "WORK 01 · KINETIC · 2026 · 성균관대학교 영상학과",
+          "en": "WORK 01 · KINETIC · 2026 · Sungkyunkwan University, Film, Television & Multimedia"
+         },
+         "shots": [
+          {
+           "src": "assets/img/teaching/archive/cbf-01-1.jpg",
+           "alt": "Never Stop — exhibition view 1"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-01-2.jpg",
+           "alt": "Never Stop — exhibition view 2"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-01-3.jpg",
+           "alt": "Never Stop — exhibition view 3"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://drive.google.com/drive/folders/1jaZZTxqxUi5thJRZaEd1Vx2JCR_iY_Fq",
+           "kind": "dir",
+           "label": {
+            "ko": "현장 영상 클립",
+            "en": "Video clips from the show"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "끊임없이 움직이고 있음을 증명하도록 요구하는 \u0001사회의 시선\u0002을 다룬다. 전시장에 놓인 여섯 개의 붉은 화살표는 불규칙하게 회전하다가 관객이 걸음을 멈추는 순간 동시에 그 사람을 향한다. 관객이 다시 움직이면 화살표도 각자의 움직임으로 돌아간다. 작품은 멈춘 사람을 지목하는 사회적 시선을 물리적인 움직임과 응시로 구현하며, 일상 속 잠깐의 정지가 왜 불편한 순간이 되는지를 질문한다.",
+           "en": "The work is about \u0001the social gaze\u0002 that asks us to prove we are always in motion. Six red arrows turn at random until a visitor stops walking, and then all of them point at that person at once. Move again and each arrow drifts back to its own rhythm. By turning the gaze that singles out whoever has stopped into physical movement, the piece asks why a brief pause in daily life should feel so uncomfortable."
+          }
+         ]
+        },
+        {
+         "title": {
+          "ko": "최선을 다해 내뱉어진 음성도, 점차 흩뿌려져 가며 공기에게 먹혀 버린다는 것",
+          "en": "Even a Voice Uttered with All Its Might Gradually Scatters and Is Swallowed by the Air"
+         },
+         "people": {
+          "ko": "배윤재",
+          "en": "배윤재 — Bae Yunjae"
+         },
+         "credit": {
+          "ko": "WORK 02 · SOUND · 2026",
+          "en": "WORK 02 · SOUND · 2026"
+         },
+         "shots": [
+          {
+           "src": "assets/img/teaching/archive/cbf-02-1.jpg",
+           "alt": "Even a Voice Uttered with All Its Might Gradually Scatters and Is Swallowed by the Air — exhibition view 1"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-02-2.jpg",
+           "alt": "Even a Voice Uttered with All Its Might Gradually Scatters and Is Swallowed by the Air — exhibition view 2"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-02-3.jpg",
+           "alt": "Even a Voice Uttered with All Its Might Gradually Scatters and Is Swallowed by the Air — exhibition view 3"
+          }
+         ],
+         "body": [
+          {
+           "ko": "공간 속에서 발생하는 \u0001음성과 신호가 퍼지고 변화하는 과정\u0002에 주목한다. 마이크와 다양한 센서를 통해 포착된 공중의 소리는 재조합되어 다채널 사운드 시스템을 통해 공간에 펼쳐진다. 공기 속에서 분산되는 소리는 고정된 형태를 벗어나 끊임없이 변화하는 가변적 상태에 놓인다. 작품은 이러한 과정을 통해 가시화되지 않는 소리의 미세하고 일시적인 상태를 탐구한다. 12월 21일 오프닝에서는 작가의 퍼포먼스가 함께 열렸다.",
+           "en": "The work attends to \u0001how voices and signals spread and change\u0002 in a room. Sound caught from the air by microphones and various sensors is recombined and played back into the space through a multichannel system. Dispersing in the air, it leaves any fixed form behind and stays in constant change. The piece explores these fine, passing states of sound that are never made visible. The artist also performed at the opening on 21 December."
+          }
+         ]
+        },
+        {
+         "title": {
+          "ko": "⇄",
+          "en": "⇄"
+         },
+         "people": {
+          "ko": "김동희",
+          "en": "김동희 — Kim Donghee"
+         },
+         "credit": {
+          "ko": "\u0001최우수상\u0002 WORK 03 · INTERACTIVE · 2026 · 성균관대학교 디자인학과",
+          "en": "\u0001Top Excellence Award\u0002 WORK 03 · INTERACTIVE · 2026 · Sungkyunkwan University, Design"
+         },
+         "shots": [
+          {
+           "src": "assets/img/teaching/archive/cbf-03-1.jpg",
+           "alt": "⇄ — exhibition view 1"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-03-2.jpg",
+           "alt": "⇄ — exhibition view 2"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-03-3.jpg",
+           "alt": "⇄ — exhibition view 3"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://drive.google.com/drive/folders/1m8swkuiex5Ke_aD8iIdduX8fa9jVTNoT",
+           "kind": "dir",
+           "label": {
+            "ko": "기록 사진",
+            "en": "Documentation photos"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "\u0001언어적 의미 없이 이루어지는 소통\u0002의 가능성을 탐구한다. 특정한 의미를 갖지 않는 아세믹 글쓰기(Asemic Writing)를 바탕으로, 관객은 균사체, 신호등, 소라, 민들레라는 네 비인간 수신자와 메시지를 주고받는다. 한글 메시지는 각 수신자의 고유한 규칙에 따라 새로운 형태의 언어로 변환된다. 작품은 언어적 이해가 반드시 소통의 전제 조건인지 질문하며, 서로 연결되는 행위 자체가 소통의 목적이 될 수 있음을 조명한다.",
+           "en": "The work explores whether \u0001communication can happen without linguistic meaning\u0002. Building on asemic writing — writing that carries no specific meaning — visitors exchange messages with four non-human recipients: mycelium, a traffic light, a conch and a dandelion. Each Korean message is converted into a new form of language by that recipient’s own rules. The piece asks whether understanding must come before communication, and suggests that the act of connecting can itself be the purpose."
+          }
+         ]
+        },
+        {
+         "title": {
+          "ko": "틱앤트랙 Tick & Track",
+          "en": "Tick & Track"
+         },
+         "people": {
+          "ko": "조성윤 · 유동건 — 팀 TCK",
+          "en": "조성윤 · 유동건 — Cho Seongyun, Yoo Donggeon (team TCK)"
+         },
+         "credit": {
+          "ko": "WORK 04 · INTERACTIVE · 2026 · 청주대학교 디지털미디어디자인학과",
+          "en": "WORK 04 · INTERACTIVE · 2026 · Cheongju University, Digital Media Design"
+         },
+         "notes": [
+          {
+           "ko": "\u0003teaching-cju.html#cju-studio\u0004← 청주대 「디지털 조형 실습」 기말 작품\u0005",
+           "en": "\u0003teaching-cju.html#cju-studio\u0004← a final work from Digital Form Studio, Cheongju\u0005"
+          }
+         ],
+         "shots": [
+          {
+           "src": "assets/img/teaching/archive/cbf-04-1.jpg",
+           "alt": "Tick & Track — exhibition view 1"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-04-2.jpg",
+           "alt": "Tick & Track — exhibition view 2"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-04-3.jpg",
+           "alt": "Tick & Track — exhibition view 3"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://drive.google.com/drive/folders/1B_vOIl9kM0I-MZNLoavr-VFfyf2C0bFC",
+           "kind": "dir",
+           "label": {
+            "ko": "기록 사진",
+            "en": "Documentation photos"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "지나간 시간이 \u0001몸과 감각에 남아 있다\u0002는 생각에서 출발한다. 관객의 나이와 현재 심박수를 바탕으로 청소년기 당시의 음악과 오늘의 타로 카드가 선택된다. 음악이 흐르는 동안 타임 파운틴의 물방울은 시간을 거슬러 오르는 듯한 착시를 만들어낸다. 관객은 함께한 사람들과 사진을 찍고 각자의 음악과 카드를 엽서에 담아 간직한다. 작품은 음악과 신체 감각을 매개로 과거의 기억과 현재의 자신을 연결한다.",
+           "en": "The work starts from the idea that \u0001time gone by stays in the body and the senses\u0002. A visitor’s age and current heart rate select a song from their teenage years and a tarot card for today. While the music plays, drops in the Time Fountain seem to climb back against time. Visitors take a photograph with the people they came with and keep their song and card on a postcard. Music and bodily sensation connect past memory with the present self."
+          }
+         ]
+        },
+        {
+         "title": {
+          "ko": "Pond; 고해소",
+          "en": "Pond; The Confessional"
+         },
+         "people": {
+          "ko": "배주영 · 황민협",
+          "en": "배주영 · 황민협 — Bae Jooyoung, Hwang Minhyub"
+         },
+         "credit": {
+          "ko": "WORK 05 · SOUND · 2026 · 성균관대학교 영상학과",
+          "en": "WORK 05 · SOUND · 2026 · Sungkyunkwan University, Film, Television & Multimedia"
+         },
+         "notes": [
+          {
+           "ko": "\u0003teaching-skku.html#nima\u0004← 「비밀의 못」과 1st N.I.M.A 전시의 「Pond」에서 이어진 작업\u0005",
+           "en": "\u0003teaching-skku.html#nima\u0004← continues “Pond of Secrets” and the “Pond” shown at 1st N.I.M.A\u0005"
+          }
+         ],
+         "shots": [
+          {
+           "src": "assets/img/teaching/archive/cbf-05-1.jpg",
+           "alt": "Pond; The Confessional — exhibition view 1"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-05-2.jpg",
+           "alt": "Pond; The Confessional — exhibition view 2"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-05-3.jpg",
+           "alt": "Pond; The Confessional — exhibition view 3"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://drive.google.com/drive/folders/1B5VlZXZB8N0RLwwmEqrNGZh9laVvpDVd",
+           "kind": "dir",
+           "label": {
+            "ko": "기록 사진",
+            "en": "Documentation photos"
+           }
+          },
+          {
+           "href": "https://drive.google.com/drive/folders/15ZZvyBC-BQjdIJWiN7uXjrk8utbWGbFI",
+           "kind": "dir",
+           "label": {
+            "ko": "현장 영상 클립",
+            "en": "Video clips from the show"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "누구에게도 들키고 싶지 않지만, 누군가는 들어주었으면 하는 말이 있다. 그러한 이야기를 자유롭게 털어놓을 수 있는 \u0001대나무 숲\u0002을 상상하는 데서 출발한다. 관객은 수많은 목소리가 진동하는 공간에서 자신의 속마음을 익명으로 털어놓는다. 녹음된 목소리는 그 누구도 듣지 않고 다른 이들의 목소리와 겹쳐져 식별할 수 없는 상태로 다시 재생된다. 이번 작품은 성균관대학교 수원 캠퍼스에서 전시 중인 〈POND〉와 실시간으로 연결되어, 익명의 목소리를 매개로 서로 다른 시공간과 사람을 잇는다.",
+           "en": "There are things we want no one to find out, yet wish someone would hear. The work imagines \u0001a bamboo grove\u0002, the place in the Korean folktale where a secret can be spoken aloud. In a space vibrating with countless voices, visitors confess anonymously. Nobody listens to the recording; it is layered with other people’s voices and played back beyond recognition. This version was linked in real time to \u0001POND\u0002, on show at the university’s Suwon campus, so that anonymous voices joined people across two places."
+          }
+         ]
+        },
+        {
+         "title": {
+          "ko": "나만의 집, 나만의 음악",
+          "en": "Making My Own House And Music"
+         },
+         "people": {
+          "ko": "나시은 · 김예준 · 변우석",
+          "en": "나시은 · 김예준 · 변우석 — Na Sieun, Kim Yejun, Byun Wooseok"
+         },
+         "credit": {
+          "ko": "WORK 06 · INTERACTIVE · 2026 · 한양대학교 ERICA ICT융합학과",
+          "en": "WORK 06 · INTERACTIVE · 2026 · Hanyang University ERICA, ICT Convergence"
+         },
+         "notes": [
+          {
+           "ko": "\u0003teaching-hyu.html#hyu-im\u0004← 한양대 ERICA 「인터랙티브 멀티미디어」 기말 작품\u0005",
+           "en": "\u0003teaching-hyu.html#hyu-im\u0004← a final work from Interactive Multimedia, Hanyang ERICA\u0005"
+          }
+         ],
+         "shots": [
+          {
+           "src": "assets/img/teaching/archive/cbf-06-1.jpg",
+           "alt": "Making My Own House And Music — exhibition view 1"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-06-2.jpg",
+           "alt": "Making My Own House And Music — exhibition view 2"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-06-3.jpg",
+           "alt": "Making My Own House And Music — exhibition view 3"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://drive.google.com/drive/folders/1DuG9V-o_wCFi7-r9fa0397LWAGtqLccp",
+           "kind": "dir",
+           "label": {
+            "ko": "기록 사진",
+            "en": "Documentation photos"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "방 꾸미기라는 친숙한 행동을 \u0001작곡 과정\u0002으로 변환하는 인터랙티브 전시다. 음악에 대한 전문적인 지식이나 악기 연주 경험이 없어도 심박과 간단한 제스처만으로 음악을 만들 수 있다. 방을 마음에 드는 가구로 채울 수도 있고, 마음에 드는 소리로 채울 수도 있다. 그렇게 채운 방들이 모여 세상에 하나뿐인 자신만의 음악이 완성된다.",
+           "en": "An interactive exhibition that turns the familiar act of decorating a room into \u0001composing\u0002. No musical training or instrument is needed: a heartbeat and a few simple gestures are enough. A room can be filled with furniture you like or with sounds you like, and the rooms together add up to a piece of music that belongs to you alone."
+          }
+         ]
+        },
+        {
+         "title": {
+          "ko": "인간 인증",
+          "en": "HUMAN VERIFICATION"
+         },
+         "people": {
+          "ko": "홍준서 · 정희성 · 유주영 — 팀 튜링룸",
+          "en": "홍준서 · 정희성 · 유주영 — Hong Junseo, Jung Heeseong, Yoo Jooyoung (team Turing Room)"
+         },
+         "credit": {
+          "ko": "\u0001대상\u0002 WORK 07 · PERFORMANCE · 2026 · 성균관대학교 영상학과",
+          "en": "\u0001Grand Prize\u0002 WORK 07 · PERFORMANCE · 2026 · Sungkyunkwan University, Film, Television & Multimedia"
+         },
+         "notes": [
+          {
+           "ko": "\u0003teaching-skku.html#aivideo\u0004← 성균관대 「AI 기반 영상 제작 워크숍」 기말 「인간인증시스템」에서 발전\u0005",
+           "en": "\u0003teaching-skku.html#aivideo\u0004← developed from “Human Verification System”, a final work in the AI Video Production Workshop\u0005"
+          }
+         ],
+         "shots": [
+          {
+           "src": "assets/img/teaching/archive/cbf-07-1.jpg",
+           "alt": "HUMAN VERIFICATION — exhibition view 1"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-07-2.jpg",
+           "alt": "HUMAN VERIFICATION — exhibition view 2"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-07-3.jpg",
+           "alt": "HUMAN VERIFICATION — exhibition view 3"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://drive.google.com/drive/folders/17I6GlCTY2hJD3KENbhpVBVamML2wymA7",
+           "kind": "dir",
+           "label": {
+            "ko": "기록 사진",
+            "en": "Documentation photos"
+           }
+          },
+          {
+           "href": "https://drive.google.com/drive/folders/1nM1gwsCp2oZeCQvL6pr8FUc0SzrGF8HB",
+           "kind": "dir",
+           "label": {
+            "ko": "현장 영상 클립",
+            "en": "Video clips from the show"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "\u0001AI와 인간의 구분이 어려워진 근미래\u0002를 배경으로 하는 1인 참여형 전시다. 관객은 인간 인증기관의 피검사자가 되어 행동 검사를 받고, 실제 인간의 영상과 AI로 변환된 영상 사이에서 인간을 판별한다. 이후 면접을 통해 관객 자신도 인간 여부를 판정받는다. 관찰당하고, 타인을 판별하고, 다시 판정받는 일련의 과정은 우리가 인간을 판단하는 기준이 무엇이며, 그 기준이 얼마나 불안정한지를 질문한다.",
+           "en": "A one-person-at-a-time participatory piece set in \u0001a near future where AI and humans are hard to tell apart\u0002. The visitor becomes an examinee at a human certification agency, takes behaviour tests, and picks out the human between real footage and footage altered by AI. An interview then decides whether the visitor is human too. Being observed, judging others and being judged in turn, the sequence asks what we use to recognise a human being and how unstable that measure is."
+          }
+         ]
+        },
+        {
+         "title": {
+          "ko": "튜닝 Tuning",
+          "en": "Tuning"
+         },
+         "people": {
+          "ko": "김가영 · 김정민 · 에제키엘 — 팀 일박이김",
+          "en": "김가영 · 김정민 · 에제키엘 — Kim Gayoung, Kim Jungmin, Ezekiel (team Ilbak-i-Kim)"
+         },
+         "credit": {
+          "ko": "WORK 08 · INTERACTIVE · 2026 · 성균관대학교 영상학과 · 디자인학과",
+          "en": "WORK 08 · INTERACTIVE · 2026 · Sungkyunkwan University, Film, Television & Multimedia · Design"
+         },
+         "notes": [
+          {
+           "ko": "\u0003teaching-skku.html#capstone\u0004← 성균관대 「캡스톤 디자인」 기말 작품\u0005",
+           "en": "\u0003teaching-skku.html#capstone\u0004← a final work from Capstone Design\u0005"
+          }
+         ],
+         "shots": [
+          {
+           "src": "assets/img/teaching/archive/cbf-08-1.jpg",
+           "alt": "Tuning — exhibition view 1"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-08-2.jpg",
+           "alt": "Tuning — exhibition view 2"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-08-3.jpg",
+           "alt": "Tuning — exhibition view 3"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://drive.google.com/drive/folders/1iqJ9C9AZ8GWQTaFqs2Ur-6o06PfiZbeJ",
+           "kind": "dir",
+           "label": {
+            "ko": "기록 사진",
+            "en": "Documentation photos"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "끊임없이 속도와 성과를 요구하는 현대사회에서 \u0001자신만의 삶의 속도\u0002를 발견하는 인터랙티브 게임이다. 관객은 라디오의 안내를 따라 낯선 세계를 탐험하며, 쿠션형 인터랙션 패널을 통해 시간의 흐름을 조절한다. 속도에 따라 변화하는 풍경과 소리, 인물들과의 상호작용은 무심코 지나쳤던 일상의 가치를 발견하게 한다. 작품은 외부의 기준에서 벗어나 스스로 삶의 속도를 조율하는 경험을 제안한다.",
+           "en": "An interactive game about finding \u0001your own pace of life\u0002 in a society that keeps demanding speed and results. Guided by a radio, the player explores an unfamiliar world and controls the flow of time through a cushion-shaped panel. Landscapes, sounds and encounters that change with speed bring back the value of everyday things passed over without a thought. The work proposes setting the tempo yourself rather than by someone else’s standard."
+          }
+         ]
+        },
+        {
+         "title": {
+          "ko": "우리가 붙드는 시간",
+          "en": "The Time We Hold"
+         },
+         "people": {
+          "ko": "윤서영 · 에제키엘 · 왕심염 — 팀 TimeMachine",
+          "en": "윤서영 · 에제키엘 · 왕심염 — Yoon Seoyoung, Ezekiel, Wang Xinyan (team TimeMachine)"
+         },
+         "credit": {
+          "ko": "WORK 09 · INTERACTIVE · 2026 · 성균관대학교 영상학과",
+          "en": "WORK 09 · INTERACTIVE · 2026 · Sungkyunkwan University, Film, Television & Multimedia"
+         },
+         "notes": [
+          {
+           "ko": "\u0003teaching-skku.html#workshop\u0004← 성균관대 「언리얼 기반 실감 콘텐츠 제작 워크숍」 기말 작품\u0005",
+           "en": "\u0003teaching-skku.html#workshop\u0004← a final work from the Unreal Immersive Content Workshop\u0005"
+          }
+         ],
+         "shots": [
+          {
+           "src": "assets/img/teaching/archive/cbf-09-1.jpg",
+           "alt": "The Time We Hold — exhibition view 1"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-09-2.jpg",
+           "alt": "The Time We Hold — exhibition view 2"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-09-3.jpg",
+           "alt": "The Time We Hold — exhibition view 3"
+          }
+         ],
+         "body": [
+          {
+           "ko": "\u0001지키고 싶은 것이 두 손보다 많을 때\u0002 무엇을 붙들고 무엇을 놓아야 하는지 묻는다. 화면 속 세 촛불은 세 제작자가 각자 지키고 싶었던 기억을 상징한다. 관객이 손잡이를 쥐면 촛불의 소모가 멈추지만, 두 손으로 세 촛불을 모두 지킬 수는 없다. 작품은 선택과 상실의 경험을 통해 무언가를 지킨다는 것이 시간을 멈추는 일이 아니라, 흐르는 시간 속에서 그 곁에 머무는 일임을 이야기한다.",
+           "en": "The work asks what to hold and what to let go \u0001when there is more to protect than two hands can manage\u0002. Three candles on screen stand for a memory each of the three makers wanted to keep. Grip a handle and its candle stops burning down, but two hands cannot save all three. Through choice and loss, the piece suggests that keeping something is not stopping time but staying beside it as time passes."
+          }
+         ]
+        },
+        {
+         "title": {
+          "ko": "7제곱미터 미만",
+          "en": "Less than 7m²"
+         },
+         "people": {
+          "ko": "김시은 · 김민주",
+          "en": "김시은 · 김민주 — Kim Sieun, Kim Minju"
+         },
+         "credit": {
+          "ko": "WORK 10 · MAPPING · 2026 · 청주대학교 디지털미디어디자인학과",
+          "en": "WORK 10 · MAPPING · 2026 · Cheongju University, Digital Media Design"
+         },
+         "notes": [
+          {
+           "ko": "\u0003teaching-cju.html#cju-studio\u0004← 청주대 「디지털 조형 실습」 기말 작품\u0005",
+           "en": "\u0003teaching-cju.html#cju-studio\u0004← a final work from Digital Form Studio, Cheongju\u0005"
+          }
+         ],
+         "shots": [
+          {
+           "src": "assets/img/teaching/archive/cbf-10-1.jpg",
+           "alt": "Less than 7m² — exhibition view 1"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-10-2.jpg",
+           "alt": "Less than 7m² — exhibition view 2"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-10-3.jpg",
+           "alt": "Less than 7m² — exhibition view 3"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://drive.google.com/drive/folders/1zccM5rKJg22gWcmHJSANEQRppd_IRTpG",
+           "kind": "dir",
+           "label": {
+            "ko": "기록 사진",
+            "en": "Documentation photos"
+           }
+          },
+          {
+           "href": "https://drive.google.com/file/d/1U_3uK2hfJQVoxUTgqh_igdidtEm9oSJU/view",
+           "kind": "clip",
+           "label": {
+            "ko": "전시 기록 영상",
+            "en": "Documentation film"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "대표적인 협소 주거 공간인 고시원을 통해 \u0001집의 의미\u0002를 다시 묻는다. 관객은 자신의 신체 비율을 바탕으로 생성된 작은 방에서 손잡이를 돌리며 잠을 자고, 공부하고, 식사하는 하루를 경험한다. 일상이 쌓일수록 살림은 늘어나고 자신이 머물 공간은 점차 줄어든다. 작품은 머물 곳이 있다는 것과 일상을 꾸릴 충분한 공간이 있다는 것의 차이를 신체적으로 경험하게 하며, 주거의 본질적인 의미를 질문한다.",
+           "en": "Through the goshiwon, Korea’s best-known form of tiny single-room housing, the work asks again \u0001what a home is\u0002. In a small room generated from their own body proportions, visitors turn a knob to sleep, study and eat through a day. As daily life accumulates, belongings grow and the space left for the person shrinks. The body feels the difference between having somewhere to stay and having enough room to live."
+          }
+         ]
+        },
+        {
+         "title": {
+          "ko": "찰나의 울림",
+          "en": "Echo of a Moment"
+         },
+         "people": {
+          "ko": "이윤지 · 서유정 · 김윤아 — 팀 ECHO:US",
+          "en": "이윤지 · 서유정 · 김윤아 — Lee Yunji, Seo Yujeong, Kim Yuna (team ECHO:US)"
+         },
+         "credit": {
+          "ko": "\u0001최우수상\u0002 WORK 11 · SOUND · 2026 · 청주대학교 디지털미디어디자인학과",
+          "en": "\u0001Top Excellence Award\u0002 WORK 11 · SOUND · 2026 · Cheongju University, Digital Media Design"
+         },
+         "notes": [
+          {
+           "ko": "\u0003teaching-cju.html#cju-studio\u0004← 청주대 「디지털 조형 실습」 기말 작품\u0005",
+           "en": "\u0003teaching-cju.html#cju-studio\u0004← a final work from Digital Form Studio, Cheongju\u0005"
+          }
+         ],
+         "shots": [
+          {
+           "src": "assets/img/teaching/archive/cbf-11-1.jpg",
+           "alt": "Echo of a Moment — exhibition view 1"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-11-2.jpg",
+           "alt": "Echo of a Moment — exhibition view 2"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-11-3.jpg",
+           "alt": "Echo of a Moment — exhibition view 3"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://drive.google.com/drive/folders/1UDqXIYStQ9nZVNhSWXkAN3RahP9u5jsO",
+           "kind": "dir",
+           "label": {
+            "ko": "기록 사진",
+            "en": "Documentation photos"
+           }
+          },
+          {
+           "href": "https://drive.google.com/drive/folders/1rCesYZBmKD-6moQvwtquZkryBcpRAG_B",
+           "kind": "dir",
+           "label": {
+            "ko": "현장 영상 클립",
+            "en": "Video clips from the show"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "짧은 순간의 \u0001목소리를 빛깔과 음율로\u0002 옮긴다. 관객이 10초 동안 말하면 목소리의 높낮이 · 빠르기 · 밝기가 바다유리 구슬의 색과 6~9초의 음율이 된다. 실제 구슬을 모래판 위에 놓으면 뒷벽에서 자신의 음율이 먼저 다녀간 사람들의 음율과 함께 울린다.",
+           "en": "The work turns \u0001a moment of voice into colour and melody\u0002. Speak for ten seconds, and the pitch, pace and brightness of your voice become the colour of a sea-glass marble and a melody six to nine seconds long. Set the real marble on the sand tray, and your tune sounds from the back wall together with those left by earlier visitors."
+          }
+         ]
+        },
+        {
+         "title": {
+          "ko": "type: rain_forest",
+          "en": "type: rain_forest"
+         },
+         "people": {
+          "ko": "한민택",
+          "en": "한민택 — Han Mintaek"
+         },
+         "credit": {
+          "ko": "\u0001우수상\u0002 WORK 12 · INTERACTIVE · 2026 · 성균관대학교 인공지능융합전공 · 영상학과(복수전공)",
+          "en": "\u0001Excellence Award\u0002 WORK 12 · INTERACTIVE · 2026 · Sungkyunkwan University, AI Convergence · Film, Television & Multimedia (double major)"
+         },
+         "notes": [
+          {
+           "ko": "\u0003teaching-skku.html#workshop\u0004← 성균관대 「언리얼 기반 실감 콘텐츠 제작 워크숍」 기말 작품\u0005",
+           "en": "\u0003teaching-skku.html#workshop\u0004← a final work from the Unreal Immersive Content Workshop\u0005"
+          }
+         ],
+         "shots": [
+          {
+           "src": "assets/img/teaching/archive/cbf-12-1.jpg",
+           "alt": "type: rain_forest — exhibition view 1"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-12-2.jpg",
+           "alt": "type: rain_forest — exhibition view 2"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-12-3.jpg",
+           "alt": "type: rain_forest — exhibition view 3"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://drive.google.com/drive/folders/12prY2S-v0Vn2JiCQtV1u4JrTxT-hBAUo",
+           "kind": "dir",
+           "label": {
+            "ko": "현장 영상 클립",
+            "en": "Video clips from the show"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "타이핑 과정에서 발생하는 \u0001신체의 리듬을 소리와 영상으로\u0002 전환한다. 관객이 자신의 고민과 기억을 자유롭게 입력하면 글의 내용은 사라지고, 자판을 누른 시간 간격만이 빗방울의 리듬으로 남는다. 익명의 타이핑 흔적들은 대나무 숲에 내리는 비가 되어 서로 어우러진다. 작품은 언어적 의미 너머에 존재하는 개인의 감각과 감정의 흔적에 주목하며, 타인의 리듬을 통해 새로운 소통과 공존의 가능성을 탐색한다.",
+           "en": "The work turns \u0001the bodily rhythm of typing into sound and image\u0002. Visitors type out worries and memories freely; the words disappear and only the intervals between keystrokes remain, as the rhythm of raindrops. These anonymous traces mingle as rain over a bamboo forest. Looking past linguistic meaning to traces of sensation and feeling, the piece explores communication and coexistence through other people’s rhythms."
+          }
+         ]
+        },
+        {
+         "title": {
+          "ko": "파도가 지나간 자리",
+          "en": "Parallax"
+         },
+         "people": {
+          "ko": "오세령 · 홍준서",
+          "en": "오세령 · 홍준서 — Oh Seryung, Hong Junseo"
+         },
+         "credit": {
+          "ko": "\u0001우수상\u0002 WORK 13 · MAPPING · 2026 · 성균관대학교 영상학과",
+          "en": "\u0001Excellence Award\u0002 WORK 13 · MAPPING · 2026 · Sungkyunkwan University, Film, Television & Multimedia"
+         },
+         "shots": [
+          {
+           "src": "assets/img/teaching/archive/cbf-13-1.jpg",
+           "alt": "Parallax — exhibition view 1"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-13-2.jpg",
+           "alt": "Parallax — exhibition view 2"
+          },
+          {
+           "src": "assets/img/teaching/archive/cbf-13-3.jpg",
+           "alt": "Parallax — exhibition view 3"
+          }
+         ],
+         "files": [
+          {
+           "href": "https://drive.google.com/drive/folders/1pJaoOaGG1SXHjdknkDJLbvMC1uuyFPmd",
+           "kind": "dir",
+           "label": {
+            "ko": "기록 사진",
+            "en": "Documentation photos"
+           }
+          },
+          {
+           "href": "https://drive.google.com/drive/folders/1at4fzbFOc8KMqaWntrC78Mz4sPqPkdoF",
+           "kind": "dir",
+           "label": {
+            "ko": "현장 영상 클립",
+            "en": "Video clips from the show"
+           }
+          }
+         ],
+         "body": [
+          {
+           "ko": "\u0001관객의 위치와 움직임\u0002에 따라 반투명 천의 형태와 그 위에 투사된 파도가 변화하는 인터랙티브 미디어 설치 작품이다. 관객은 천의 굴곡과 바라보는 위치에 따라 서로 다른 풍경을 마주하며, 타인의 움직임은 자신이 바라보던 풍경에도 영향을 미친다. 작품은 같은 공간과 시간을 공유하더라도 각자의 관점과 경험에 따라 서로 다른 세계를 마주한다는 점에 주목한다. 빛과 소리, 천의 유기적인 움직임을 통해 서로의 존재를 감각하고, 일상의 속도에서 벗어나 잠시 머무르는 명상적 경험을 제안한다.",
+           "en": "An interactive media installation in which translucent fabric, and the waves projected on it, change with \u0001where visitors stand and how they move\u0002. The folds and the viewing position give each person a different landscape, and someone else’s movement alters the one you were looking at. The work dwells on how people sharing a place and time still meet different worlds. Light, sound and the organic motion of the cloth make others’ presence felt and offer a meditative pause from the pace of the day."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "k": "text",
+       "heading": {
+        "ko": "전시 도록",
+        "en": "Exhibition booklet"
+       },
+       "shots": [
+        {
+         "src": "assets/img/teaching/archive/cbf-booklet-1.jpg",
+         "alt": "Booklet spread 1"
+        },
+        {
+         "src": "assets/img/teaching/archive/cbf-booklet-2.jpg",
+         "alt": "Booklet spread 2"
+        },
+        {
+         "src": "assets/img/teaching/archive/cbf-booklet-3.jpg",
+         "alt": "Booklet spread 3"
         }
        ]
       }
@@ -4353,4 +7155,4 @@
     }
    ]
   };
-}());
+})();

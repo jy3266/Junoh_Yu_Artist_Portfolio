@@ -1814,6 +1814,13 @@ html[lang="ko"] .a-work-head h4 { font-family: var(--font-sans); font-weight: 50
   color: var(--fg-faint);
 }
 
+/* a finished work shown as one card: key visual, people, a line of text */
+.a-thumb-sq img { aspect-ratio: 1; }
+.a-card-people, .a-card-desc, .a-card-from { display: block; margin-top: 5px; font-size: 12px; line-height: 1.5; color: var(--fg-dim); }
+.a-card-from { color: var(--fg-faint); font-size: 11px; }
+.a-list p { margin: 0; color: var(--fg-dim); font-size: 13.5px; }
+.a-facts + .a-chips { margin-top: 26px; }
+
 /* file chips */
 
 .a-chips { display: flex; flex-wrap: wrap; gap: 8px; }
