@@ -1412,6 +1412,8 @@
     }
 
     if (!io) {
+      /* threshold stays 0: a section can be so tall that no fixed share of it
+         ever fits on screen, and it would then never appear */
       io = new IntersectionObserver(function (entries) {
         entries.forEach(function (e) {
           if (!e.isIntersecting) return;
@@ -1422,7 +1424,7 @@
           n.classList.add("is-in");
           io.unobserve(n);
         });
-      }, { rootMargin: "0px 0px -8% 0px", threshold: 0.05 });
+      }, { rootMargin: "0px 0px -8% 0px", threshold: 0 });
     }
 
     nodes.forEach(function (n) { io.observe(n); });
